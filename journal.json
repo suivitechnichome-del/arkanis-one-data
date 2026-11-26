@@ -1,0 +1,527 @@
+{
+ "updated": "26.11.2026 10:30",
+ "version": 1,
+ "TARIFS": [
+  {
+   "k": "re",
+   "c": "VD",
+   "g": "Romande Energie",
+   "m": "Prix du marché, revu chaque trimestre, + bonus garanties d'origine (1.5 ct. hiver, 0.5 ct. été)",
+   "v": 6,
+   "q": [
+    [
+     "T1 2026",
+     10.26
+    ],
+    [
+     "T2 2026",
+     3.89
+    ]
+   ],
+   "per": "2026"
+  },
+  {
+   "k": "sil",
+   "c": "VD",
+   "g": "SiL Lausanne",
+   "m": "Prix fixe < 100 kW avec autoconsommation, garanties d'origine incluses",
+   "v": 11,
+   "per": "2026 et 2027"
+  },
+  {
+   "k": "sip",
+   "c": "VD",
+   "g": "SI Paudex",
+   "m": "Prix fixe",
+   "v": 10.96,
+   "per": "2026"
+  },
+  {
+   "k": "sig",
+   "c": "GE",
+   "g": "SIG",
+   "m": "Prix fixe, petites et moyennes installations",
+   "v": 10.96,
+   "per": "2026"
+  },
+  {
+   "k": "min",
+   "c": "CH",
+   "g": "Minimum légal",
+   "m": "Plancher pour les installations < 30 kW, la différence est versée chaque trimestre",
+   "v": 6,
+   "per": "dès le 1.1.2026"
+  }
+ ],
+ "NEWS": [
+  {
+   "d": "27.08.2026",
+   "tag": "Tarifs",
+   "t": "Romande Energie passe au rachat au quart d'heure en 2027",
+   "s": "Romande Energie",
+   "k": "re27",
+   "why": "Le surplus vendu à midi vaudra moins. Consommer ou stocker devient plus rentable."
+  },
+  {
+   "d": "08.09.2026",
+   "tag": "Tarifs",
+   "t": "Électricité 2027 : tarif moyen suisse à 26.5 ct./kWh",
+   "s": "Confédération",
+   "k": "px",
+   "why": "Un kWh consommé chez soi vaut environ 26 ct., contre 4 à 11 ct. à la revente."
+  },
+  {
+   "d": "13.07.2026",
+   "tag": "Marché",
+   "t": "Tarifs dynamiques : AEW les généralise dès le 1er janvier 2027",
+   "s": "immobilier.ch",
+   "k": "aew",
+   "why": "Batterie, PAC et borne bien réglées valent encore plus avec des prix qui bougent."
+  },
+  {
+   "d": "27.05.2026",
+   "tag": "Loi",
+   "t": "Rétribution minimale maintenue pour les installations < 150 kW",
+   "s": "Conseil fédéral",
+   "k": "cf",
+   "why": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti."
+  },
+  {
+   "d": "2026",
+   "tag": "Subventions",
+   "t": "Rétribution unique : 400 CHF/kW dès le 1er avril 2027 pour < 30 kW",
+   "s": "OFEN",
+   "k": "ru",
+   "why": "Hausse de 40 CHF/kW : environ CHF 400 de plus pour 10 kWc."
+  },
+  {
+   "d": "2026",
+   "tag": "Loi",
+   "t": "Rémunération aux prix du marché à l'heure dès le 1er janvier 2027",
+   "s": "OFEN",
+   "k": "ofen27",
+   "why": "Le moment où l'on injecte compte de plus en plus."
+  },
+  {
+   "d": "27.11.2025",
+   "tag": "Subventions",
+   "t": "Vaux-sur-Morges : CHF 300.- par kWh de batterie",
+   "s": "Commune de Vaux-sur-Morges",
+   "k": "vsm",
+   "why": "Une batterie de 7 kWh peut recevoir jusqu'à CHF 2'100."
+  }
+ ],
+ "SUBV": [
+  [
+   "Confédération (Pronovo)",
+   "Rétribution unique, installations < 30 kW",
+   "360 CHF/kW, puis 400 CHF/kW dès le 1.4.2027",
+   "ru"
+  ],
+  [
+   "Canton de Vaud",
+   "Programme Bâtiments M-01 : isolation avec bonus si nouvelle installation solaire",
+   "Selon barème 2026",
+   "vd"
+  ],
+  [
+   "Vaux-sur-Morges",
+   "Batterie pour installation photovoltaïque",
+   "CHF 300.-/kWh",
+   "vsm"
+  ]
+ ],
+ "JN": [
+  {
+   "d": "27.10.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Accord sur l'électricité avec l'UE : la commission du Conseil des États dit oui",
+   "c": "Signé le 2 mars 2026, l'accord doit donner à la Suisse l'accès au marché européen de l'électricité. La commission de l'énergie du Conseil des États l'a soutenu par 6 voix contre 5. Le Conseil national doit encore l'examiner.",
+   "v": "À terme, chaque ménage pourrait choisir librement son fournisseur d'électricité.",
+   "s": "Parlement suisse",
+   "u": "https://www.parlament.ch/press-releases/Pages/mm-urek-s-2026-10-27.aspx"
+  },
+  {
+   "d": "18.11.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : la taxe sur l'électricité baissera pour tous dès 2027",
+   "c": "La coalition au pouvoir à Berlin s'est entendue pour étendre la baisse de la taxe sur l'électricité à l'ensemble des consommateurs à partir de 2027.",
+   "v": "Les prix de gros suisses suivent de près le marché allemand : ce qui s'y décide se ressent chez nous.",
+   "s": "Euronews",
+   "u": "https://fr.euronews.com/2026/11/18/allemagne-la-coalition-saccorde-sur-une-baisse-de-la-taxe-sur-lelectricite-des-2027"
+  },
+  {
+   "d": "11.03.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Nucléaire : le Conseil des États veut lever l'interdiction de construire",
+   "c": "Par 26 voix contre 12, les sénateurs ont adopté le contre-projet du Conseil fédéral à l'initiative « Stop au blackout ». Le Conseil national en a débattu en juin. Un référendum est annoncé : le peuple devrait avoir le dernier mot.",
+   "v": "Rien ne change pour une installation solaire : le débat porte sur l'approvisionnement à long terme.",
+   "s": "Parlement suisse",
+   "u": "https://www.parlament.ch/fr/services/news/Pages/2026/20260311122953643194158159026_bsf125.aspx"
+  },
+  {
+   "d": "29.11.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Votation du 29 novembre : aucun objet sur l'énergie",
+   "c": "Les quatre objets portent sur l'AVS, les feux d'artifice, l'imposition des couples mariés et le matériel de guerre. Prochaine date de votation réservée : le 28 février 2027.",
+   "v": "Pas de changement à attendre pour vos tarifs ou vos aides à cette date.",
+   "s": "Confédération",
+   "u": "https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026"
+  },
+  {
+   "d": "08.03.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Fonds climat : refus net dans les urnes",
+   "c": "Les Suisses ont rejeté l'initiative pour un fonds climat à 70,7 %, avec une participation de 55,5 %.",
+   "v": "Les aides existantes restent la référence : rétribution unique fédérale, programmes cantonaux et communaux.",
+   "s": "Blick",
+   "u": "https://www.blick.ch/fr/suisse/romande/un-refus-clair-les-suisses-refusent-a-71-linitiative-pour-un-fonds-climat-id21762189.html"
+  },
+  {
+   "d": "27.08.2026",
+   "r": "Énergie et prix",
+   "sc": "ville",
+   "t": "Romande Energie rachètera le solaire au quart d'heure en 2027",
+   "c": "Le prix de reprise suivra le marché quart d'heure par quart d'heure. Au premier semestre 2026, il est déjà passé de 10.26 à 3.89 ct./kWh d'un trimestre à l'autre.",
+   "v": "Le surplus vendu à midi vaudra moins : consommer ou stocker son solaire devient plus intéressant.",
+   "s": "Romande Energie",
+   "u": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/romande-energie-shifts-solar-power-buyback-pricing-15-minute"
+  },
+  {
+   "d": "27.08.2026",
+   "r": "Énergie et prix",
+   "sc": "ville",
+   "t": "Tarifs 2027 : Romande Energie baisse ses prix de près de 6 %",
+   "c": "Pour un ménage type de Morges consommant 2'000 kWh par an, la facture passe de CHF 747.- en 2026 à CHF 704.- en 2027.",
+   "v": "Bonne nouvelle pour la facture, sans changer l'intérêt de produire soi-même.",
+   "s": "Romande Energie",
+   "u": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf"
+  },
+  {
+   "d": "29.07.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : le solaire et l'éolien dépassent les énergies fossiles",
+   "c": "Les prix négatifs persistent malgré tout : on en a compté 299 heures au premier semestre 2026, contre 389 un an plus tôt.",
+   "v": "Quand le marché déborde de solaire à midi, l'électricité revendue vaut peu. Une batterie garde votre production pour le soir.",
+   "s": "Euronews",
+   "u": "https://fr.euronews.com/2026/07/29/allemagne-eolien-et-solaire-depassent-les-fossiles-mais-les-prix-negatifs-persistent"
+  },
+  {
+   "d": "2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : 12 GW de nouvelles centrales à gaz en appel d'offres",
+   "c": "Berlin a obtenu un accord de principe de la Commission européenne. Les centrales devront être entièrement décarbonées au plus tard en 2045.",
+   "v": "Ces centrales doivent sécuriser les périodes sans vent ni soleil, un enjeu partagé avec la Suisse en hiver.",
+   "s": "Opéra Énergie",
+   "u": "https://opera-energie.com/media/centrales-a-gaz-ue-autorise-allemagne-a-renforcer-ses-capacites-electriques/"
+  },
+  {
+   "d": "2026",
+   "r": "Aides",
+   "sc": "village",
+   "t": "Rétribution unique : 400 CHF par kW dès le 1er avril 2027",
+   "c": "Pour les installations de moins de 30 kW, la contribution liée à la puissance augmente de 40 francs par kW.",
+   "v": "Pour 10 kWc, environ CHF 400.- de plus.",
+   "s": "OFEN",
+   "u": "https://pubdb.bfe.admin.ch/fr/publication/download/12571"
+  },
+  {
+   "d": "27.11.2025",
+   "r": "Aides",
+   "sc": "village",
+   "t": "Vaux-sur-Morges : CHF 300.- par kWh de batterie",
+   "c": "La commune soutient les batteries couplées à une installation photovoltaïque, dans la limite du prix de la batterie.",
+   "v": "Une batterie de 7 kWh peut recevoir jusqu'à CHF 2'100.-.",
+   "s": "Commune de Vaux-sur-Morges",
+   "u": "https://www.vaux-sur-morges.ch/assets/actualites/5881bf9e1ec9c8fcaef701c58a0b4fc8.pdf"
+  },
+  {
+   "d": "2027",
+   "r": "Votre région",
+   "sc": "lavaux",
+   "t": "Lausanne garde 11 ct./kWh pour le solaire injecté",
+   "c": "Les installations de moins de 100 kW avec autoconsommation et garanties d'origine continuent de toucher 11 ct./kWh. Sans autoconsommation, le minimum est de 10 ct./kWh.",
+   "v": "Si vous êtes desservi par les SiL, vous êtes parmi les mieux payés de Suisse romande.",
+   "s": "Ville de Lausanne",
+   "u": "https://www.lausanne.ch/dam/jcr:aa8d6b43-0b2f-4dab-b15e-acbb02c9b0f3/fiche-tarifaire-reprise-2027.pdf"
+  },
+  {
+   "d": "27.05.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Rétribution minimale maintenue pour les petites installations",
+   "c": "Le Conseil fédéral garde les montants minimaux pour les installations de moins de 150 kW. Si le prix du marché descend plus bas, la différence est versée chaque trimestre.",
+   "v": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR"
+  }
+ ],
+ "AGENDA": [
+  [
+   "29.11.2026",
+   "Votation fédérale",
+   "4 objets, aucun sur l'énergie"
+  ],
+  [
+   "Hiver 2026",
+   "Conseil national",
+   "Examen de l'accord sur l'électricité avec l'UE"
+  ],
+  [
+   "01.01.2027",
+   "Nouvelle règle",
+   "Rémunération au prix du marché à l'heure"
+  ],
+  [
+   "28.02.2027",
+   "Votation fédérale",
+   "Date réservée"
+  ],
+  [
+   "01.04.2027",
+   "Aides",
+   "Rétribution unique à 400 CHF/kW"
+  ]
+ ],
+ "MK": [
+  {
+   "k": "RE",
+   "c": "#ef6a1f",
+   "n": "Revente Romande Energie",
+   "v": 3.89,
+   "p": 10.26,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "T1 2026",
+     10.26
+    ],
+    [
+     "T2 2026",
+     3.89
+    ]
+   ],
+   "s": "re",
+   "a": "Prix payé pour le solaire injecté, revu chaque trimestre. Sous 6 ct., le minimum légal s'applique."
+  },
+  {
+   "k": "SIL",
+   "c": "#2f6db5",
+   "n": "Revente SiL Lausanne",
+   "v": 11,
+   "p": 11,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2026",
+     11
+    ],
+    [
+     "2027",
+     11
+    ]
+   ],
+   "s": "sil",
+   "a": "Prix fixe pour les installations de moins de 100 kW avec autoconsommation."
+  },
+  {
+   "k": "SIG",
+   "c": "#c0392b",
+   "n": "Revente SIG Genève",
+   "v": 10.96,
+   "p": 10.96,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2025",
+     10.96
+    ],
+    [
+     "2026",
+     10.96
+    ]
+   ],
+   "s": "sig",
+   "a": "Rétribution fixe maintenue pour les petites et moyennes installations."
+  },
+  {
+   "k": "MIN",
+   "c": "#17191c",
+   "n": "Plancher légal < 30 kW",
+   "v": 6,
+   "p": 6,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2026",
+     6
+    ],
+    [
+     "2027",
+     6
+    ]
+   ],
+   "s": "min",
+   "a": "Minimum garanti par la Confédération pour les installations de moins de 30 kW."
+  },
+  {
+   "k": "CH",
+   "c": "#d52b1e",
+   "n": "Prix moyen de l'électricité",
+   "v": 26.5,
+   "p": 27.7,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2026",
+     27.7
+    ],
+    [
+     "2027",
+     26.5
+    ]
+   ],
+   "s": "px",
+   "a": "Tarif moyen d'un ménage suisse. C'est ce que vaut un kWh consommé chez soi."
+  },
+  {
+   "k": "RU",
+   "c": "#1f9d55",
+   "n": "Rétribution unique < 30 kW",
+   "v": 400,
+   "p": 360,
+   "u": "CHF/kW",
+   "h": [
+    [
+     "jusqu'au 31.3.27",
+     360
+    ],
+    [
+     "dès le 1.4.27",
+     400
+    ]
+   ],
+   "s": "ru",
+   "a": "Aide fédérale versée une fois, selon la puissance installée."
+  },
+  {
+   "k": "MOR",
+   "c": "#7a5af8",
+   "n": "Facture type à Morges",
+   "v": 704,
+   "p": 747,
+   "u": "CHF/an",
+   "h": [
+    [
+     "2026",
+     747
+    ],
+    [
+     "2027",
+     704
+    ]
+   ],
+   "s": "rep",
+   "a": "Ménage de 2'000 kWh par an, desservi par Romande Energie."
+  },
+  {
+   "k": "DE",
+   "c": "#3c3c3c",
+   "n": "Allemagne : nouveaux contrats",
+   "v": 34.87,
+   "p": 37.37,
+   "u": "c€/kWh",
+   "h": [
+    [
+     "2025",
+     37.37
+    ],
+    [
+     "janv. 2026",
+     34.87
+    ]
+   ],
+   "s": "de",
+   "a": "Prix moyen pour les nouveaux clients allemands, en baisse de 6,7 % en janvier 2026."
+  }
+ ],
+ "FACTS": [
+  [
+   "−62 %",
+   "La revente Romande Energie entre le T1 et le T2 2026, de 10.26 à 3.89 ct./kWh."
+  ],
+  [
+   "70,7 %",
+   "C'est le non au fonds climat le 8 mars 2026."
+  ],
+  [
+   "299 h",
+   "Heures de prix négatifs en Allemagne au premier semestre 2026."
+  ],
+  [
+   "12 GW",
+   "Nouvelles centrales à gaz mises en appel d'offres en Allemagne."
+  ],
+  [
+   "26.5 ct.",
+   "Ce que vaut en moyenne un kWh consommé chez soi en 2027."
+  ]
+ ],
+ "QZ": [
+  [
+   "Un kWh de ton solaire, consommé chez toi, vaut environ…",
+   [
+    "4 ct.",
+    "11 ct.",
+    "26 ct."
+   ],
+   2,
+   "C'est le prix moyen de l'électricité en 2027 : ce que tu n'achètes pas."
+  ],
+  [
+   "Si Romande Energie paie moins de 6 ct., que se passe-t-il ?",
+   [
+    "Rien",
+    "La différence t'est versée",
+    "Tu paies la différence"
+   ],
+   1,
+   "Le minimum légal est compensé à la fin de chaque trimestre."
+  ],
+  [
+   "Dès avril 2027, la rétribution unique (< 30 kW) passe à…",
+   [
+    "300 CHF/kW",
+    "360 CHF/kW",
+    "400 CHF/kW"
+   ],
+   2,
+   "Hausse de 40 CHF par kW, soit environ CHF 400.- pour 10 kWc."
+  ]
+ ],
+ "SRC": {
+  "re": "https://selectra.info/energie/actualites/marche/rachat-solaire-quart-heure-suisse-france",
+  "sil": "https://www.lausanne.ch/dam/jcr:aa8d6b43-0b2f-4dab-b15e-acbb02c9b0f3/fiche-tarifaire-reprise-2027.pdf",
+  "sip": "https://www.paudex.ch/files/1777529918-t_pdx_reprise-2026-12287.pdf",
+  "sig": "https://www.letemps.ch/economie/energie/pour-rentabiliser-son-installation-solaire-il-faudra-de-plus-en-plus-miser-sur-sa-propre-consommation",
+  "min": "https://www.newsd.admin.ch/newsd/message/attachments/91804.pdf",
+  "ru": "https://pubdb.bfe.admin.ch/fr/publication/download/12571",
+  "cf": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR",
+  "px": "https://www.admin.ch/fr/newnsb/1miE201yRzoA",
+  "re27": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/romande-energie-shifts-solar-power-buyback-pricing-15-minute",
+  "aew": "https://www.immobilier.ch/fr/actualite/tarifs-dynamiques-un-projet-pilote-livre-ses-premiers-enseignements-28733",
+  "vsm": "https://www.vaux-sur-morges.ch/assets/actualites/5881bf9e1ec9c8fcaef701c58a0b4fc8.pdf",
+  "ofen27": "https://pubdb.bfe.admin.ch/fr/publication/download/12628",
+  "vd": "https://www.vd.ch/environnement/energie/subventions-programme-batiments",
+  "ge": "https://pubdb.bfe.admin.ch/fr/publication/download/12355",
+  "de": "https://www.bundesregierung.de/breg-fr/actualites/baisse-des-prix-de-l-%C3%A9nergie-2359002",
+  "rep": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf"
+ }
+}
