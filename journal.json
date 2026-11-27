@@ -1,5 +1,5 @@
 {
- "updated": "26.11.2026 10:30",
+ "updated": "27.11.2026 06:44",
  "version": 1,
  "TARIFS": [
   {
@@ -132,6 +132,26 @@
   ]
  ],
  "JN": [
+  {
+   "d": "12.11.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "France : le prix spot de l'électricité grimpe à 534 € le MWh",
+   "c": "Le 9 novembre, le marché de gros français a dépassé 500 €/MWh. Le tarif réglementé de février 2027 devrait peu bouger, car il se calcule sur 24 mois déjà presque écoulés. La proposition officielle est attendue vers la mi-janvier.",
+   "v": "Ces pics d'hiver se répercutent sur les prix de gros suisses : chaque kWh produit et consommé chez soi échappe à ces variations.",
+   "s": "Selectra",
+   "u": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-22-mois-sur-24-joues"
+  },
+  {
+   "d": "04.06.2026",
+   "r": "Votre région",
+   "sc": "lavaux",
+   "t": "Lausanne garantit au moins 10 ct./kWh pour le solaire injecté jusqu'en 2033",
+   "c": "Dans son plan solaire, la Ville s'engage sur un prix plancher de reprise jusqu'en 2033. Sur plus de 60 % des toits sans enjeu patrimonial, une simple autorisation délivrée en moins de 30 jours suffit.",
+   "v": "Desservi par les SiL, vous connaissez votre prix de revente minimum pour plusieurs années : le calcul de rentabilité devient plus sûr.",
+   "s": "Ville de Lausanne",
+   "u": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784"
+  },
   {
    "d": "27.10.2026",
    "r": "Lois et votations",
@@ -454,20 +474,20 @@
  ],
  "FACTS": [
   [
+   "534 €",
+   "Prix spot de l'électricité en France le 9 novembre 2026, par MWh."
+  ],
+  [
    "−62 %",
    "La revente Romande Energie entre le T1 et le T2 2026, de 10.26 à 3.89 ct./kWh."
   ],
   [
-   "70,7 %",
-   "C'est le non au fonds climat le 8 mars 2026."
+   "2033",
+   "Jusqu'à cette date, Lausanne garantit au moins 10 ct./kWh pour le solaire injecté."
   ],
   [
    "299 h",
    "Heures de prix négatifs en Allemagne au premier semestre 2026."
-  ],
-  [
-   "12 GW",
-   "Nouvelles centrales à gaz mises en appel d'offres en Allemagne."
   ],
   [
    "26.5 ct.",
@@ -522,6 +542,7 @@
   "vd": "https://www.vd.ch/environnement/energie/subventions-programme-batiments",
   "ge": "https://pubdb.bfe.admin.ch/fr/publication/download/12355",
   "de": "https://www.bundesregierung.de/breg-fr/actualites/baisse-des-prix-de-l-%C3%A9nergie-2359002",
-  "rep": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf"
+  "rep": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf",
+  "sil33": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784"
  }
 }
