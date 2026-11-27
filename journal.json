@@ -133,34 +133,14 @@
  ],
  "JN": [
   {
-   "d": "12.11.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "France : le prix spot de l'électricité grimpe à 534 € le MWh",
-   "c": "Le 9 novembre, le marché de gros français a dépassé 500 €/MWh. Le tarif réglementé de février 2027 devrait peu bouger, car il se calcule sur 24 mois déjà presque écoulés. La proposition officielle est attendue vers la mi-janvier.",
-   "v": "Ces pics d'hiver se répercutent sur les prix de gros suisses : chaque kWh produit et consommé chez soi échappe à ces variations.",
-   "s": "Selectra",
-   "u": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-22-mois-sur-24-joues"
-  },
-  {
-   "d": "04.06.2026",
-   "r": "Votre région",
-   "sc": "lavaux",
-   "t": "Lausanne garantit au moins 10 ct./kWh pour le solaire injecté jusqu'en 2033",
-   "c": "Dans son plan solaire, la Ville s'engage sur un prix plancher de reprise jusqu'en 2033. Sur plus de 60 % des toits sans enjeu patrimonial, une simple autorisation délivrée en moins de 30 jours suffit.",
-   "v": "Desservi par les SiL, vous connaissez votre prix de revente minimum pour plusieurs années : le calcul de rentabilité devient plus sûr.",
-   "s": "Ville de Lausanne",
-   "u": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784"
-  },
-  {
-   "d": "27.10.2026",
+   "d": "29.11.2026",
    "r": "Lois et votations",
    "sc": "berne",
-   "t": "Accord sur l'électricité avec l'UE : la commission du Conseil des États dit oui",
-   "c": "Signé le 2 mars 2026, l'accord doit donner à la Suisse l'accès au marché européen de l'électricité. La commission de l'énergie du Conseil des États l'a soutenu par 6 voix contre 5. Le Conseil national doit encore l'examiner.",
-   "v": "À terme, chaque ménage pourrait choisir librement son fournisseur d'électricité.",
-   "s": "Parlement suisse",
-   "u": "https://www.parlament.ch/press-releases/Pages/mm-urek-s-2026-10-27.aspx"
+   "t": "Votation du 29 novembre : aucun objet sur l'énergie",
+   "c": "Les quatre objets portent sur l'AVS, les feux d'artifice, l'imposition des couples mariés et le matériel de guerre. Prochaine date de votation réservée : le 28 février 2027.",
+   "v": "Pas de changement à attendre pour vos tarifs ou vos aides à cette date.",
+   "s": "Confédération",
+   "u": "https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026"
   },
   {
    "d": "18.11.2026",
@@ -173,34 +153,24 @@
    "u": "https://fr.euronews.com/2026/11/18/allemagne-la-coalition-saccorde-sur-une-baisse-de-la-taxe-sur-lelectricite-des-2027"
   },
   {
-   "d": "11.03.2026",
+   "d": "12.11.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "France : le prix spot de l'électricité grimpe à 534 € le MWh",
+   "c": "Le 9 novembre, le marché de gros français a dépassé 500 €/MWh. Le tarif réglementé de février 2027 devrait peu bouger, car il se calcule sur 24 mois déjà presque écoulés. La proposition officielle est attendue vers la mi-janvier.",
+   "v": "Ces pics d'hiver se répercutent sur les prix de gros suisses : chaque kWh produit et consommé chez soi échappe à ces variations.",
+   "s": "Selectra",
+   "u": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-22-mois-sur-24-joues"
+  },
+  {
+   "d": "27.10.2026",
    "r": "Lois et votations",
    "sc": "berne",
-   "t": "Nucléaire : le Conseil des États veut lever l'interdiction de construire",
-   "c": "Par 26 voix contre 12, les sénateurs ont adopté le contre-projet du Conseil fédéral à l'initiative « Stop au blackout ». Le Conseil national en a débattu en juin. Un référendum est annoncé : le peuple devrait avoir le dernier mot.",
-   "v": "Rien ne change pour une installation solaire : le débat porte sur l'approvisionnement à long terme.",
+   "t": "Accord sur l'électricité avec l'UE : la commission du Conseil des États dit oui",
+   "c": "Signé le 2 mars 2026, l'accord doit donner à la Suisse l'accès au marché européen de l'électricité. La commission de l'énergie du Conseil des États l'a soutenu par 6 voix contre 5. Le Conseil national doit encore l'examiner.",
+   "v": "À terme, chaque ménage pourrait choisir librement son fournisseur d'électricité.",
    "s": "Parlement suisse",
-   "u": "https://www.parlament.ch/fr/services/news/Pages/2026/20260311122953643194158159026_bsf125.aspx"
-  },
-  {
-   "d": "29.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Votation du 29 novembre : aucun objet sur l'énergie",
-   "c": "Les quatre objets portent sur l'AVS, les feux d'artifice, l'imposition des couples mariés et le matériel de guerre. Prochaine date de votation réservée : le 28 février 2027.",
-   "v": "Pas de changement à attendre pour vos tarifs ou vos aides à cette date.",
-   "s": "Confédération",
-   "u": "https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026"
-  },
-  {
-   "d": "08.03.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Fonds climat : refus net dans les urnes",
-   "c": "Les Suisses ont rejeté l'initiative pour un fonds climat à 70,7 %, avec une participation de 55,5 %.",
-   "v": "Les aides existantes restent la référence : rétribution unique fédérale, programmes cantonaux et communaux.",
-   "s": "Blick",
-   "u": "https://www.blick.ch/fr/suisse/romande/un-refus-clair-les-suisses-refusent-a-71-linitiative-pour-un-fonds-climat-id21762189.html"
+   "u": "https://www.parlament.ch/press-releases/Pages/mm-urek-s-2026-10-27.aspx"
   },
   {
    "d": "27.08.2026",
@@ -233,24 +203,44 @@
    "u": "https://fr.euronews.com/2026/07/29/allemagne-eolien-et-solaire-depassent-les-fossiles-mais-les-prix-negatifs-persistent"
   },
   {
-   "d": "2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "Allemagne : 12 GW de nouvelles centrales à gaz en appel d'offres",
-   "c": "Berlin a obtenu un accord de principe de la Commission européenne. Les centrales devront être entièrement décarbonées au plus tard en 2045.",
-   "v": "Ces centrales doivent sécuriser les périodes sans vent ni soleil, un enjeu partagé avec la Suisse en hiver.",
-   "s": "Opéra Énergie",
-   "u": "https://opera-energie.com/media/centrales-a-gaz-ue-autorise-allemagne-a-renforcer-ses-capacites-electriques/"
+   "d": "04.06.2026",
+   "r": "Votre région",
+   "sc": "lavaux",
+   "t": "Lausanne garantit au moins 10 ct./kWh pour le solaire injecté jusqu'en 2033",
+   "c": "Dans son plan solaire, la Ville s'engage sur un prix plancher de reprise jusqu'en 2033. Sur plus de 60 % des toits sans enjeu patrimonial, une simple autorisation délivrée en moins de 30 jours suffit.",
+   "v": "Desservi par les SiL, vous connaissez votre prix de revente minimum pour plusieurs années : le calcul de rentabilité devient plus sûr.",
+   "s": "Ville de Lausanne",
+   "u": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784"
   },
   {
-   "d": "2026",
-   "r": "Aides",
-   "sc": "village",
-   "t": "Rétribution unique : 400 CHF par kW dès le 1er avril 2027",
-   "c": "Pour les installations de moins de 30 kW, la contribution liée à la puissance augmente de 40 francs par kW.",
-   "v": "Pour 10 kWc, environ CHF 400.- de plus.",
-   "s": "OFEN",
-   "u": "https://pubdb.bfe.admin.ch/fr/publication/download/12571"
+   "d": "27.05.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Rétribution minimale maintenue pour les petites installations",
+   "c": "Le Conseil fédéral garde les montants minimaux pour les installations de moins de 150 kW. Si le prix du marché descend plus bas, la différence est versée chaque trimestre.",
+   "v": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR"
+  },
+  {
+   "d": "11.03.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Nucléaire : le Conseil des États veut lever l'interdiction de construire",
+   "c": "Par 26 voix contre 12, les sénateurs ont adopté le contre-projet du Conseil fédéral à l'initiative « Stop au blackout ». Le Conseil national en a débattu en juin. Un référendum est annoncé : le peuple devrait avoir le dernier mot.",
+   "v": "Rien ne change pour une installation solaire : le débat porte sur l'approvisionnement à long terme.",
+   "s": "Parlement suisse",
+   "u": "https://www.parlament.ch/fr/services/news/Pages/2026/20260311122953643194158159026_bsf125.aspx"
+  },
+  {
+   "d": "08.03.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Fonds climat : refus net dans les urnes",
+   "c": "Les Suisses ont rejeté l'initiative pour un fonds climat à 70,7 %, avec une participation de 55,5 %.",
+   "v": "Les aides existantes restent la référence : rétribution unique fédérale, programmes cantonaux et communaux.",
+   "s": "Blick",
+   "u": "https://www.blick.ch/fr/suisse/romande/un-refus-clair-les-suisses-refusent-a-71-linitiative-pour-un-fonds-climat-id21762189.html"
   },
   {
    "d": "27.11.2025",
@@ -273,14 +263,24 @@
    "u": "https://www.lausanne.ch/dam/jcr:aa8d6b43-0b2f-4dab-b15e-acbb02c9b0f3/fiche-tarifaire-reprise-2027.pdf"
   },
   {
-   "d": "27.05.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Rétribution minimale maintenue pour les petites installations",
-   "c": "Le Conseil fédéral garde les montants minimaux pour les installations de moins de 150 kW. Si le prix du marché descend plus bas, la différence est versée chaque trimestre.",
-   "v": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR"
+   "d": "2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : 12 GW de nouvelles centrales à gaz en appel d'offres",
+   "c": "Berlin a obtenu un accord de principe de la Commission européenne. Les centrales devront être entièrement décarbonées au plus tard en 2045.",
+   "v": "Ces centrales doivent sécuriser les périodes sans vent ni soleil, un enjeu partagé avec la Suisse en hiver.",
+   "s": "Opéra Énergie",
+   "u": "https://opera-energie.com/media/centrales-a-gaz-ue-autorise-allemagne-a-renforcer-ses-capacites-electriques/"
+  },
+  {
+   "d": "2026",
+   "r": "Aides",
+   "sc": "village",
+   "t": "Rétribution unique : 400 CHF par kW dès le 1er avril 2027",
+   "c": "Pour les installations de moins de 30 kW, la contribution liée à la puissance augmente de 40 francs par kW.",
+   "v": "Pour 10 kWc, environ CHF 400.- de plus.",
+   "s": "OFEN",
+   "u": "https://pubdb.bfe.admin.ch/fr/publication/download/12571"
   }
  ],
  "AGENDA": [
