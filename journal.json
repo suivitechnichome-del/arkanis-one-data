@@ -161,6 +161,16 @@
    "u": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M"
   },
   {
+   "d": "20.11.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "France-Suisse : l'électricité s'échange désormais au quart d'heure à la frontière",
+   "c": "Le régulateur français a validé le passage de 24 à 96 créneaux d'échange infrajournaliers par jour à la frontière franco-suisse, un par quart d'heure, avec une clôture uniformisée à une heure avant livraison. Les règles s'appliquent depuis le 17 novembre 2026.",
+   "v": "Le marché bascule au quart d'heure, comme le rachat Romande Energie en 2027 : le moment où vous injectez pèse de plus en plus sur sa valeur.",
+   "s": "L'énergeek",
+   "u": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/"
+  },
+  {
    "d": "18.11.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -169,6 +179,16 @@
    "v": "Les prix de gros suisses suivent de près le marché allemand : ce qui s'y décide se ressent chez nous.",
    "s": "Euronews",
    "u": "https://fr.euronews.com/2026/11/18/allemagne-la-coalition-saccorde-sur-une-baisse-de-la-taxe-sur-lelectricite-des-2027"
+  },
+  {
+   "d": "18.11.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Pénurie d'électricité : le Conseil fédéral actualise ses mesures de dernier recours",
+   "c": "Berne a pris acte de mesures révisées en cas de pénurie grave : centrales de réserve thermiques commercialisées par Swissgrid et gestion centralisée des grandes centrales (10 MW et plus), avec restriction des exportations. Aucune mesure n'est en vigueur : l'approvisionnement est assuré.",
+   "v": "Rien ne change pour votre installation ni votre facture. Produire et stocker chez soi renforce toutefois votre autonomie en hiver.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu"
   },
   {
    "d": "12.11.2026",
@@ -279,16 +299,6 @@
    "v": "Les aides existantes restent la référence : rétribution unique fédérale, programmes cantonaux et communaux.",
    "s": "Blick",
    "u": "https://www.blick.ch/fr/suisse/romande/un-refus-clair-les-suisses-refusent-a-71-linitiative-pour-un-fonds-climat-id21762189.html"
-  },
-  {
-   "d": "27.11.2025",
-   "r": "Aides",
-   "sc": "village",
-   "t": "Vaux-sur-Morges : CHF 300.- par kWh de batterie",
-   "c": "La commune soutient les batteries couplées à une installation photovoltaïque, dans la limite du prix de la batterie.",
-   "v": "Une batterie de 7 kWh peut recevoir jusqu'à CHF 2'100.-.",
-   "s": "Commune de Vaux-sur-Morges",
-   "u": "https://www.vaux-sur-morges.ch/assets/actualites/5881bf9e1ec9c8fcaef701c58a0b4fc8.pdf"
   }
  ],
  "AGENDA": [
@@ -498,8 +508,8 @@
    "Producteurs solaires de Groupe E concernés par le rachat au quart d'heure dès 2027."
   ],
   [
-   "26.5 ct.",
-   "Ce que vaut en moyenne un kWh consommé chez soi en 2027."
+   "96",
+   "Créneaux d'échange par jour à la frontière franco-suisse depuis le 17.11.2026, contre 24 avant."
   ]
  ],
  "QZ": [
@@ -553,6 +563,8 @@
   "rep": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf",
   "sil33": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784",
   "ge27": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027",
-  "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb"
+  "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb",
+  "cre": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/",
+  "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu"
  }
 }
