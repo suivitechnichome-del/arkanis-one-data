@@ -1,5 +1,5 @@
 {
- "updated": "27.11.2026 06:44",
+ "updated": "28.11.2026 06:50",
  "version": 1,
  "TARIFS": [
   {
@@ -55,6 +55,14 @@
  ],
  "NEWS": [
   {
+   "d": "02.11.2026",
+   "tag": "Tarifs",
+   "t": "Groupe E passe au rachat au quart d'heure en 2027",
+   "s": "Frapp",
+   "k": "ge27",
+   "why": "Le surplus de midi vaudra moins. Consommer ou stocker devient plus rentable."
+  },
+  {
    "d": "27.08.2026",
    "tag": "Tarifs",
    "t": "Romande Energie passe au rachat au quart d'heure en 2027",
@@ -87,10 +95,10 @@
    "why": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti."
   },
   {
-   "d": "2026",
+   "d": "25.11.2026",
    "tag": "Subventions",
-   "t": "Rétribution unique : 400 CHF/kW dès le 1er avril 2027 pour < 30 kW",
-   "s": "OFEN",
+   "t": "Rétribution unique confirmée : 400 CHF/kW dès le 1er avril 2027 pour < 30 kW",
+   "s": "Conseil fédéral",
    "k": "ru",
    "why": "Hausse de 40 CHF/kW : environ CHF 400 de plus pour 10 kWc."
   },
@@ -115,7 +123,7 @@
   [
    "Confédération (Pronovo)",
    "Rétribution unique, installations < 30 kW",
-   "360 CHF/kW, puis 400 CHF/kW dès le 1.4.2027",
+   "360 CHF/kW, puis 400 CHF/kW dès le 1.4.2027 (confirmé le 25.11.2026)",
    "ru"
   ],
   [
@@ -143,6 +151,16 @@
    "u": "https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026"
   },
   {
+   "d": "25.11.2026",
+   "r": "Aides",
+   "sc": "village",
+   "t": "Rétribution unique : le Conseil fédéral confirme la hausse de 40 CHF par kW",
+   "c": "Le Conseil fédéral a adopté la révision des ordonnances sur l'énergie. Pour les installations de moins de 30 kW, la contribution liée à la puissance monte de 40 CHF/kW ; selon le rapport de l'OFEN, les nouveaux taux s'appliquent dès le 1er avril 2027.",
+   "v": "Pour une installation de 10 kWc, environ CHF 400.- d'aide fédérale en plus.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M"
+  },
+  {
    "d": "18.11.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -161,6 +179,26 @@
    "v": "Ces pics d'hiver se répercutent sur les prix de gros suisses : chaque kWh produit et consommé chez soi échappe à ces variations.",
    "s": "Selectra",
    "u": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-22-mois-sur-24-joues"
+  },
+  {
+   "d": "11.11.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "« Initiative sur le solaire » : le Conseil fédéral recommande le non",
+   "c": "L'initiative veut rendre obligatoire la pose de panneaux solaires sur les bâtiments et constructions adaptés. Le Conseil fédéral la rejette sans contre-projet ; le Parlement doit maintenant se prononcer, puis le peuple.",
+   "v": "Rien ne change pour l'instant : poser du solaire reste un choix libre, avec les aides actuelles.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb"
+  },
+  {
+   "d": "02.11.2026",
+   "r": "Énergie et prix",
+   "sc": "ville",
+   "t": "Groupe E rachètera le solaire au prix du quart d'heure dès 2027",
+   "c": "Dès le 1er janvier 2027, environ 30'000 producteurs de Groupe E verront leur prix de rachat suivre le marché toutes les 15 minutes, au lieu d'un tarif trimestriel. Le minimum légal de 6 ct./kWh reste garanti sous 30 kW.",
+   "v": "Comme chez Romande Energie, le surplus de midi vaudra moins : consommer ou stocker sa production devient plus intéressant.",
+   "s": "Frapp",
+   "u": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027"
   },
   {
    "d": "27.10.2026",
@@ -251,36 +289,6 @@
    "v": "Une batterie de 7 kWh peut recevoir jusqu'à CHF 2'100.-.",
    "s": "Commune de Vaux-sur-Morges",
    "u": "https://www.vaux-sur-morges.ch/assets/actualites/5881bf9e1ec9c8fcaef701c58a0b4fc8.pdf"
-  },
-  {
-   "d": "2027",
-   "r": "Votre région",
-   "sc": "lavaux",
-   "t": "Lausanne garde 11 ct./kWh pour le solaire injecté",
-   "c": "Les installations de moins de 100 kW avec autoconsommation et garanties d'origine continuent de toucher 11 ct./kWh. Sans autoconsommation, le minimum est de 10 ct./kWh.",
-   "v": "Si vous êtes desservi par les SiL, vous êtes parmi les mieux payés de Suisse romande.",
-   "s": "Ville de Lausanne",
-   "u": "https://www.lausanne.ch/dam/jcr:aa8d6b43-0b2f-4dab-b15e-acbb02c9b0f3/fiche-tarifaire-reprise-2027.pdf"
-  },
-  {
-   "d": "2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "Allemagne : 12 GW de nouvelles centrales à gaz en appel d'offres",
-   "c": "Berlin a obtenu un accord de principe de la Commission européenne. Les centrales devront être entièrement décarbonées au plus tard en 2045.",
-   "v": "Ces centrales doivent sécuriser les périodes sans vent ni soleil, un enjeu partagé avec la Suisse en hiver.",
-   "s": "Opéra Énergie",
-   "u": "https://opera-energie.com/media/centrales-a-gaz-ue-autorise-allemagne-a-renforcer-ses-capacites-electriques/"
-  },
-  {
-   "d": "2026",
-   "r": "Aides",
-   "sc": "village",
-   "t": "Rétribution unique : 400 CHF par kW dès le 1er avril 2027",
-   "c": "Pour les installations de moins de 30 kW, la contribution liée à la puissance augmente de 40 francs par kW.",
-   "v": "Pour 10 kWc, environ CHF 400.- de plus.",
-   "s": "OFEN",
-   "u": "https://pubdb.bfe.admin.ch/fr/publication/download/12571"
   }
  ],
  "AGENDA": [
@@ -486,8 +494,8 @@
    "Jusqu'à cette date, Lausanne garantit au moins 10 ct./kWh pour le solaire injecté."
   ],
   [
-   "299 h",
-   "Heures de prix négatifs en Allemagne au premier semestre 2026."
+   "30'000",
+   "Producteurs solaires de Groupe E concernés par le rachat au quart d'heure dès 2027."
   ],
   [
    "26.5 ct.",
@@ -516,14 +524,14 @@
    "Le minimum légal est compensé à la fin de chaque trimestre."
   ],
   [
-   "Dès avril 2027, la rétribution unique (< 30 kW) passe à…",
+   "En 2027, quel fournisseur romand passe aussi au rachat solaire au quart d'heure ?",
    [
-    "300 CHF/kW",
-    "360 CHF/kW",
-    "400 CHF/kW"
+    "SiL Lausanne",
+    "Groupe E",
+    "SIG"
    ],
-   2,
-   "Hausse de 40 CHF par kW, soit environ CHF 400.- pour 10 kWc."
+   1,
+   "Groupe E rejoint Romande Energie : le prix suivra le marché toutes les 15 minutes."
   ]
  ],
  "SRC": {
@@ -532,7 +540,7 @@
   "sip": "https://www.paudex.ch/files/1777529918-t_pdx_reprise-2026-12287.pdf",
   "sig": "https://www.letemps.ch/economie/energie/pour-rentabiliser-son-installation-solaire-il-faudra-de-plus-en-plus-miser-sur-sa-propre-consommation",
   "min": "https://www.newsd.admin.ch/newsd/message/attachments/91804.pdf",
-  "ru": "https://pubdb.bfe.admin.ch/fr/publication/download/12571",
+  "ru": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
   "cf": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR",
   "px": "https://www.admin.ch/fr/newnsb/1miE201yRzoA",
   "re27": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/romande-energie-shifts-solar-power-buyback-pricing-15-minute",
@@ -543,6 +551,8 @@
   "ge": "https://pubdb.bfe.admin.ch/fr/publication/download/12355",
   "de": "https://www.bundesregierung.de/breg-fr/actualites/baisse-des-prix-de-l-%C3%A9nergie-2359002",
   "rep": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf",
-  "sil33": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784"
+  "sil33": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784",
+  "ge27": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027",
+  "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb"
  }
 }
