@@ -225,6 +225,16 @@
    "u": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027"
   },
   {
+   "d": "28.10.2026",
+   "r": "Aides",
+   "sc": "village",
+   "t": "Aides au bâtiment : un seul programme fédéral dès 2028",
+   "c": "Berne a mis en consultation la fusion du Programme Bâtiments et du Programme d'impulsion, financés désormais par la seule taxe CO2, avec 410 millions de francs par an au maximum jusqu'en 2034. L'accent porte sur le remplacement des chauffages fossiles par du renouvelable et sur l'enveloppe des bâtiments. Consultation jusqu'au 11 février 2027, entrée en vigueur prévue le 1er janvier 2028.",
+   "v": "En 2027, les aides cantonales actuelles (par ex. pour remplacer une chaudière par une PAC) restent régies par les règles en vigueur ; les barèmes pourraient changer dès 2028.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
+  },
+  {
    "d": "27.10.2026",
    "r": "Lois et votations",
    "sc": "berne",
@@ -293,16 +303,6 @@
    "v": "Rien ne change pour une installation solaire : le débat porte sur l'approvisionnement à long terme.",
    "s": "Parlement suisse",
    "u": "https://www.parlament.ch/fr/services/news/Pages/2026/20260311122953643194158159026_bsf125.aspx"
-  },
-  {
-   "d": "08.03.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Fonds climat : refus net dans les urnes",
-   "c": "Les Suisses ont rejeté l'initiative pour un fonds climat à 70,7 %, avec une participation de 55,5 %.",
-   "v": "Les aides existantes restent la référence : rétribution unique fédérale, programmes cantonaux et communaux.",
-   "s": "Blick",
-   "u": "https://www.blick.ch/fr/suisse/romande/un-refus-clair-les-suisses-refusent-a-71-linitiative-pour-un-fonds-climat-id21762189.html"
   }
  ],
  "AGENDA": [
@@ -324,7 +324,7 @@
   [
    "11.02.2027",
    "Consultation",
-   "Fin de la consultation sur la refonte des aides fédérales au bâtiment"
+   "Fin de la consultation sur les aides fédérales au bâtiment"
   ],
   [
    "28.02.2027",
@@ -335,6 +335,11 @@
    "01.04.2027",
    "Aides",
    "Rétribution unique à 400 CHF/kW"
+  ],
+  [
+   "01.01.2028",
+   "Aides",
+   "Nouveau programme fédéral d'encouragement du bâtiment (prévu)"
   ]
  ],
  "MK": [
@@ -579,6 +584,6 @@
   "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb",
   "cre": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/",
   "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu",
-  "oene28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
+  "bat28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
  }
 }
