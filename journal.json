@@ -1,5 +1,5 @@
 {
- "updated": "28.11.2026 06:50",
+ "updated": "29.11.2026 06:50",
  "version": 1,
  "TARIFS": [
   {
@@ -16,6 +16,10 @@
     [
      "T2 2026",
      3.89
+    ],
+    [
+     "T3 2026",
+     8.54
     ]
    ],
    "per": "2026"
@@ -318,6 +322,11 @@
    "Rémunération au prix du marché à l'heure"
   ],
   [
+   "11.02.2027",
+   "Consultation",
+   "Fin de la consultation sur la refonte des aides fédérales au bâtiment"
+  ],
+  [
    "28.02.2027",
    "Votation fédérale",
    "Date réservée"
@@ -333,8 +342,8 @@
    "k": "RE",
    "c": "#ef6a1f",
    "n": "Revente Romande Energie",
-   "v": 3.89,
-   "p": 10.26,
+   "v": 8.54,
+   "p": 3.89,
    "u": "ct./kWh",
    "h": [
     [
@@ -344,6 +353,10 @@
     [
      "T2 2026",
      3.89
+    ],
+    [
+     "T3 2026",
+     8.54
     ]
    ],
    "s": "re",
@@ -545,7 +558,7 @@
   ]
  ],
  "SRC": {
-  "re": "https://selectra.info/energie/actualites/marche/rachat-solaire-quart-heure-suisse-france",
+  "re": "https://www.romande-energie.ch/solaire/prix-de-reprise",
   "sil": "https://www.lausanne.ch/dam/jcr:aa8d6b43-0b2f-4dab-b15e-acbb02c9b0f3/fiche-tarifaire-reprise-2027.pdf",
   "sip": "https://www.paudex.ch/files/1777529918-t_pdx_reprise-2026-12287.pdf",
   "sig": "https://www.letemps.ch/economie/energie/pour-rentabiliser-son-installation-solaire-il-faudra-de-plus-en-plus-miser-sur-sa-propre-consommation",
@@ -565,6 +578,7 @@
   "ge27": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027",
   "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb",
   "cre": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/",
-  "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu"
+  "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu",
+  "oene28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
  }
 }
