@@ -1,5 +1,5 @@
 {
- "updated": "29.11.2026 06:50",
+ "updated": "01.12.2026 06:50",
  "version": 1,
  "TARIFS": [
   {
@@ -155,6 +155,16 @@
    "u": "https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026"
   },
   {
+   "d": "27.11.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Session d'hiver : l'accord sur l'électricité arrive au Conseil des États",
+   "c": "Le Parlement siège du 30 novembre au 18 décembre. Le Conseil des États doit se prononcer sur l'accord sur l'électricité avec l'UE en début de deuxième semaine, après un oui serré de sa commission (6 voix contre 5). Le Conseil national entame l'examen du paquet d'accords avec l'UE le 7 décembre.",
+   "v": "Rien ne change encore pour votre facture : l'ouverture du marché aux ménages dépend de la suite du débat et d'un éventuel vote populaire.",
+   "s": "Swissinfo",
+   "u": "https://www.swissinfo.ch/fre/politique-suisse/lue-une-%C3%A9lection-et-encore-et-toujours-des-questions-dargent-au-programme-de-la-session-dhiver/92427892"
+  },
+  {
    "d": "25.11.2026",
    "r": "Aides",
    "sc": "village",
@@ -235,16 +245,6 @@
    "u": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
   },
   {
-   "d": "27.10.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Accord sur l'électricité avec l'UE : la commission du Conseil des États dit oui",
-   "c": "Signé le 2 mars 2026, l'accord doit donner à la Suisse l'accès au marché européen de l'électricité. La commission de l'énergie du Conseil des États l'a soutenu par 6 voix contre 5. Le Conseil national doit encore l'examiner.",
-   "v": "À terme, chaque ménage pourrait choisir librement son fournisseur d'électricité.",
-   "s": "Parlement suisse",
-   "u": "https://www.parlament.ch/press-releases/Pages/mm-urek-s-2026-10-27.aspx"
-  },
-  {
    "d": "27.08.2026",
    "r": "Énergie et prix",
    "sc": "ville",
@@ -307,14 +307,14 @@
  ],
  "AGENDA": [
   [
-   "29.11.2026",
-   "Votation fédérale",
-   "4 objets, aucun sur l'énergie"
+   "07.12.2026",
+   "Parlement",
+   "Le Conseil national entame l'examen du paquet d'accords avec l'UE ; le Conseil des États traite l'accord sur l'électricité dans la même semaine"
   ],
   [
-   "Hiver 2026",
-   "Conseil national",
-   "Examen de l'accord sur l'électricité avec l'UE"
+   "18.12.2026",
+   "Parlement",
+   "Fin de la session d'hiver"
   ],
   [
    "01.01.2027",
