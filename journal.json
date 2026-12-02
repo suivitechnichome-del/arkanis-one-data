@@ -59,6 +59,14 @@
  ],
  "NEWS": [
   {
+   "d": "30.11.2026",
+   "tag": "Loi",
+   "t": "Session d'hiver : accord sur l'électricité et centrales de réserve au Conseil des États",
+   "s": "OFEN",
+   "k": "sess",
+   "why": "Pas d'effet immédiat ; à terme, libre choix du fournisseur possible."
+  },
+  {
    "d": "02.11.2026",
    "tag": "Tarifs",
    "t": "Groupe E passe au rachat au quart d'heure en 2027",
@@ -337,6 +345,11 @@
    "Rétribution unique à 400 CHF/kW"
   ],
   [
+   "Mi-2027",
+   "Parlement",
+   "Crédit de 2.18 milliards pour quatre centrales de réserve"
+  ],
+  [
    "01.01.2028",
    "Aides",
    "Nouveau programme fédéral d'encouragement du bâtiment (prévu)"
@@ -584,6 +597,7 @@
   "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb",
   "cre": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/",
   "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu",
-  "bat28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
+  "bat28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA",
+  "sess": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/"
  }
 }
