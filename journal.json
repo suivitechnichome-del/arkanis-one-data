@@ -44,9 +44,9 @@
    "k": "sig",
    "c": "GE",
    "g": "SIG",
-   "m": "Prix fixe, petites et moyennes installations",
+   "m": "Prix fixe, petites et moyennes installations (< 100 kWc)",
    "v": 10.96,
-   "per": "2026"
+   "per": "2026 et 2027"
   },
   {
    "k": "min",
@@ -65,6 +65,14 @@
    "s": "État de Genève",
    "k": "gerts",
    "why": "Les tarifs 2026 restent valables pour l'instant ; comparez réseau thermique et PAC avec des prix définitifs."
+  },
+  {
+   "d": "25.11.2026",
+   "tag": "Loi",
+   "t": "RCP et CEL : frais de création plus facturés à part dès 2027",
+   "s": "Conseil fédéral",
+   "k": "rcp27",
+   "why": "Lancer un regroupement solaire entre voisins coûte moins cher."
   },
   {
    "d": "30.11.2026",
@@ -202,6 +210,16 @@
   },
   {
    "d": "25.11.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "RCP et CEL : plus de frais facturés à part pour leur création dès 2027",
+   "c": "Avec la révision des ordonnances adoptée le 25 novembre, les coûts qu'un gestionnaire de réseau supporte pour mettre en place un regroupement de consommation propre (RCP) ou une communauté électrique locale (CEL) deviennent des coûts de réseau ordinaires. Ils ne pourront plus être facturés individuellement aux participants. Entrée en vigueur le 1er janvier 2027.",
+   "v": "Partager votre solaire avec vos voisins ou les logements d'un immeuble coûtera moins cher à lancer : un frein de moins pour les projets en copropriété.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M"
+  },
+  {
+   "d": "25.11.2026",
    "r": "Aides",
    "sc": "village",
    "t": "Rétribution unique : le Conseil fédéral confirme la hausse de 40 CHF par kW",
@@ -309,16 +327,6 @@
    "v": "Desservi par les SiL, vous connaissez votre prix de revente minimum pour plusieurs années : le calcul de rentabilité devient plus sûr.",
    "s": "Ville de Lausanne",
    "u": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784"
-  },
-  {
-   "d": "27.05.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Rétribution minimale maintenue pour les petites installations",
-   "c": "Le Conseil fédéral garde les montants minimaux pour les installations de moins de 150 kW. Si le prix du marché descend plus bas, la différence est versée chaque trimestre.",
-   "v": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR"
   }
  ],
  "AGENDA": [
@@ -335,7 +343,7 @@
   [
    "01.01.2027",
    "Nouvelle règle",
-   "Rémunération au prix du marché à l'heure"
+   "Rémunération au prix du marché à l'heure ; frais de création des RCP et CEL intégrés aux coûts de réseau"
   ],
   [
    "11.02.2027",
@@ -423,10 +431,14 @@
     [
      "2026",
      10.96
+    ],
+    [
+     "2027",
+     10.96
     ]
    ],
-   "s": "sig",
-   "a": "Rétribution fixe maintenue pour les petites et moyennes installations."
+   "s": "sig27",
+   "a": "Rétribution fixe pour les installations de moins de 100 kWc, inchangée en 2027."
   },
   {
    "k": "MIN",
@@ -607,6 +619,8 @@
   "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu",
   "bat28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA",
   "sess": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/",
+  "sig27": "https://ww2.sig-ge.ch/sites/default/files/2026-08/20260826_SIG_tarifs_elec.pdf",
+  "rcp27": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
   "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
  }
 }
