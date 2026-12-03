@@ -1,5 +1,5 @@
 {
- "updated": "02.12.2026 06:45",
+ "updated": "03.12.2026 06:50",
  "version": 1,
  "TARIFS": [
   {
@@ -58,6 +58,14 @@
   }
  ],
  "NEWS": [
+  {
+   "d": "02.12.2026",
+   "tag": "Tarifs",
+   "t": "Genève : tarifs 2027 du chauffage à distance SIG en attente d'un audit",
+   "s": "État de Genève",
+   "k": "gerts",
+   "why": "Les tarifs 2026 restent valables pour l'instant ; comparez réseau thermique et PAC avec des prix définitifs."
+  },
   {
    "d": "30.11.2026",
    "tag": "Loi",
@@ -152,6 +160,16 @@
   ]
  ],
  "JN": [
+  {
+   "d": "02.12.2026",
+   "r": "Votre région",
+   "sc": "ville",
+   "t": "Genève : les tarifs 2027 du chauffage à distance SIG mis en attente",
+   "c": "Le Conseil d'État genevois diffère l'approbation des tarifs 2027 des réseaux thermiques structurants de SIG, le temps que la Cour des comptes audite la transparence de leur calcul. Les tarifs 2026 restent appliqués jusqu'à nouvel avis.",
+   "v": "Si vous êtes raccordé au chauffage à distance à Genève, votre prix 2026 continue pour l'instant. Si vous hésitez entre réseau thermique et pompe à chaleur, comparez avec des tarifs définitifs.",
+   "s": "État de Genève",
+   "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
+  },
   {
    "d": "30.11.2026",
    "r": "Lois et votations",
@@ -281,16 +299,6 @@
    "v": "Bonne nouvelle pour la facture, sans changer l'intérêt de produire soi-même.",
    "s": "Romande Energie",
    "u": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf"
-  },
-  {
-   "d": "29.07.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "Allemagne : le solaire et l'éolien dépassent les énergies fossiles",
-   "c": "Les prix négatifs persistent malgré tout : on en a compté 299 heures au premier semestre 2026, contre 389 un an plus tôt.",
-   "v": "Quand le marché déborde de solaire à midi, l'électricité revendue vaut peu. Une batterie garde votre production pour le soir.",
-   "s": "Euronews",
-   "u": "https://fr.euronews.com/2026/07/29/allemagne-eolien-et-solaire-depassent-les-fossiles-mais-les-prix-negatifs-persistent"
   },
   {
    "d": "04.06.2026",
@@ -598,6 +606,7 @@
   "cre": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/",
   "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu",
   "bat28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA",
-  "sess": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/"
+  "sess": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/",
+  "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
  }
 }
