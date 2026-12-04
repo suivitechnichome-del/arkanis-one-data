@@ -189,6 +189,16 @@
    "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
   },
   {
+   "d": "02.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : le tarif fixe maintenu pour les petites toitures solaires",
+   "c": "À Berlin, la coalition s'est entendue fin novembre sur la réforme de la loi sur les énergies renouvelables (EEG). Les nouvelles installations en toiture jusqu'à 20 kWc garderaient un tarif de rachat fixe, et les petites installations échapperaient à la limitation de puissance injectée. Le texte doit encore être voté puis validé par la Commission européenne.",
+   "v": "Aucun effet direct en Suisse. L'Allemagne protège ses petits producteurs alors que la Suisse passe au prix du marché en 2027 : chez nous, le plancher de 6 ct./kWh reste le filet de sécurité sous 30 kW.",
+   "s": "Cleanthinking",
+   "u": "https://www.cleanthinking.de/eeg-2027-wirkleistungsbegrenzung-einigung/"
+  },
+  {
    "d": "30.11.2026",
    "r": "Lois et votations",
    "sc": "berne",
@@ -207,6 +217,16 @@
    "v": "Rien ne change encore pour votre facture : l'ouverture du marché aux ménages dépend de la suite du débat et d'un éventuel vote populaire.",
    "s": "Swissinfo",
    "u": "https://www.swissinfo.ch/fre/politique-suisse/lue-une-%C3%A9lection-et-encore-et-toujours-des-questions-dargent-au-programme-de-la-session-dhiver/92427892"
+  },
+  {
+   "d": "27.11.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : la baisse de la taxe sur l'électricité votée pour 2027",
+   "c": "Le Bundestag a adopté le 27 novembre l'extension de la baisse de la taxe sur l'électricité à tous les ménages et entreprises. Elle passe de 2,05 à 0,1 centime d'euro par kWh, le minimum européen, pour toute l'année 2027. Berlin souhaite la prolonger ensuite.",
+   "v": "La mesure allège la facture des clients allemands, pas le prix de gros qui influence les tarifs suisses : pas d'effet direct attendu sur votre tarif 2027.",
+   "s": "Gouvernement fédéral allemand",
+   "u": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
   },
   {
    "d": "25.11.2026",
@@ -237,16 +257,6 @@
    "v": "Le marché bascule au quart d'heure, comme le rachat Romande Energie en 2027 : le moment où vous injectez pèse de plus en plus sur sa valeur.",
    "s": "L'énergeek",
    "u": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/"
-  },
-  {
-   "d": "18.11.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "Allemagne : la taxe sur l'électricité baissera pour tous dès 2027",
-   "c": "La coalition au pouvoir à Berlin s'est entendue pour étendre la baisse de la taxe sur l'électricité à l'ensemble des consommateurs à partir de 2027.",
-   "v": "Les prix de gros suisses suivent de près le marché allemand : ce qui s'y décide se ressent chez nous.",
-   "s": "Euronews",
-   "u": "https://fr.euronews.com/2026/11/18/allemagne-la-coalition-saccorde-sur-une-baisse-de-la-taxe-sur-lelectricite-des-2027"
   },
   {
    "d": "18.11.2026",
@@ -307,16 +317,6 @@
    "v": "En 2027, les aides cantonales actuelles (par ex. pour remplacer une chaudière par une PAC) restent régies par les règles en vigueur ; les barèmes pourraient changer dès 2028.",
    "s": "Conseil fédéral",
    "u": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
-  },
-  {
-   "d": "27.08.2026",
-   "r": "Énergie et prix",
-   "sc": "ville",
-   "t": "Romande Energie rachètera le solaire au quart d'heure en 2027",
-   "c": "Le prix de reprise suivra le marché quart d'heure par quart d'heure. Au premier semestre 2026, il est déjà passé de 10.26 à 3.89 ct./kWh d'un trimestre à l'autre.",
-   "v": "Le surplus vendu à midi vaudra moins : consommer ou stocker son solaire devient plus intéressant.",
-   "s": "Romande Energie",
-   "u": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/romande-energie-shifts-solar-power-buyback-pricing-15-minute"
   },
   {
    "d": "27.08.2026",
@@ -557,10 +557,6 @@
    "Prix spot de l'électricité en France le 9 novembre 2026, par MWh."
   ],
   [
-   "−62 %",
-   "La revente Romande Energie entre le T1 et le T2 2026, de 10.26 à 3.89 ct./kWh."
-  ],
-  [
    "30'000",
    "Producteurs solaires de Groupe E concernés par le rachat au quart d'heure dès 2027."
   ],
@@ -571,6 +567,10 @@
   [
    "37'378",
    "Signatures de la pétition pour garder le plancher de rétribution solaire, remise le 3 décembre 2026."
+  ],
+  [
+   "0,1 ct.",
+   "Taxe allemande sur l'électricité en 2027 (centime d'euro par kWh), contre 2,05 ct. aujourd'hui."
   ]
  ],
  "QZ": [
@@ -633,6 +633,8 @@
   "rcp27": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
   "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026",
   "petsol": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7",
-  "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz"
+  "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz",
+  "eeg27": "https://www.cleanthinking.de/eeg-2027-wirkleistungsbegrenzung-einigung/",
+  "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
  }
 }
