@@ -1,5 +1,5 @@
 {
- "updated": "03.12.2026 06:50",
+ "updated": "04.12.2026 06:45",
  "version": 1,
  "TARIFS": [
   {
@@ -169,6 +169,16 @@
  ],
  "JN": [
   {
+   "d": "03.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Plancher solaire : une pétition de 37'378 signatures remise avant le débat aux États",
+   "c": "La communauté d'intérêts Solar Friends, soutenue par Swissolar, a remis sa pétition au sénateur Damian Müller. Elle demande de maintenir la rétribution minimale du solaire injecté, que le Conseil fédéral veut supprimer dans le cadre de l'accord sur l'électricité avec l'UE. Le Conseil des États en débat le 7 décembre.",
+   "v": "Le prix plancher de 6 ct./kWh reste en vigueur en 2027 pour les installations de moins de 150 kW. Son avenir à plus long terme se joue au Parlement : pour rentabiliser une installation, misez d'abord sur l'autoconsommation (batterie, PAC, borne).",
+   "s": "Blick",
+   "u": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7"
+  },
+  {
    "d": "02.12.2026",
    "r": "Votre région",
    "sc": "ville",
@@ -187,16 +197,6 @@
    "v": "Aucun effet immédiat sur votre facture. La réserve d'hiver est financée par les consommateurs ; produire et stocker votre propre courant réduit votre dépendance au réseau en hiver comme en été.",
    "s": "energeia+ (OFEN)",
    "u": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/"
-  },
-  {
-   "d": "29.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Votation du 29 novembre : aucun objet sur l'énergie",
-   "c": "Les quatre objets portent sur l'AVS, les feux d'artifice, l'imposition des couples mariés et le matériel de guerre. Prochaine date de votation réservée : le 28 février 2027.",
-   "v": "Pas de changement à attendre pour vos tarifs ou vos aides à cette date.",
-   "s": "Confédération",
-   "u": "https://www.admin.ch/fr/votation-populaire-du-29-novembre-2026"
   },
   {
    "d": "27.11.2026",
@@ -259,6 +259,16 @@
    "u": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu"
   },
   {
+   "d": "18.11.2026",
+   "r": "Énergie et prix",
+   "sc": "berne",
+   "t": "Tarifs de base : Berne veut mieux encadrer les achats d'électricité des fournisseurs",
+   "c": "Le Conseil fédéral met en consultation une révision de l'ordonnance sur l'approvisionnement en électricité. Les fournisseurs devront suivre des règles plus claires pour constituer leur portefeuille d'achats, et tous les gains et pertes liés à ces achats seront pris en compte dans les tarifs de base. Consultation jusqu'au 29 janvier 2027, entrée en vigueur prévue le 1er juillet 2027.",
+   "v": "Si vous êtes client de l'approvisionnement de base, vos tarifs devraient refléter plus fidèlement les coûts réels et mieux vous protéger des à-coups du marché. Aucun changement sur votre facture avant 2028.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz"
+  },
+  {
    "d": "12.11.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -317,23 +327,13 @@
    "v": "Bonne nouvelle pour la facture, sans changer l'intérêt de produire soi-même.",
    "s": "Romande Energie",
    "u": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf"
-  },
-  {
-   "d": "04.06.2026",
-   "r": "Votre région",
-   "sc": "lavaux",
-   "t": "Lausanne garantit au moins 10 ct./kWh pour le solaire injecté jusqu'en 2033",
-   "c": "Dans son plan solaire, la Ville s'engage sur un prix plancher de reprise jusqu'en 2033. Sur plus de 60 % des toits sans enjeu patrimonial, une simple autorisation délivrée en moins de 30 jours suffit.",
-   "v": "Desservi par les SiL, vous connaissez votre prix de revente minimum pour plusieurs années : le calcul de rentabilité devient plus sûr.",
-   "s": "Ville de Lausanne",
-   "u": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784"
   }
  ],
  "AGENDA": [
   [
    "07.12.2026",
    "Parlement",
-   "Le Conseil national entame l'examen du paquet d'accords avec l'UE ; le Conseil des États traite l'accord sur l'électricité dans la même semaine"
+   "Le Conseil des États débat de l'accord sur l'électricité avec l'UE, dont le maintien du plancher de rétribution solaire ; le Conseil national entame l'examen du paquet d'accords avec l'UE"
   ],
   [
    "18.12.2026",
@@ -344,6 +344,11 @@
    "01.01.2027",
    "Nouvelle règle",
    "Rémunération au prix du marché à l'heure ; frais de création des RCP et CEL intégrés aux coûts de réseau"
+  ],
+  [
+   "29.01.2027",
+   "Consultation",
+   "Fin de la consultation sur les règles de calcul des tarifs de l'approvisionnement de base"
   ],
   [
    "11.02.2027",
@@ -364,6 +369,11 @@
    "Mi-2027",
    "Parlement",
    "Crédit de 2.18 milliards pour quatre centrales de réserve"
+  ],
+  [
+   "01.07.2027",
+   "Nouvelle règle",
+   "Entrée en vigueur prévue des nouvelles règles sur les tarifs de l'approvisionnement de base"
   ],
   [
    "01.01.2028",
@@ -551,16 +561,16 @@
    "La revente Romande Energie entre le T1 et le T2 2026, de 10.26 à 3.89 ct./kWh."
   ],
   [
-   "2033",
-   "Jusqu'à cette date, Lausanne garantit au moins 10 ct./kWh pour le solaire injecté."
-  ],
-  [
    "30'000",
    "Producteurs solaires de Groupe E concernés par le rachat au quart d'heure dès 2027."
   ],
   [
    "131,3 mio",
    "Crédits additionnels pour les centrales de réserve examinés par le Conseil des États en décembre 2026."
+  ],
+  [
+   "37'378",
+   "Signatures de la pétition pour garder le plancher de rétribution solaire, remise le 3 décembre 2026."
   ]
  ],
  "QZ": [
@@ -585,14 +595,14 @@
    "Le minimum légal est compensé à la fin de chaque trimestre."
   ],
   [
-   "En 2027, quel fournisseur romand passe aussi au rachat solaire au quart d'heure ?",
+   "Que prévoit le Conseil fédéral pour le plancher de rétribution solaire avec l'accord sur l'électricité ?",
    [
-    "SiL Lausanne",
-    "Groupe E",
-    "SIG"
+    "Le doubler",
+    "Le supprimer après une transition",
+    "L'étendre à toutes les installations"
    ],
    1,
-   "Groupe E rejoint Romande Energie : le prix suivra le marché toutes les 15 minutes."
+   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le Conseil des États en débat le 7 décembre 2026."
   ]
  ],
  "SRC": {
@@ -621,6 +631,8 @@
   "sess": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/",
   "sig27": "https://ww2.sig-ge.ch/sites/default/files/2026-08/20260826_SIG_tarifs_elec.pdf",
   "rcp27": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
-  "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
+  "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026",
+  "petsol": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7",
+  "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz"
  }
 }
