@@ -1,5 +1,5 @@
 {
- "updated": "04.12.2026 06:45",
+ "updated": "05.12.2026 06:50",
  "version": 1,
  "TARIFS": [
   {
@@ -169,6 +169,16 @@
  ],
  "JN": [
   {
+   "d": "04.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Stockage d'énergie : le Conseil fédéral publie un état des lieux",
+   "c": "En réponse au postulat Roduit, le Conseil fédéral a adopté un rapport qui recense les technologies de stockage utilisées en Suisse, évalue leur potentiel technique et économique et décrit le cadre légal actuel, batteries comprises.",
+   "v": "Le rapport ne change aucune règle ni aide pour l'instant. Il servira de base aux prochains débats sur le rôle des batteries domestiques dans le réseau : les conditions actuelles restent valables pour votre projet.",
+   "s": "OFEN",
+   "u": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I"
+  },
+  {
    "d": "03.12.2026",
    "r": "Lois et votations",
    "sc": "berne",
@@ -317,16 +327,6 @@
    "v": "En 2027, les aides cantonales actuelles (par ex. pour remplacer une chaudière par une PAC) restent régies par les règles en vigueur ; les barèmes pourraient changer dès 2028.",
    "s": "Conseil fédéral",
    "u": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
-  },
-  {
-   "d": "27.08.2026",
-   "r": "Énergie et prix",
-   "sc": "ville",
-   "t": "Tarifs 2027 : Romande Energie baisse ses prix de près de 6 %",
-   "c": "Pour un ménage type de Morges consommant 2'000 kWh par an, la facture passe de CHF 747.- en 2026 à CHF 704.- en 2027.",
-   "v": "Bonne nouvelle pour la facture, sans changer l'intérêt de produire soi-même.",
-   "s": "Romande Energie",
-   "u": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf"
   }
  ],
  "AGENDA": [
@@ -635,6 +635,7 @@
   "petsol": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7",
   "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz",
   "eeg27": "https://www.cleanthinking.de/eeg-2027-wirkleistungsbegrenzung-einigung/",
-  "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
+  "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514",
+  "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I"
  }
 }
