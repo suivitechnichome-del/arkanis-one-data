@@ -1,5 +1,5 @@
 {
- "updated": "05.12.2026 06:50",
+ "updated": "07.12.2026 20:24",
  "version": 1,
  "TARIFS": [
   {
@@ -169,6 +169,16 @@
  ],
  "JN": [
   {
+   "d": "07.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Accord sur l'électricité : le Conseil des États entre en matière de justesse",
+   "c": "Par 23 voix contre 20 et 2 abstentions, les sénateurs ont accepté d'examiner l'accord qui intégrerait la Suisse au marché européen de l'électricité. Les partisans mettent en avant la sécurité d'approvisionnement, les opposants redoutent la libéralisation et des prix plus élevés. L'examen de détail se poursuit, puis le texte ira au Conseil national.",
+   "v": "Rien ne change pour l'instant : le plancher de 6 ct./kWh et l'approvisionnement de base à tarif régulé restent en place. Le sort du plancher solaire et le libre choix du fournisseur se décideront dans la suite des débats.",
+   "s": "RTN / ATS",
+   "u": "https://www.rtn.ch/rtn/Actualite/economie/20261207-UE-les-senateurs-entrent-en-matiere-sur-l-accord-sur-l-electricite.html"
+  },
+  {
    "d": "04.12.2026",
    "r": "Lois et votations",
    "sc": "berne",
@@ -270,16 +280,6 @@
   },
   {
    "d": "18.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Pénurie d'électricité : le Conseil fédéral actualise ses mesures de dernier recours",
-   "c": "Berne a pris acte de mesures révisées en cas de pénurie grave : centrales de réserve thermiques commercialisées par Swissgrid et gestion centralisée des grandes centrales (10 MW et plus), avec restriction des exportations. Aucune mesure n'est en vigueur : l'approvisionnement est assuré.",
-   "v": "Rien ne change pour votre installation ni votre facture. Produire et stocker chez soi renforce toutefois votre autonomie en hiver.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu"
-  },
-  {
-   "d": "18.11.2026",
    "r": "Énergie et prix",
    "sc": "berne",
    "t": "Tarifs de base : Berne veut mieux encadrer les achats d'électricité des fournisseurs",
@@ -317,24 +317,9 @@
    "v": "Comme chez Romande Energie, le surplus de midi vaudra moins : consommer ou stocker sa production devient plus intéressant.",
    "s": "Frapp",
    "u": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027"
-  },
-  {
-   "d": "28.10.2026",
-   "r": "Aides",
-   "sc": "village",
-   "t": "Aides au bâtiment : un seul programme fédéral dès 2028",
-   "c": "Berne a mis en consultation la fusion du Programme Bâtiments et du Programme d'impulsion, financés désormais par la seule taxe CO2, avec 410 millions de francs par an au maximum jusqu'en 2034. L'accent porte sur le remplacement des chauffages fossiles par du renouvelable et sur l'enveloppe des bâtiments. Consultation jusqu'au 11 février 2027, entrée en vigueur prévue le 1er janvier 2028.",
-   "v": "En 2027, les aides cantonales actuelles (par ex. pour remplacer une chaudière par une PAC) restent régies par les règles en vigueur ; les barèmes pourraient changer dès 2028.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA"
   }
  ],
  "AGENDA": [
-  [
-   "07.12.2026",
-   "Parlement",
-   "Le Conseil des États débat de l'accord sur l'électricité avec l'UE, dont le maintien du plancher de rétribution solaire ; le Conseil national entame l'examen du paquet d'accords avec l'UE"
-  ],
   [
    "18.12.2026",
    "Parlement",
@@ -561,8 +546,8 @@
    "Producteurs solaires de Groupe E concernés par le rachat au quart d'heure dès 2027."
   ],
   [
-   "131,3 mio",
-   "Crédits additionnels pour les centrales de réserve examinés par le Conseil des États en décembre 2026."
+   "23 contre 20",
+   "Vote du Conseil des États pour entrer en matière sur l'accord sur l'électricité, le 7 décembre 2026."
   ],
   [
    "37'378",
@@ -602,7 +587,7 @@
     "L'étendre à toutes les installations"
    ],
    1,
-   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le Conseil des États en débat le 7 décembre 2026."
+   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le Conseil des États est entré en matière le 7 décembre 2026 (23 voix contre 20) ; le détail reste à débattre."
   ]
  ],
  "SRC": {
@@ -636,6 +621,7 @@
   "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz",
   "eeg27": "https://www.cleanthinking.de/eeg-2027-wirkleistungsbegrenzung-einigung/",
   "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514",
-  "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I"
+  "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I",
+  "ce1207": "https://www.rtn.ch/rtn/Actualite/economie/20261207-UE-les-senateurs-entrent-en-matiere-sur-l-accord-sur-l-electricite.html"
  }
 }
