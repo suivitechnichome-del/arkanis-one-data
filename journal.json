@@ -59,6 +59,14 @@
  ],
  "NEWS": [
   {
+   "d": "07.12.2026",
+   "tag": "Loi",
+   "t": "Accord sur l'électricité : oui serré du Conseil des États à l'entrée en matière (23 contre 20)",
+   "s": "RTN / Keystone-ATS",
+   "k": "ce26",
+   "why": "Aucun effet immédiat ; plancher solaire et ouverture du marché encore en débat."
+  },
+  {
    "d": "02.12.2026",
    "tag": "Tarifs",
    "t": "Genève : tarifs 2027 du chauffage à distance SIG en attente d'un audit",
@@ -172,11 +180,21 @@
    "d": "07.12.2026",
    "r": "Lois et votations",
    "sc": "berne",
-   "t": "Accord sur l'électricité : le Conseil des États entre en matière de justesse",
-   "c": "Par 23 voix contre 20 et 2 abstentions, les sénateurs ont accepté d'examiner l'accord qui intégrerait la Suisse au marché européen de l'électricité. Les partisans mettent en avant la sécurité d'approvisionnement, les opposants redoutent la libéralisation et des prix plus élevés. L'examen de détail se poursuit, puis le texte ira au Conseil national.",
-   "v": "Rien ne change pour l'instant : le plancher de 6 ct./kWh et l'approvisionnement de base à tarif régulé restent en place. Le sort du plancher solaire et le libre choix du fournisseur se décideront dans la suite des débats.",
-   "s": "RTN / ATS",
+   "t": "Accord sur l'électricité : le Conseil des États dit oui de justesse à l'entrée en matière",
+   "c": "Lundi, les sénateurs ont accepté d'entrer en matière sur l'accord sur l'électricité avec l'UE par 23 voix contre 20 et 2 abstentions. Les partisans mettent en avant la sécurité d'approvisionnement et les capacités d'importation ; les opposants, surtout issus des cantons de montagne, s'inquiètent pour l'hydroélectricité et doutent d'une baisse des prix. L'examen de détail se poursuit, puis le dossier passera au Conseil national.",
+   "v": "Rien ne change pour l'instant : votre approvisionnement de base à prix régulé et le plancher de 6 ct./kWh restent en place en 2027. Le sort du plancher solaire et le libre choix du fournisseur se décideront dans la suite du débat et, probablement, lors d'un vote populaire.",
+   "s": "RTN / Keystone-ATS",
    "u": "https://www.rtn.ch/rtn/Actualite/economie/20261207-UE-les-senateurs-entrent-en-matiere-sur-l-accord-sur-l-electricite.html"
+  },
+  {
+   "d": "04.12.2026",
+   "r": "Énergie et prix",
+   "sc": "alpes",
+   "t": "Calme plat sans soleil : le prix de gros suisse s'envole à 742 € le MWh",
+   "c": "Jeudi après-midi, l'éolien allemand est tombé de 22 GW à environ 1 GW faute de vent et de soleil. Le prix de gros a frôlé 1'000 €/MWh en Allemagne et atteint environ 742 €/MWh en Suisse ; la moyenne suisse de vendredi monte à 414 €/MWh. La Suisse a exporté près de 3 GW vers l'Allemagne, alors que ses lacs de barrage n'étaient remplis qu'à 59 % fin novembre, contre 71 % en moyenne.",
+   "v": "Pas d'effet immédiat sur votre facture : les tarifs 2027 sont fixés à l'année et baissent en moyenne à 26,5 ct./kWh. Mais ces pics d'hiver et des lacs bas rappellent l'intérêt de produire, stocker et chauffer efficacement chez soi.",
+   "s": "watson",
+   "u": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet"
   },
   {
    "d": "04.12.2026",
@@ -280,6 +298,16 @@
   },
   {
    "d": "18.11.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Pénurie d'électricité : le Conseil fédéral actualise ses mesures de dernier recours",
+   "c": "Berne a pris acte de mesures révisées en cas de pénurie grave : centrales de réserve thermiques commercialisées par Swissgrid et gestion centralisée des grandes centrales (10 MW et plus), avec restriction des exportations. Aucune mesure n'est en vigueur : l'approvisionnement est assuré.",
+   "v": "Rien ne change pour votre installation ni votre facture. Produire et stocker chez soi renforce toutefois votre autonomie en hiver.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu"
+  },
+  {
+   "d": "18.11.2026",
    "r": "Énergie et prix",
    "sc": "berne",
    "t": "Tarifs de base : Berne veut mieux encadrer les achats d'électricité des fournisseurs",
@@ -307,16 +335,6 @@
    "v": "Rien ne change pour l'instant : poser du solaire reste un choix libre, avec les aides actuelles.",
    "s": "Conseil fédéral",
    "u": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb"
-  },
-  {
-   "d": "02.11.2026",
-   "r": "Énergie et prix",
-   "sc": "ville",
-   "t": "Groupe E rachètera le solaire au prix du quart d'heure dès 2027",
-   "c": "Dès le 1er janvier 2027, environ 30'000 producteurs de Groupe E verront leur prix de rachat suivre le marché toutes les 15 minutes, au lieu d'un tarif trimestriel. Le minimum légal de 6 ct./kWh reste garanti sous 30 kW.",
-   "v": "Comme chez Romande Energie, le surplus de midi vaudra moins : consommer ou stocker sa production devient plus intéressant.",
-   "s": "Frapp",
-   "u": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027"
   }
  ],
  "AGENDA": [
@@ -547,15 +565,15 @@
   ],
   [
    "23 contre 20",
-   "Vote du Conseil des États pour entrer en matière sur l'accord sur l'électricité, le 7 décembre 2026."
+   "Vote du Conseil des États pour entrer en matière sur l'accord sur l'électricité avec l'UE, le 7 décembre 2026."
   ],
   [
    "37'378",
    "Signatures de la pétition pour garder le plancher de rétribution solaire, remise le 3 décembre 2026."
   ],
   [
-   "0,1 ct.",
-   "Taxe allemande sur l'électricité en 2027 (centime d'euro par kWh), contre 2,05 ct. aujourd'hui."
+   "59 %",
+   "Remplissage des lacs de barrage suisses fin novembre 2026, le plus bas depuis 20 ans à cette période."
   ]
  ],
  "QZ": [
@@ -587,7 +605,7 @@
     "L'étendre à toutes les installations"
    ],
    1,
-   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le Conseil des États est entré en matière le 7 décembre 2026 (23 voix contre 20) ; le détail reste à débattre."
+   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le Conseil des États est entré en matière le 7 décembre 2026 ; le débat se poursuit."
   ]
  ],
  "SRC": {
@@ -622,6 +640,7 @@
   "eeg27": "https://www.cleanthinking.de/eeg-2027-wirkleistungsbegrenzung-einigung/",
   "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514",
   "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I",
-  "ce1207": "https://www.rtn.ch/rtn/Actualite/economie/20261207-UE-les-senateurs-entrent-en-matiere-sur-l-accord-sur-l-electricite.html"
+  "dunkel": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet",
+  "ce26": "https://www.rtn.ch/rtn/Actualite/economie/20261207-UE-les-senateurs-entrent-en-matiere-sur-l-accord-sur-l-electricite.html"
  }
 }
