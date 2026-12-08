@@ -1,5 +1,5 @@
 {
- "updated": "07.12.2026 20:24",
+ "updated": "08.12.2026 06:44",
  "version": 1,
  "TARIFS": [
   {
@@ -61,10 +61,10 @@
   {
    "d": "07.12.2026",
    "tag": "Loi",
-   "t": "Accord sur l'électricité : oui serré du Conseil des États à l'entrée en matière (23 contre 20)",
-   "s": "RTN / Keystone-ATS",
+   "t": "Accord sur l'électricité : rejeté au final par le Conseil des États (21 contre 19)",
+   "s": "La Télé / Keystone-ATS",
    "k": "ce26",
-   "why": "Aucun effet immédiat ; plancher solaire et ouverture du marché encore en débat."
+   "why": "Aucun effet immédiat ; le Conseil national doit maintenant se prononcer."
   },
   {
    "d": "02.12.2026",
@@ -180,11 +180,11 @@
    "d": "07.12.2026",
    "r": "Lois et votations",
    "sc": "berne",
-   "t": "Accord sur l'électricité : le Conseil des États dit oui de justesse à l'entrée en matière",
-   "c": "Lundi, les sénateurs ont accepté d'entrer en matière sur l'accord sur l'électricité avec l'UE par 23 voix contre 20 et 2 abstentions. Les partisans mettent en avant la sécurité d'approvisionnement et les capacités d'importation ; les opposants, surtout issus des cantons de montagne, s'inquiètent pour l'hydroélectricité et doutent d'une baisse des prix. L'examen de détail se poursuit, puis le dossier passera au Conseil national.",
-   "v": "Rien ne change pour l'instant : votre approvisionnement de base à prix régulé et le plancher de 6 ct./kWh restent en place en 2027. Le sort du plancher solaire et le libre choix du fournisseur se décideront dans la suite du débat et, probablement, lors d'un vote populaire.",
-   "s": "RTN / Keystone-ATS",
-   "u": "https://www.rtn.ch/rtn/Actualite/economie/20261207-UE-les-senateurs-entrent-en-matiere-sur-l-accord-sur-l-electricite.html"
+   "t": "Accord sur l'électricité : le Conseil des États le rejette au final, 21 voix contre 19",
+   "c": "Après être entrés en matière par 23 voix contre 20, les sénateurs ont modifié le texte pour garder la rétribution minimale du solaire jusqu'en 2035, contrairement au projet du Conseil fédéral. En fin de journée, ils ont pourtant refusé l'accord par 21 voix contre 19 et 5 abstentions, ce qui vaut non-entrée en matière. Le dossier passe au Conseil national : s'il refuse aussi, l'accord est enterré ; s'il l'accepte, les États devront se prononcer à nouveau.",
+   "v": "Rien ne change pour l'instant : l'approvisionnement de base à prix régulé et le plancher de 6 ct./kWh de la loi actuelle restent en place en 2027. L'avenir de l'accord, et donc du libre choix du fournisseur, dépend maintenant du Conseil national.",
+   "s": "La Télé / Keystone-ATS ; Swissolar",
+   "u": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite"
   },
   {
    "d": "04.12.2026",
@@ -564,8 +564,8 @@
    "Producteurs solaires de Groupe E concernés par le rachat au quart d'heure dès 2027."
   ],
   [
-   "23 contre 20",
-   "Vote du Conseil des États pour entrer en matière sur l'accord sur l'électricité avec l'UE, le 7 décembre 2026."
+   "21 contre 19",
+   "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
   ],
   [
    "37'378",
@@ -605,7 +605,7 @@
     "L'étendre à toutes les installations"
    ],
    1,
-   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le Conseil des États est entré en matière le 7 décembre 2026 ; le débat se poursuit."
+   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le 7 décembre 2026, le Conseil des États a voulu le garder jusqu'en 2035, puis a rejeté l'accord ; le Conseil national doit encore se prononcer."
   ]
  ],
  "SRC": {
@@ -641,6 +641,7 @@
   "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514",
   "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I",
   "dunkel": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet",
-  "ce26": "https://www.rtn.ch/rtn/Actualite/economie/20261207-UE-les-senateurs-entrent-en-matiere-sur-l-accord-sur-l-electricite.html"
+  "ce26": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite",
+  "plan35": "https://www.swissolar.ch/de/news/detail/staenderat-staerkt-den-ausbau-der-solarenergie-minimalverguetung-bleibt-auch-mit-eu-stromabkommen-erhalten-90433"
  }
 }
