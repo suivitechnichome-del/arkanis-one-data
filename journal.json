@@ -1,5 +1,5 @@
 {
- "updated": "08.12.2026 06:44",
+ "updated": "09.12.2026 06:45",
  "version": 1,
  "TARIFS": [
   {
@@ -58,6 +58,14 @@
   }
  ],
  "NEWS": [
+  {
+   "d": "09.10.2026",
+   "tag": "Loi",
+   "t": "Vaud : nouvelle loi sur l'énergie en vigueur le 1er janvier 2027",
+   "s": "État de Vaud",
+   "k": "vdlene",
+   "why": "Toiture neuve ou rénovée : photovoltaïque requis ; chauffages fossiles en fin de vie à remplacer d'ici 2047."
+  },
   {
    "d": "07.12.2026",
    "tag": "Loi",
@@ -176,6 +184,16 @@
   ]
  ],
  "JN": [
+  {
+   "d": "08.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "France : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires",
+   "c": "Lors d'un Conseil de politique nucléaire, le président français a confirmé huit nouveaux réacteurs, construits par paires à Chinon, Nogent-sur-Seine, Le Blayais et Creys-Mépieu, attendus vers 2050. Ils s'ajoutent aux six déjà prévus à Penly, Gravelines et Bugey, dont la mise en service est visée entre 2038 et 2043. EDF doit prendre sa décision finale d'investissement sur les six premiers d'ici fin 2026.",
+   "v": "Aucun effet sur vos tarifs avant longtemps. La France reste notre principale source d'importations l'hiver : ces chantiers pèsent sur l'approvisionnement des années 2040, pas sur votre facture 2027. Produire et stocker chez soi reste la façon la plus directe de réduire sa dépendance hivernale.",
+   "s": "Touteleurope.eu",
+   "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/"
+  },
   {
    "d": "07.12.2026",
    "r": "Lois et votations",
@@ -325,16 +343,6 @@
    "v": "Ces pics d'hiver se répercutent sur les prix de gros suisses : chaque kWh produit et consommé chez soi échappe à ces variations.",
    "s": "Selectra",
    "u": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-22-mois-sur-24-joues"
-  },
-  {
-   "d": "11.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "« Initiative sur le solaire » : le Conseil fédéral recommande le non",
-   "c": "L'initiative veut rendre obligatoire la pose de panneaux solaires sur les bâtiments et constructions adaptés. Le Conseil fédéral la rejette sans contre-projet ; le Parlement doit maintenant se prononcer, puis le peuple.",
-   "v": "Rien ne change pour l'instant : poser du solaire reste un choix libre, avec les aides actuelles.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb"
   }
  ],
  "AGENDA": [
@@ -347,6 +355,11 @@
    "01.01.2027",
    "Nouvelle règle",
    "Rémunération au prix du marché à l'heure ; frais de création des RCP et CEL intégrés aux coûts de réseau"
+  ],
+  [
+   "01.01.2027",
+   "Vaud",
+   "Entrée en vigueur de la nouvelle loi vaudoise sur l'énergie (solaire en toiture pour constructions neuves et rénovations)"
   ],
   [
    "29.01.2027",
@@ -556,12 +569,12 @@
  ],
  "FACTS": [
   [
-   "534 €",
-   "Prix spot de l'électricité en France le 9 novembre 2026, par MWh."
+   "8",
+   "Nouveaux réacteurs EPR2 annoncés par la France le 8 décembre 2026, en plus des six déjà prévus."
   ],
   [
-   "30'000",
-   "Producteurs solaires de Groupe E concernés par le rachat au quart d'heure dès 2027."
+   "534 €",
+   "Prix spot de l'électricité en France le 9 novembre 2026, par MWh."
   ],
   [
    "21 contre 19",
@@ -643,6 +656,8 @@
   "dunkel": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet",
   "ce26": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite",
   "plan35": "https://www.swissolar.ch/de/news/detail/staenderat-staerkt-den-ausbau-der-solarenergie-minimalverguetung-bleibt-auch-mit-eu-stromabkommen-erhalten-90433",
-  "ce26srf": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-staenderat-will-nach-detailberatung-doch-kein-stromabkommen-mit-eu"
+  "ce26srf": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-staenderat-will-nach-detailberatung-doch-kein-stromabkommen-mit-eu",
+  "vdlene": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-precise-les-modalites-dapplication-de-la-nouvelle-loi-sur-lenergie",
+  "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/"
  }
 }
