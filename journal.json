@@ -75,6 +75,14 @@
    "why": "Aucun effet immédiat ; le Conseil national doit maintenant se prononcer."
   },
   {
+   "d": "07.12.2026",
+   "tag": "Loi",
+   "t": "Paquet UE : le Conseil national entre en matière (120 contre 70)",
+   "s": "Nau.ch / Keystone-ATS",
+   "k": "cn26",
+   "why": "Aucun effet immédiat ; l'accord sur l'électricité reste à trancher au National."
+  },
+  {
    "d": "02.12.2026",
    "tag": "Tarifs",
    "t": "Genève : tarifs 2027 du chauffage à distance SIG en attente d'un audit",
@@ -205,6 +213,16 @@
    "u": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite"
   },
   {
+   "d": "07.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Paquet d'accords avec l'UE : le Conseil national entre en matière, 120 voix contre 70",
+   "c": "Au premier jour de son grand débat sur les Bilatérales III, le Conseil national a décidé d'examiner le volet institutionnel dans le détail, par 120 voix contre 70 et 5 abstentions, et a refusé un renvoi au Conseil fédéral. Cinq jours de débat sont prévus jusqu'à la fin de la session. Il devra aussi se prononcer sur l'accord sur l'électricité, que le Conseil des États a rejeté le 7 décembre.",
+   "v": "Aucun effet sur votre facture ni sur votre installation. Le plancher de 6 ct./kWh et l'approvisionnement de base restent en place en 2027 ; le sort de l'accord sur l'électricité, et du libre choix du fournisseur, se jouera au Conseil national puis probablement devant le peuple.",
+   "s": "Nau.ch / Keystone-ATS ; SRF",
+   "u": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493"
+  },
+  {
    "d": "04.12.2026",
    "r": "Énergie et prix",
    "sc": "alpes",
@@ -323,16 +341,6 @@
    "v": "Le marché bascule au quart d'heure, comme le rachat Romande Energie en 2027 : le moment où vous injectez pèse de plus en plus sur sa valeur.",
    "s": "L'énergeek",
    "u": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/"
-  },
-  {
-   "d": "18.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Pénurie d'électricité : le Conseil fédéral actualise ses mesures de dernier recours",
-   "c": "Berne a pris acte de mesures révisées en cas de pénurie grave : centrales de réserve thermiques commercialisées par Swissgrid et gestion centralisée des grandes centrales (10 MW et plus), avec restriction des exportations. Aucune mesure n'est en vigueur : l'approvisionnement est assuré.",
-   "v": "Rien ne change pour votre installation ni votre facture. Produire et stocker chez soi renforce toutefois votre autonomie en hiver.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu"
   },
   {
    "d": "18.11.2026",
@@ -586,12 +594,12 @@
    "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
   ],
   [
-   "37'378",
-   "Signatures de la pétition pour garder le plancher de rétribution solaire, remise le 3 décembre 2026."
+   "120 contre 70",
+   "Vote du Conseil national pour examiner en détail le paquet d'accords avec l'UE, le 7 décembre 2026."
   ],
   [
-   "59 %",
-   "Remplissage des lacs de barrage suisses fin novembre 2026, le plus bas depuis 20 ans à cette période."
+   "37'378",
+   "Signatures de la pétition pour garder le plancher de rétribution solaire, remise le 3 décembre 2026."
   ]
  ],
  "QZ": [
@@ -664,6 +672,7 @@
   "ce26srf": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-staenderat-will-nach-detailberatung-doch-kein-stromabkommen-mit-eu",
   "vdlene": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-precise-les-modalites-dapplication-de-la-nouvelle-loi-sur-lenergie",
   "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/",
-  "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx"
+  "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx",
+  "cn26": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493"
  }
 }
