@@ -1,5 +1,5 @@
 {
- "updated": "09.12.2026 06:45",
+ "updated": "10.12.2026 06:44",
  "version": 1,
  "TARIFS": [
   {
@@ -225,6 +225,16 @@
    "u": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I"
   },
   {
+   "d": "04.12.2026",
+   "r": "Énergie et prix",
+   "sc": "berne",
+   "t": "Grands fournisseurs d'électricité : Berne étudie des garde-fous contre les faillites",
+   "c": "Le Conseil fédéral a pris acte du rapport final d'un groupe d'experts sur les entreprises électriques dont la chute menacerait l'approvisionnement. Les experts proposent des liquidités minimales pour les grands acteurs actifs sur le marché spot, des solutions de secours pour leurs achats et ventes, et une adaptation ciblée du droit de la faillite. Le DETEC doit examiner ces pistes d'ici fin 2027, alors que le filet de prêts d'urgence créé en 2022 s'éteint fin 2026.",
+   "v": "Rien ne change sur votre facture. Le but est d'éviter qu'une crise comme celle de 2022 ne mette en danger la livraison d'électricité ; chez vous, la production solaire et une batterie restent votre propre réserve.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx"
+  },
+  {
    "d": "03.12.2026",
    "r": "Lois et votations",
    "sc": "berne",
@@ -333,16 +343,6 @@
    "v": "Si vous êtes client de l'approvisionnement de base, vos tarifs devraient refléter plus fidèlement les coûts réels et mieux vous protéger des à-coups du marché. Aucun changement sur votre facture avant 2028.",
    "s": "Conseil fédéral",
    "u": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz"
-  },
-  {
-   "d": "12.11.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "France : le prix spot de l'électricité grimpe à 534 € le MWh",
-   "c": "Le 9 novembre, le marché de gros français a dépassé 500 €/MWh. Le tarif réglementé de février 2027 devrait peu bouger, car il se calcule sur 24 mois déjà presque écoulés. La proposition officielle est attendue vers la mi-janvier.",
-   "v": "Ces pics d'hiver se répercutent sur les prix de gros suisses : chaque kWh produit et consommé chez soi échappe à ces variations.",
-   "s": "Selectra",
-   "u": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-22-mois-sur-24-joues"
   }
  ],
  "AGENDA": [
@@ -350,6 +350,11 @@
    "18.12.2026",
    "Parlement",
    "Fin de la session d'hiver"
+  ],
+  [
+   "31.12.2026",
+   "Confédération",
+   "Fin du mécanisme de prêts d'urgence aux grands fournisseurs d'électricité"
   ],
   [
    "01.01.2027",
@@ -573,8 +578,8 @@
    "Nouveaux réacteurs EPR2 annoncés par la France le 8 décembre 2026, en plus des six déjà prévus."
   ],
   [
-   "534 €",
-   "Prix spot de l'électricité en France le 9 novembre 2026, par MWh."
+   "2027",
+   "Délai donné au DETEC pour examiner les garde-fous contre la faillite des grands fournisseurs d'électricité, selon le Conseil fédéral (4 décembre 2026)."
   ],
   [
    "21 contre 19",
@@ -658,6 +663,7 @@
   "plan35": "https://www.swissolar.ch/de/news/detail/staenderat-staerkt-den-ausbau-der-solarenergie-minimalverguetung-bleibt-auch-mit-eu-stromabkommen-erhalten-90433",
   "ce26srf": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-staenderat-will-nach-detailberatung-doch-kein-stromabkommen-mit-eu",
   "vdlene": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-precise-les-modalites-dapplication-de-la-nouvelle-loi-sur-lenergie",
-  "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/"
+  "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/",
+  "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx"
  }
 }
