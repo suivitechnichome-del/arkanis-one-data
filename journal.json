@@ -1,5 +1,5 @@
 {
- "updated": "10.12.2026 06:44",
+ "updated": "11.12.2026 06:45",
  "version": 1,
  "TARIFS": [
   {
@@ -193,6 +193,16 @@
  ],
  "JN": [
   {
+   "d": "10.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : le Bundestag vote la réforme solaire, tarif fixe de 7 centimes d'euro en 2027",
+   "c": "Le 10 décembre, le Bundestag a adopté la réforme de la loi sur les énergies renouvelables (EEG) et un paquet sur le raccordement au réseau. Les nouvelles toitures de moins de 20 kW mises en service jusqu'à fin 2030 recevront un tarif fixe sur 20 ans : 7 centimes d'euro par kWh en 2027 et 2028, 6,5 en 2029 et 6 en 2030. Entre 20 et 100 kW, l'injection sera plafonnée à 50 % de la puissance. Le Bundesrat se prononce le 18 décembre et la Commission européenne doit encore valider ces aides.",
+   "v": "Aucun effet direct sur votre tarif. L'Allemagne garde un prix fixe pour les petits toits, alors qu'en Suisse la reprise suit le prix du marché dès 2027 : chez nous, le filet de sécurité reste le plancher de 6 ct./kWh sous 30 kW, versé chaque trimestre.",
+   "s": "Cleanthinking ; pv magazine",
+   "u": "https://www.cleanthinking.de/bundestag-beschliesst-eeg-netzpaket"
+  },
+  {
    "d": "08.12.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -273,16 +283,6 @@
    "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
   },
   {
-   "d": "02.12.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "Allemagne : le tarif fixe maintenu pour les petites toitures solaires",
-   "c": "À Berlin, la coalition s'est entendue fin novembre sur la réforme de la loi sur les énergies renouvelables (EEG). Les nouvelles installations en toiture jusqu'à 20 kWc garderaient un tarif de rachat fixe, et les petites installations échapperaient à la limitation de puissance injectée. Le texte doit encore être voté puis validé par la Commission européenne.",
-   "v": "Aucun effet direct en Suisse. L'Allemagne protège ses petits producteurs alors que la Suisse passe au prix du marché en 2027 : chez nous, le plancher de 6 ct./kWh reste le filet de sécurité sous 30 kW.",
-   "s": "Cleanthinking",
-   "u": "https://www.cleanthinking.de/eeg-2027-wirkleistungsbegrenzung-einigung/"
-  },
-  {
    "d": "30.11.2026",
    "r": "Lois et votations",
    "sc": "berne",
@@ -354,6 +354,11 @@
   }
  ],
  "AGENDA": [
+  [
+   "18.12.2026",
+   "Allemagne",
+   "Le Bundesrat allemand se prononce sur la réforme EEG (tarif fixe des petites toitures solaires)"
+  ],
   [
    "18.12.2026",
    "Parlement",
@@ -582,6 +587,10 @@
  ],
  "FACTS": [
   [
+   "7 ct.",
+   "Tarif fixe en centimes d'euro par kWh voté le 10 décembre 2026 par le Bundestag pour les nouvelles toitures allemandes de moins de 20 kW en 2027."
+  ],
+  [
    "8",
    "Nouveaux réacteurs EPR2 annoncés par la France le 8 décembre 2026, en plus des six déjà prévus."
   ],
@@ -596,10 +605,6 @@
   [
    "120 contre 70",
    "Vote du Conseil national pour examiner en détail le paquet d'accords avec l'UE, le 7 décembre 2026."
-  ],
-  [
-   "37'378",
-   "Signatures de la pétition pour garder le plancher de rétribution solaire, remise le 3 décembre 2026."
   ]
  ],
  "QZ": [
@@ -663,7 +668,7 @@
   "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026",
   "petsol": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7",
   "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz",
-  "eeg27": "https://www.cleanthinking.de/eeg-2027-wirkleistungsbegrenzung-einigung/",
+  "eeg27": "https://www.cleanthinking.de/bundestag-beschliesst-eeg-netzpaket",
   "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514",
   "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I",
   "dunkel": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet",
