@@ -1,5 +1,5 @@
 {
- "updated": "11.12.2026 06:45",
+ "updated": "12.12.2026 06:46",
  "version": 1,
  "TARIFS": [
   {
@@ -203,6 +203,16 @@
    "u": "https://www.cleanthinking.de/bundestag-beschliesst-eeg-netzpaket"
   },
   {
+   "d": "10.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "alpes",
+   "t": "Suisse, Allemagne et Italie s'engagent à coordonner leurs lignes électriques à travers les Alpes",
+   "c": "À Bruxelles, en marge de réunions ministérielles européennes des 9 et 10 décembre, le directeur de l'OFEN a signé une déclaration d'intention avec l'Allemagne et l'Italie. Les trois pays prévoient des échanges réguliers entre autorités et soutiennent le projet « Transalpine Corridor » des gestionnaires de réseau Swissgrid, TransnetBW et Terna, censé renforcer la sécurité d'approvisionnement et la stabilité du réseau dans l'espace alpin. Aucun montant ni calendrier n'est communiqué.",
+   "v": "Aucun effet sur votre facture ni sur votre installation. Même sans accord sur l'électricité avec l'UE, la Suisse cherche à garder ses liaisons avec ses voisins, importantes pour les importations d'hiver ; produire et stocker chez soi reste votre propre réserve.",
+   "s": "OFEN",
+   "u": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok"
+  },
+  {
    "d": "08.12.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -341,16 +351,6 @@
    "v": "Le marché bascule au quart d'heure, comme le rachat Romande Energie en 2027 : le moment où vous injectez pèse de plus en plus sur sa valeur.",
    "s": "L'énergeek",
    "u": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/"
-  },
-  {
-   "d": "18.11.2026",
-   "r": "Énergie et prix",
-   "sc": "berne",
-   "t": "Tarifs de base : Berne veut mieux encadrer les achats d'électricité des fournisseurs",
-   "c": "Le Conseil fédéral met en consultation une révision de l'ordonnance sur l'approvisionnement en électricité. Les fournisseurs devront suivre des règles plus claires pour constituer leur portefeuille d'achats, et tous les gains et pertes liés à ces achats seront pris en compte dans les tarifs de base. Consultation jusqu'au 29 janvier 2027, entrée en vigueur prévue le 1er juillet 2027.",
-   "v": "Si vous êtes client de l'approvisionnement de base, vos tarifs devraient refléter plus fidèlement les coûts réels et mieux vous protéger des à-coups du marché. Aucun changement sur votre facture avant 2028.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz"
   }
  ],
  "AGENDA": [
@@ -595,8 +595,8 @@
    "Nouveaux réacteurs EPR2 annoncés par la France le 8 décembre 2026, en plus des six déjà prévus."
   ],
   [
-   "2027",
-   "Délai donné au DETEC pour examiner les garde-fous contre la faillite des grands fournisseurs d'électricité, selon le Conseil fédéral (4 décembre 2026)."
+   "3 pays",
+   "Suisse, Allemagne et Italie ont signé les 9 et 10 décembre 2026 une déclaration d'intention pour coordonner leurs réseaux électriques à travers les Alpes."
   ],
   [
    "21 contre 19",
@@ -678,6 +678,7 @@
   "vdlene": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-precise-les-modalites-dapplication-de-la-nouvelle-loi-sur-lenergie",
   "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/",
   "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx",
-  "cn26": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493"
+  "cn26": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493",
+  "alpes3": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok"
  }
 }
