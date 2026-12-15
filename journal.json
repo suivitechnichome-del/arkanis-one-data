@@ -169,6 +169,14 @@
    "s": "Commune de Vaux-sur-Morges",
    "k": "vsm",
    "why": "Une batterie de 7 kWh peut recevoir jusqu'à CHF 2'100."
+  },
+  {
+   "d": "09.12.2026",
+   "tag": "Marché",
+   "t": "Prix de gros élevés : Axpo appelle à de nouvelles capacités de production",
+   "s": "Cash / AWP",
+   "k": "axpo",
+   "why": "Rien ne change en 2027 ; les tarifs suivants pourraient s'en ressentir."
   }
  ],
  "SUBV": [
@@ -211,6 +219,16 @@
    "v": "Aucun effet sur votre facture ni sur votre installation. Même sans accord sur l'électricité avec l'UE, la Suisse cherche à garder ses liaisons avec ses voisins, importantes pour les importations d'hiver ; produire et stocker chez soi reste votre propre réserve.",
    "s": "OFEN",
    "u": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok"
+  },
+  {
+   "d": "09.12.2026",
+   "r": "Énergie et prix",
+   "sc": "alpes",
+   "t": "Prix de gros élevés : le patron d'Axpo y voit un « avant-goût » des pénuries à venir",
+   "c": "En présentant les résultats annuels d'Axpo, son directeur Christoph Brand a décrit un approvisionnement électrique suisse tendu cet hiver et appelé à construire rapidement de nouvelles capacités de production à moyen et long terme. Il lit les prix de gros actuellement élevés comme un signe de rareté. Le groupe indique aussi que la sécheresse a réduit sa production hydraulique de 16 %.",
+   "v": "Pas d'effet sur votre facture 2027 : les tarifs de l'approvisionnement de base sont fixés pour l'année. Des prix de gros durablement hauts pourraient en revanche peser sur les tarifs suivants ; chaque kWh produit et consommé chez vous, surtout l'hiver, vous en protège.",
+   "s": "Cash / AWP",
+   "u": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671"
   },
   {
    "d": "08.12.2026",
@@ -341,16 +359,6 @@
    "v": "Pour une installation de 10 kWc, environ CHF 400.- d'aide fédérale en plus.",
    "s": "Conseil fédéral",
    "u": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M"
-  },
-  {
-   "d": "20.11.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "France-Suisse : l'électricité s'échange désormais au quart d'heure à la frontière",
-   "c": "Le régulateur français a validé le passage de 24 à 96 créneaux d'échange infrajournaliers par jour à la frontière franco-suisse, un par quart d'heure, avec une clôture uniformisée à une heure avant livraison. Les règles s'appliquent depuis le 17 novembre 2026.",
-   "v": "Le marché bascule au quart d'heure, comme le rachat Romande Energie en 2027 : le moment où vous injectez pèse de plus en plus sur sa valeur.",
-   "s": "L'énergeek",
-   "u": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/"
   }
  ],
  "AGENDA": [
@@ -398,6 +406,11 @@
    "01.04.2027",
    "Aides",
    "Rétribution unique à 400 CHF/kW"
+  ],
+  [
+   "2027",
+   "Parlement",
+   "Le Conseil national examine l'accord sur l'électricité avec l'UE (session pas encore fixée)"
   ],
   [
    "Mi-2027",
@@ -679,6 +692,8 @@
   "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/",
   "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx",
   "cn26": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493",
-  "alpes3": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok"
+  "alpes3": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok",
+  "axpo": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671",
+  "cn27": "https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt"
  }
 }
