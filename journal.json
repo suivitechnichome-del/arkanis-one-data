@@ -1,5 +1,5 @@
 {
- "updated": "16.12.2026 06:46",
+ "updated": "17.12.2026 06:47",
  "version": 1,
  "TARIFS": [
   {
@@ -201,6 +201,16 @@
  ],
  "JN": [
   {
+   "d": "16.12.2026",
+   "r": "Énergie et prix",
+   "sc": "berne",
+   "t": "Reprise solaire 2027 : la moitié des grands gestionnaires passent au prix du marché",
+   "c": "L'association VESE a passé en revue les tarifs de reprise 2027 des 30 plus grands gestionnaires de réseau suisses. Environ la moitié paieront dès le 1er janvier le prix du marché au moment de l'injection, un tiers garde un tarif fixe annoncé d'avance et quelques-uns suivent encore le prix trimestriel de l'OFEN. La rétribution moyenne des garanties d'origine recule d'environ 29 % sur un an. Selon VESE, les prix élevés liés à la crise dans le Golfe ont soutenu les revenus en 2026, mais le niveau de 2027 reste très incertain.",
+   "v": "Votre revenu de revente dépend désormais davantage de votre gestionnaire et de la météo des marchés. Renseignez-vous sur la méthode appliquée chez vous : plus vous consommez votre propre courant, moins ces variations vous touchent. Le plancher de 6 ct./kWh sous 30 kW reste garanti.",
+   "s": "VESE",
+   "u": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/"
+  },
+  {
    "d": "10.12.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -339,16 +349,6 @@
    "v": "La mesure allège la facture des clients allemands, pas le prix de gros qui influence les tarifs suisses : pas d'effet direct attendu sur votre tarif 2027.",
    "s": "Gouvernement fédéral allemand",
    "u": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
-  },
-  {
-   "d": "25.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "RCP et CEL : plus de frais facturés à part pour leur création dès 2027",
-   "c": "Avec la révision des ordonnances adoptée le 25 novembre, les coûts qu'un gestionnaire de réseau supporte pour mettre en place un regroupement de consommation propre (RCP) ou une communauté électrique locale (CEL) deviennent des coûts de réseau ordinaires. Ils ne pourront plus être facturés individuellement aux participants. Entrée en vigueur le 1er janvier 2027.",
-   "v": "Partager votre solaire avec vos voisins ou les logements d'un immeuble coûtera moins cher à lancer : un frein de moins pour les projets en copropriété.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M"
   },
   {
    "d": "25.11.2026",
@@ -616,8 +616,8 @@
    "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
   ],
   [
-   "120 contre 70",
-   "Vote du Conseil national pour examiner en détail le paquet d'accords avec l'UE, le 7 décembre 2026."
+   "29 %",
+   "Baisse moyenne de la rétribution des garanties d'origine solaires en 2027, selon l'enquête de VESE sur 30 grands gestionnaires de réseau (16 décembre 2026)."
   ]
  ],
  "QZ": [
@@ -694,6 +694,7 @@
   "cn26": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493",
   "alpes3": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok",
   "axpo": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671",
-  "cn27": "https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt"
+  "cn27": "https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt",
+  "vese": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/"
  }
 }
