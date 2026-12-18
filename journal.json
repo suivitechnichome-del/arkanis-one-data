@@ -1,5 +1,5 @@
 {
- "updated": "17.12.2026 06:47",
+ "updated": "18.12.2026 06:47",
  "version": 1,
  "TARIFS": [
   {
@@ -59,6 +59,14 @@
  ],
  "NEWS": [
   {
+   "d": "14.12.2026",
+   "tag": "Marché",
+   "t": "Monitoring OFEN : renouvelables hors hydraulique à 16,5 % de la production en 2025",
+   "s": "OFEN",
+   "k": "mon",
+   "why": "Le solaire des toits reste au cœur des objectifs 2035 et des aides fédérales."
+  },
+  {
    "d": "09.10.2026",
    "tag": "Loi",
    "t": "Vaud : nouvelle loi sur l'énergie en vigueur le 1er janvier 2027",
@@ -75,12 +83,12 @@
    "why": "Aucun effet immédiat ; le Conseil national doit maintenant se prononcer."
   },
   {
-   "d": "07.12.2026",
+   "d": "16.12.2026",
    "tag": "Loi",
-   "t": "Paquet UE : le Conseil national entre en matière (120 contre 70)",
-   "s": "Nau.ch / Keystone-ATS",
+   "t": "Paquet UE : oui du Conseil national (112 contre 81) au volet institutionnel",
+   "s": "Moneycab / Keystone-ATS",
    "k": "cn26",
-   "why": "Aucun effet immédiat ; l'accord sur l'électricité reste à trancher au National."
+   "why": "Aucun effet immédiat ; l'accord sur l'électricité passe au National au printemps 2027."
   },
   {
    "d": "02.12.2026",
@@ -97,14 +105,6 @@
    "s": "Conseil fédéral",
    "k": "rcp27",
    "why": "Lancer un regroupement solaire entre voisins coûte moins cher."
-  },
-  {
-   "d": "30.11.2026",
-   "tag": "Loi",
-   "t": "Session d'hiver : accord sur l'électricité et centrales de réserve au Conseil des États",
-   "s": "OFEN",
-   "k": "sess",
-   "why": "Pas d'effet immédiat ; à terme, libre choix du fournisseur possible."
   },
   {
    "d": "02.11.2026",
@@ -211,6 +211,26 @@
    "u": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/"
   },
   {
+   "d": "16.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Paquet UE : le Conseil national dit oui au volet institutionnel, l'accord sur l'électricité attendra le printemps",
+   "c": "Au terme de cinq jours de débat, le Conseil national a approuvé l'arrêté sur la stabilisation des relations avec l'UE par 112 voix contre 81 et 5 abstentions. Par 104 voix contre 93, il veut que le vote populaire se décide à la seule majorité du peuple, sans celle des cantons. L'accord sur l'électricité, rejeté par le Conseil des États le 7 décembre, fait partie du volet de développement que le National examinera au printemps 2027. Une votation populaire est attendue en 2028.",
+   "v": "Rien ne change pour votre facture ni pour votre installation en 2027 : approvisionnement de base régulé et plancher de 6 ct./kWh sous 30 kW restent en place. Le libre choix du fournisseur pour les ménages dépend du vote du National au printemps, puis du peuple.",
+   "s": "Moneycab / Keystone-ATS",
+   "u": "https://www.moneycab.com/schweiz/nationalrat-will-ausschliesslich-volksmehr-fuer-eu-vertragspaket/"
+  },
+  {
+   "d": "14.12.2026",
+   "r": "Énergie et prix",
+   "sc": "berne",
+   "t": "Monitoring de l'OFEN : la transition énergétique avance moins vite que prévu",
+   "c": "Le huitième rapport de monitoring de l'OFEN fait le point à fin 2025. Les renouvelables hors hydraulique, dont le solaire, ont produit 10'291 GWh, soit 16,5 % de l'électricité suisse, en hausse de 1'990 GWh sur un an. Pour atteindre l'objectif de 35'000 GWh en 2035, il faudrait environ 2'471 GWh de plus chaque année. La production hydraulique recule au lieu de progresser, et la baisse de consommation par habitant reste trop lente.",
+   "v": "Aucune règle ne change. Le rapport confirme que la Confédération compte fortement sur le solaire des toits pour combler le retard : les aides actuelles (rétribution unique, plancher de reprise) restent l'outil principal pour y parvenir.",
+   "s": "OFEN",
+   "u": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3"
+  },
+  {
    "d": "10.12.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -261,16 +281,6 @@
    "u": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite"
   },
   {
-   "d": "07.12.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Paquet d'accords avec l'UE : le Conseil national entre en matière, 120 voix contre 70",
-   "c": "Au premier jour de son grand débat sur les Bilatérales III, le Conseil national a décidé d'examiner le volet institutionnel dans le détail, par 120 voix contre 70 et 5 abstentions, et a refusé un renvoi au Conseil fédéral. Cinq jours de débat sont prévus jusqu'à la fin de la session. Il devra aussi se prononcer sur l'accord sur l'électricité, que le Conseil des États a rejeté le 7 décembre.",
-   "v": "Aucun effet sur votre facture ni sur votre installation. Le plancher de 6 ct./kWh et l'approvisionnement de base restent en place en 2027 ; le sort de l'accord sur l'électricité, et du libre choix du fournisseur, se jouera au Conseil national puis probablement devant le peuple.",
-   "s": "Nau.ch / Keystone-ATS ; SRF",
-   "u": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493"
-  },
-  {
    "d": "04.12.2026",
    "r": "Énergie et prix",
    "sc": "alpes",
@@ -319,26 +329,6 @@
    "v": "Si vous êtes raccordé au chauffage à distance à Genève, votre prix 2026 continue pour l'instant. Si vous hésitez entre réseau thermique et pompe à chaleur, comparez avec des tarifs définitifs.",
    "s": "État de Genève",
    "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
-  },
-  {
-   "d": "30.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Session d'hiver : centrales de réserve et nucléaire au menu du Conseil des États",
-   "c": "Outre l'accord sur l'électricité, les sénateurs examinent 131,3 millions de francs de crédits additionnels pour les centrales de réserve, dont la remise à niveau de Monthey (VS). L'engagement de 2,18 milliards pour quatre nouvelles centrales est repoussé à mi-2027, dans l'attente d'un rapport de l'ElCom. Une motion veut aussi permettre l'exploitation des centrales nucléaires au-delà de 60 ans.",
-   "v": "Aucun effet immédiat sur votre facture. La réserve d'hiver est financée par les consommateurs ; produire et stocker votre propre courant réduit votre dépendance au réseau en hiver comme en été.",
-   "s": "energeia+ (OFEN)",
-   "u": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/"
-  },
-  {
-   "d": "27.11.2026",
-   "r": "Lois et votations",
-   "sc": "berne",
-   "t": "Session d'hiver : l'accord sur l'électricité arrive au Conseil des États",
-   "c": "Le Parlement siège du 30 novembre au 18 décembre. Le Conseil des États doit se prononcer sur l'accord sur l'électricité avec l'UE en début de deuxième semaine, après un oui serré de sa commission (6 voix contre 5). Le Conseil national entame l'examen du paquet d'accords avec l'UE le 7 décembre.",
-   "v": "Rien ne change encore pour votre facture : l'ouverture du marché aux ménages dépend de la suite du débat et d'un éventuel vote populaire.",
-   "s": "Swissinfo",
-   "u": "https://www.swissinfo.ch/fre/politique-suisse/lue-une-%C3%A9lection-et-encore-et-toujours-des-questions-dargent-au-programme-de-la-session-dhiver/92427892"
   },
   {
    "d": "27.11.2026",
@@ -408,9 +398,9 @@
    "Rétribution unique à 400 CHF/kW"
   ],
   [
-   "2027",
+   "Printemps 2027",
    "Parlement",
-   "Le Conseil national examine l'accord sur l'électricité avec l'UE (session pas encore fixée)"
+   "Le Conseil national examine l'accord sur l'électricité avec l'UE (volet de développement)"
   ],
   [
    "Mi-2027",
@@ -426,6 +416,11 @@
    "01.01.2028",
    "Aides",
    "Nouveau programme fédéral d'encouragement du bâtiment (prévu)"
+  ],
+  [
+   "2028",
+   "Votation fédérale",
+   "Vote populaire attendu sur le paquet d'accords Suisse-UE"
   ]
  ],
  "MK": [
@@ -600,16 +595,16 @@
  ],
  "FACTS": [
   [
+   "112 contre 81",
+   "Vote du Conseil national approuvant le volet institutionnel du paquet Suisse-UE, le 16 décembre 2026 ; l'accord sur l'électricité attend le printemps 2027."
+  ],
+  [
    "7 ct.",
    "Tarif fixe en centimes d'euro par kWh voté le 10 décembre 2026 par le Bundestag pour les nouvelles toitures allemandes de moins de 20 kW en 2027."
   ],
   [
-   "8",
-   "Nouveaux réacteurs EPR2 annoncés par la France le 8 décembre 2026, en plus des six déjà prévus."
-  ],
-  [
-   "3 pays",
-   "Suisse, Allemagne et Italie ont signé les 9 et 10 décembre 2026 une déclaration d'intention pour coordonner leurs réseaux électriques à travers les Alpes."
+   "16,5 %",
+   "Part des renouvelables hors hydraulique, solaire en tête, dans la production d'électricité suisse en 2025, selon le monitoring de l'OFEN (14 décembre 2026)."
   ],
   [
    "21 contre 19",
@@ -649,7 +644,7 @@
     "L'étendre à toutes les installations"
    ],
    1,
-   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le 7 décembre 2026, le Conseil des États a voulu le garder jusqu'en 2035, puis a rejeté l'accord ; le Conseil national doit encore se prononcer."
+   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le 7 décembre 2026, le Conseil des États a voulu le garder jusqu'en 2035, puis a rejeté l'accord ; le Conseil national doit se prononcer au printemps 2027."
   ]
  ],
  "SRC": {
@@ -691,10 +686,11 @@
   "vdlene": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-precise-les-modalites-dapplication-de-la-nouvelle-loi-sur-lenergie",
   "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/",
   "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx",
-  "cn26": "https://www.nau.ch/politik/bundeshaus/nationalrat-will-neue-vertrage-mit-eu-im-detail-beraten-67212493",
+  "cn26": "https://www.moneycab.com/schweiz/nationalrat-will-ausschliesslich-volksmehr-fuer-eu-vertragspaket/",
   "alpes3": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok",
   "axpo": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671",
   "cn27": "https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt",
-  "vese": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/"
+  "vese": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/",
+  "mon": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3"
  }
 }
