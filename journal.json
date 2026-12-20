@@ -1,5 +1,5 @@
 {
- "updated": "18.12.2026 06:47",
+ "updated": "20.12.2026 06:47",
  "version": 1,
  "TARIFS": [
   {
@@ -201,6 +201,26 @@
  ],
  "JN": [
   {
+   "d": "18.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : le Bundesrat laisse passer la réforme solaire, tarif fixe de 7 centimes d'euro en 2027",
+   "c": "Lors de sa dernière séance de l'année, la chambre des Länder a renoncé à saisir la commission de conciliation : la réforme EEG et le paquet sur le raccordement au réseau adoptés par le Bundestag peuvent entrer en vigueur. Les nouvelles toitures de moins de 20 kW reçoivent un tarif fixe de 7 centimes d'euro par kWh en 2027 et 2028, puis 6,5 en 2029 et 6 en 2030 ; dès 2031, elles toucheront la valeur de marché. Entre 20 et 100 kW, l'injection est limitée à 50 % de la puissance. La Commission européenne doit encore autoriser ces aides.",
+   "v": "Aucun effet direct sur votre tarif. L'Allemagne garde un prix fixe pour les petits toits jusqu'en 2030, alors qu'en Suisse la reprise suit le prix du marché dès 2027 : chez nous, le filet de sécurité reste le plancher de 6 ct./kWh sous 30 kW.",
+   "s": "pv-anlagen24",
+   "u": "https://pv-anlagen24.com/magazin/eeg-2027-bundesrat-einspeiseverguetung-kleine-solaranlagen"
+  },
+  {
+   "d": "18.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Centrales nucléaires : le Conseil des États veut permettre jusqu'à 80 ans d'exploitation",
+   "c": "Pendant la session d'hiver, le Conseil des États a accepté par 29 voix contre 12 une motion visant à porter la durée d'exploitation des centrales nucléaires suisses jusqu'à 80 ans, au lieu de 60 ans pris en compte jusqu'ici. Un rapport du Conseil fédéral de mai 2026 jugeait cette prolongation techniquement faisable, pour environ 1 milliard de francs par réacteur et par tranche de 20 ans. Le Conseil fédéral doit préparer les adaptations de la loi. La chambre a aussi accepté 131,3 millions pour préparer les centrales de réserve.",
+   "v": "Rien ne change pour l'instant sur votre facture. Le débat porte sur la production d'hiver à long terme ; votre installation solaire et votre batterie restent rentabilisées surtout par l'autoconsommation.",
+   "s": "energeia plus (OFEN)",
+   "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
+  },
+  {
    "d": "16.12.2026",
    "r": "Énergie et prix",
    "sc": "berne",
@@ -229,16 +249,6 @@
    "v": "Aucune règle ne change. Le rapport confirme que la Confédération compte fortement sur le solaire des toits pour combler le retard : les aides actuelles (rétribution unique, plancher de reprise) restent l'outil principal pour y parvenir.",
    "s": "OFEN",
    "u": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3"
-  },
-  {
-   "d": "10.12.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "Allemagne : le Bundestag vote la réforme solaire, tarif fixe de 7 centimes d'euro en 2027",
-   "c": "Le 10 décembre, le Bundestag a adopté la réforme de la loi sur les énergies renouvelables (EEG) et un paquet sur le raccordement au réseau. Les nouvelles toitures de moins de 20 kW mises en service jusqu'à fin 2030 recevront un tarif fixe sur 20 ans : 7 centimes d'euro par kWh en 2027 et 2028, 6,5 en 2029 et 6 en 2030. Entre 20 et 100 kW, l'injection sera plafonnée à 50 % de la puissance. Le Bundesrat se prononce le 18 décembre et la Commission européenne doit encore valider ces aides.",
-   "v": "Aucun effet direct sur votre tarif. L'Allemagne garde un prix fixe pour les petits toits, alors qu'en Suisse la reprise suit le prix du marché dès 2027 : chez nous, le filet de sécurité reste le plancher de 6 ct./kWh sous 30 kW, versé chaque trimestre.",
-   "s": "Cleanthinking ; pv magazine",
-   "u": "https://www.cleanthinking.de/bundestag-beschliesst-eeg-netzpaket"
   },
   {
    "d": "10.12.2026",
@@ -339,29 +349,9 @@
    "v": "La mesure allège la facture des clients allemands, pas le prix de gros qui influence les tarifs suisses : pas d'effet direct attendu sur votre tarif 2027.",
    "s": "Gouvernement fédéral allemand",
    "u": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
-  },
-  {
-   "d": "25.11.2026",
-   "r": "Aides",
-   "sc": "village",
-   "t": "Rétribution unique : le Conseil fédéral confirme la hausse de 40 CHF par kW",
-   "c": "Le Conseil fédéral a adopté la révision des ordonnances sur l'énergie. Pour les installations de moins de 30 kW, la contribution liée à la puissance monte de 40 CHF/kW ; selon le rapport de l'OFEN, les nouveaux taux s'appliquent dès le 1er avril 2027.",
-   "v": "Pour une installation de 10 kWc, environ CHF 400.- d'aide fédérale en plus.",
-   "s": "Conseil fédéral",
-   "u": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M"
   }
  ],
  "AGENDA": [
-  [
-   "18.12.2026",
-   "Allemagne",
-   "Le Bundesrat allemand se prononce sur la réforme EEG (tarif fixe des petites toitures solaires)"
-  ],
-  [
-   "18.12.2026",
-   "Parlement",
-   "Fin de la session d'hiver"
-  ],
   [
    "31.12.2026",
    "Confédération",
@@ -600,11 +590,11 @@
   ],
   [
    "7 ct.",
-   "Tarif fixe en centimes d'euro par kWh voté le 10 décembre 2026 par le Bundestag pour les nouvelles toitures allemandes de moins de 20 kW en 2027."
+   "Tarif fixe en centimes d'euro par kWh pour les nouvelles toitures allemandes de moins de 20 kW en 2027, réforme passée au Bundesrat le 18 décembre 2026."
   ],
   [
-   "16,5 %",
-   "Part des renouvelables hors hydraulique, solaire en tête, dans la production d'électricité suisse en 2025, selon le monitoring de l'OFEN (14 décembre 2026)."
+   "80 ans",
+   "Durée d'exploitation des centrales nucléaires visée par une motion acceptée par le Conseil des États lors de la session d'hiver 2026 (29 voix contre 12)."
   ],
   [
    "21 contre 19",
@@ -691,6 +681,8 @@
   "axpo": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671",
   "cn27": "https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt",
   "vese": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/",
-  "mon": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3"
+  "mon": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3",
+  "eeg27b": "https://pv-anlagen24.com/magazin/eeg-2027-bundesrat-einspeiseverguetung-kleine-solaranlagen",
+  "ws26": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
  }
 }
