@@ -1,5 +1,5 @@
 {
- "updated": "20.12.2026 06:47",
+ "updated": "21.12.2026 06:46",
  "version": 1,
  "TARIFS": [
   {
@@ -217,6 +217,16 @@
    "t": "Centrales nucléaires : le Conseil des États veut permettre jusqu'à 80 ans d'exploitation",
    "c": "Pendant la session d'hiver, le Conseil des États a accepté par 29 voix contre 12 une motion visant à porter la durée d'exploitation des centrales nucléaires suisses jusqu'à 80 ans, au lieu de 60 ans pris en compte jusqu'ici. Un rapport du Conseil fédéral de mai 2026 jugeait cette prolongation techniquement faisable, pour environ 1 milliard de francs par réacteur et par tranche de 20 ans. Le Conseil fédéral doit préparer les adaptations de la loi. La chambre a aussi accepté 131,3 millions pour préparer les centrales de réserve.",
    "v": "Rien ne change pour l'instant sur votre facture. Le débat porte sur la production d'hiver à long terme ; votre installation solaire et votre batterie restent rentabilisées surtout par l'autoconsommation.",
+   "s": "energeia plus (OFEN)",
+   "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
+  },
+  {
+   "d": "18.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Chauffage : le Conseil des États refuse d'interdire les nouveaux chauffages fossiles dès 2030",
+   "c": "Durant la session d'hiver, la chambre des cantons a rejeté par 32 voix contre 10 une motion de Maya Graf (Verts/BL) qui voulait bannir la mise en service de nouveaux chauffages au mazout ou au gaz à partir de 2030. Elle a aussi écarté une motion de la commission de l'énergie du National sur la géothermie couplée à des pompes à chaleur pour les réseaux de chauffage à distance.",
+   "v": "Pas de nouvelle règle fédérale pour votre chauffage : ce sont les cantons qui fixent les exigences. Dans le canton de Vaud, la nouvelle loi sur l'énergie s'applique dès le 1er janvier 2027 au remplacement des chauffages fossiles.",
    "s": "energeia plus (OFEN)",
    "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
   },
@@ -601,8 +611,8 @@
    "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
   ],
   [
-   "29 %",
-   "Baisse moyenne de la rétribution des garanties d'origine solaires en 2027, selon l'enquête de VESE sur 30 grands gestionnaires de réseau (16 décembre 2026)."
+   "32 contre 10",
+   "Vote du Conseil des États rejetant, en session d'hiver 2026, l'interdiction fédérale des nouveaux chauffages fossiles dès 2030."
   ]
  ],
  "QZ": [
