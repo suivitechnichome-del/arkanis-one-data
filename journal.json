@@ -1,698 +1,698 @@
 {
-  "updated": "29.12.2026 06:46",
-  "version": 1,
-  "TARIFS": [
-    {
-      "k": "re",
-      "c": "VD",
-      "g": "Romande Energie",
-      "m": "Prix du marché, revu chaque trimestre, + bonus garanties d'origine (1.5 ct. hiver, 0.5 ct. été)",
-      "v": 6,
-      "q": [
-        [
-          "T1 2026",
-          10.26
-        ],
-        [
-          "T2 2026",
-          3.89
-        ],
-        [
-          "T3 2026",
-          8.54
-        ]
-      ],
-      "per": "2026"
-    },
-    {
-      "k": "sil",
-      "c": "VD",
-      "g": "SiL Lausanne",
-      "m": "Prix fixe < 100 kW avec autoconsommation, garanties d'origine incluses",
-      "v": 11,
-      "per": "2026 et 2027"
-    },
-    {
-      "k": "sip",
-      "c": "VD",
-      "g": "SI Paudex",
-      "m": "Prix fixe",
-      "v": 10.96,
-      "per": "2026"
-    },
-    {
-      "k": "sig",
-      "c": "GE",
-      "g": "SIG",
-      "m": "Prix fixe, petites et moyennes installations (< 100 kWc)",
-      "v": 10.96,
-      "per": "2026 et 2027"
-    },
-    {
-      "k": "min",
-      "c": "CH",
-      "g": "Minimum légal",
-      "m": "Plancher pour les installations < 30 kW, la différence est versée chaque trimestre",
-      "v": 6,
-      "per": "dès le 1.1.2026"
-    }
-  ],
-  "NEWS": [
-    {
-      "d": "14.12.2026",
-      "tag": "Marché",
-      "t": "Monitoring OFEN : renouvelables hors hydraulique à 16,5 % de la production en 2025",
-      "s": "OFEN",
-      "k": "mon",
-      "why": "Le solaire des toits reste au cœur des objectifs 2035 et des aides fédérales."
-    },
-    {
-      "d": "09.10.2026",
-      "tag": "Loi",
-      "t": "Vaud : nouvelle loi sur l'énergie en vigueur le 1er janvier 2027",
-      "s": "État de Vaud",
-      "k": "vdlene",
-      "why": "Toiture neuve ou rénovée : photovoltaïque requis ; chauffages fossiles en fin de vie à remplacer d'ici 2047."
-    },
-    {
-      "d": "07.12.2026",
-      "tag": "Loi",
-      "t": "Accord sur l'électricité : rejeté au final par le Conseil des États (21 contre 19)",
-      "s": "La Télé / Keystone-ATS",
-      "k": "ce26",
-      "why": "Aucun effet immédiat ; le Conseil national doit maintenant se prononcer."
-    },
-    {
-      "d": "16.12.2026",
-      "tag": "Loi",
-      "t": "Paquet UE : oui du Conseil national (112 contre 81) au volet institutionnel",
-      "s": "Moneycab / Keystone-ATS",
-      "k": "cn26",
-      "why": "Aucun effet immédiat ; l'accord sur l'électricité passe au National au printemps 2027."
-    },
-    {
-      "d": "02.12.2026",
-      "tag": "Tarifs",
-      "t": "Genève : tarifs 2027 du chauffage à distance SIG en attente d'un audit",
-      "s": "État de Genève",
-      "k": "gerts",
-      "why": "Les tarifs 2026 restent valables pour l'instant ; comparez réseau thermique et PAC avec des prix définitifs."
-    },
-    {
-      "d": "25.11.2026",
-      "tag": "Loi",
-      "t": "RCP et CEL : frais de création plus facturés à part dès 2027",
-      "s": "Conseil fédéral",
-      "k": "rcp27",
-      "why": "Lancer un regroupement solaire entre voisins coûte moins cher."
-    },
-    {
-      "d": "02.11.2026",
-      "tag": "Tarifs",
-      "t": "Groupe E passe au rachat au quart d'heure en 2027",
-      "s": "Frapp",
-      "k": "ge27",
-      "why": "Le surplus de midi vaudra moins. Consommer ou stocker devient plus rentable."
-    },
-    {
-      "d": "27.08.2026",
-      "tag": "Tarifs",
-      "t": "Romande Energie passe au rachat au quart d'heure en 2027",
-      "s": "Romande Energie",
-      "k": "re27",
-      "why": "Le surplus vendu à midi vaudra moins. Consommer ou stocker devient plus rentable."
-    },
-    {
-      "d": "08.09.2026",
-      "tag": "Tarifs",
-      "t": "Électricité 2027 : tarif moyen suisse à 26.5 ct./kWh",
-      "s": "Confédération",
-      "k": "px",
-      "why": "Un kWh consommé chez soi vaut environ 26 ct., contre 4 à 11 ct. à la revente."
-    },
-    {
-      "d": "13.07.2026",
-      "tag": "Marché",
-      "t": "Tarifs dynamiques : AEW les généralise dès le 1er janvier 2027",
-      "s": "immobilier.ch",
-      "k": "aew",
-      "why": "Batterie, PAC et borne bien réglées valent encore plus avec des prix qui bougent."
-    },
-    {
-      "d": "27.05.2026",
-      "tag": "Loi",
-      "t": "Rétribution minimale maintenue pour les installations < 150 kW",
-      "s": "Conseil fédéral",
-      "k": "cf",
-      "why": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti."
-    },
-    {
-      "d": "25.11.2026",
-      "tag": "Subventions",
-      "t": "Rétribution unique confirmée : 400 CHF/kW dès le 1er avril 2027 pour < 30 kW",
-      "s": "Conseil fédéral",
-      "k": "ru",
-      "why": "Hausse de 40 CHF/kW : environ CHF 400 de plus pour 10 kWc."
-    },
-    {
-      "d": "2026",
-      "tag": "Loi",
-      "t": "Rémunération aux prix du marché à l'heure dès le 1er janvier 2027",
-      "s": "OFEN",
-      "k": "ofen27",
-      "why": "Le moment où l'on injecte compte de plus en plus."
-    },
-    {
-      "d": "27.11.2025",
-      "tag": "Subventions",
-      "t": "Vaux-sur-Morges : CHF 300.- par kWh de batterie",
-      "s": "Commune de Vaux-sur-Morges",
-      "k": "vsm",
-      "why": "Une batterie de 7 kWh peut recevoir jusqu'à CHF 2'100."
-    },
-    {
-      "d": "09.12.2026",
-      "tag": "Marché",
-      "t": "Prix de gros élevés : Axpo appelle à de nouvelles capacités de production",
-      "s": "Cash / AWP",
-      "k": "axpo",
-      "why": "Rien ne change en 2027 ; les tarifs suivants pourraient s'en ressentir."
-    }
-  ],
-  "SUBV": [
+ "updated": "29.12.2026 06:46",
+ "version": 1,
+ "TARIFS": [
+  {
+   "k": "re",
+   "c": "VD",
+   "g": "Romande Energie",
+   "m": "Prix du marché, revu chaque trimestre, + bonus garanties d'origine (1.5 ct. hiver, 0.5 ct. été)",
+   "v": 6,
+   "q": [
     [
-      "Confédération (Pronovo)",
-      "Rétribution unique, installations < 30 kW",
-      "360 CHF/kW, puis 400 CHF/kW dès le 1.4.2027 (confirmé le 25.11.2026)",
-      "ru"
+     "T1 2026",
+     10.26
     ],
     [
-      "Canton de Vaud",
-      "Programme Bâtiments M-01 : isolation avec bonus si nouvelle installation solaire",
-      "Selon barème 2026",
-      "vd"
+     "T2 2026",
+     3.89
     ],
     [
-      "Vaux-sur-Morges",
-      "Batterie pour installation photovoltaïque",
-      "CHF 300.-/kWh",
-      "vsm"
+     "T3 2026",
+     8.54
     ]
-  ],
-  "JN": [
-    {
-      "d": "18.12.2026",
-      "r": "Chez nos voisins",
-      "sc": "jura",
-      "t": "Allemagne : le Bundesrat laisse passer la réforme solaire, tarif fixe de 7 centimes d'euro en 2027",
-      "c": "Lors de sa dernière séance de l'année, la chambre des Länder a renoncé à saisir la commission de conciliation : la réforme EEG et le paquet sur le raccordement au réseau adoptés par le Bundestag peuvent entrer en vigueur. Les nouvelles toitures de moins de 20 kW reçoivent un tarif fixe de 7 centimes d'euro par kWh en 2027 et 2028, puis 6,5 en 2029 et 6 en 2030 ; dès 2031, elles toucheront la valeur de marché. Entre 20 et 100 kW, l'injection est limitée à 50 % de la puissance. La Commission européenne doit encore autoriser ces aides.",
-      "v": "Aucun effet direct sur votre tarif. L'Allemagne garde un prix fixe pour les petits toits jusqu'en 2030, alors qu'en Suisse la reprise suit le prix du marché dès 2027 : chez nous, le filet de sécurité reste le plancher de 6 ct./kWh sous 30 kW.",
-      "s": "pv-anlagen24",
-      "u": "https://pv-anlagen24.com/magazin/eeg-2027-bundesrat-einspeiseverguetung-kleine-solaranlagen"
-    },
-    {
-      "d": "18.12.2026",
-      "r": "Lois et votations",
-      "sc": "berne",
-      "t": "Centrales nucléaires : le Conseil des États veut permettre jusqu'à 80 ans d'exploitation",
-      "c": "Pendant la session d'hiver, le Conseil des États a accepté par 29 voix contre 12 une motion visant à porter la durée d'exploitation des centrales nucléaires suisses jusqu'à 80 ans, au lieu de 60 ans pris en compte jusqu'ici. Un rapport du Conseil fédéral de mai 2026 jugeait cette prolongation techniquement faisable, pour environ 1 milliard de francs par réacteur et par tranche de 20 ans. Le Conseil fédéral doit préparer les adaptations de la loi. La chambre a aussi accepté 131,3 millions pour préparer les centrales de réserve.",
-      "v": "Rien ne change pour l'instant sur votre facture. Le débat porte sur la production d'hiver à long terme ; votre installation solaire et votre batterie restent rentabilisées surtout par l'autoconsommation.",
-      "s": "energeia plus (OFEN)",
-      "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
-    },
-    {
-      "d": "18.12.2026",
-      "r": "Lois et votations",
-      "sc": "berne",
-      "t": "Chauffage : le Conseil des États refuse d'interdire les nouveaux chauffages fossiles dès 2030",
-      "c": "Durant la session d'hiver, la chambre des cantons a rejeté par 32 voix contre 10 une motion de Maya Graf (Verts/BL) qui voulait bannir la mise en service de nouveaux chauffages au mazout ou au gaz à partir de 2030. Elle a aussi écarté une motion de la commission de l'énergie du National sur la géothermie couplée à des pompes à chaleur pour les réseaux de chauffage à distance.",
-      "v": "Pas de nouvelle règle fédérale pour votre chauffage : ce sont les cantons qui fixent les exigences. Dans le canton de Vaud, la nouvelle loi sur l'énergie s'applique dès le 1er janvier 2027 au remplacement des chauffages fossiles.",
-      "s": "energeia plus (OFEN)",
-      "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
-    },
-    {
-      "d": "16.12.2026",
-      "r": "Énergie et prix",
-      "sc": "berne",
-      "t": "Reprise solaire 2027 : la moitié des grands gestionnaires passent au prix du marché",
-      "c": "L'association VESE a passé en revue les tarifs de reprise 2027 des 30 plus grands gestionnaires de réseau suisses. Environ la moitié paieront dès le 1er janvier le prix du marché au moment de l'injection, un tiers garde un tarif fixe annoncé d'avance et quelques-uns suivent encore le prix trimestriel de l'OFEN. La rétribution moyenne des garanties d'origine recule d'environ 29 % sur un an. Selon VESE, les prix élevés liés à la crise dans le Golfe ont soutenu les revenus en 2026, mais le niveau de 2027 reste très incertain.",
-      "v": "Votre revenu de revente dépend désormais davantage de votre gestionnaire et de la météo des marchés. Renseignez-vous sur la méthode appliquée chez vous : plus vous consommez votre propre courant, moins ces variations vous touchent. Le plancher de 6 ct./kWh sous 30 kW reste garanti.",
-      "s": "VESE",
-      "u": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/"
-    },
-    {
-      "d": "16.12.2026",
-      "r": "Lois et votations",
-      "sc": "berne",
-      "t": "Paquet UE : le Conseil national dit oui au volet institutionnel, l'accord sur l'électricité attendra le printemps",
-      "c": "Au terme de cinq jours de débat, le Conseil national a approuvé l'arrêté sur la stabilisation des relations avec l'UE par 112 voix contre 81 et 5 abstentions. Par 104 voix contre 93, il veut que le vote populaire se décide à la seule majorité du peuple, sans celle des cantons. L'accord sur l'électricité, rejeté par le Conseil des États le 7 décembre, fait partie du volet de développement que le National examinera au printemps 2027. Une votation populaire est attendue en 2028.",
-      "v": "Rien ne change pour votre facture ni pour votre installation en 2027 : approvisionnement de base régulé et plancher de 6 ct./kWh sous 30 kW restent en place. Le libre choix du fournisseur pour les ménages dépend du vote du National au printemps, puis du peuple.",
-      "s": "Moneycab / Keystone-ATS",
-      "u": "https://www.moneycab.com/schweiz/nationalrat-will-ausschliesslich-volksmehr-fuer-eu-vertragspaket/"
-    },
-    {
-      "d": "14.12.2026",
-      "r": "Énergie et prix",
-      "sc": "berne",
-      "t": "Monitoring de l'OFEN : la transition énergétique avance moins vite que prévu",
-      "c": "Le huitième rapport de monitoring de l'OFEN fait le point à fin 2025. Les renouvelables hors hydraulique, dont le solaire, ont produit 10'291 GWh, soit 16,5 % de l'électricité suisse, en hausse de 1'990 GWh sur un an. Pour atteindre l'objectif de 35'000 GWh en 2035, il faudrait environ 2'471 GWh de plus chaque année. La production hydraulique recule au lieu de progresser, et la baisse de consommation par habitant reste trop lente.",
-      "v": "Aucune règle ne change. Le rapport confirme que la Confédération compte fortement sur le solaire des toits pour combler le retard : les aides actuelles (rétribution unique, plancher de reprise) restent l'outil principal pour y parvenir.",
-      "s": "OFEN",
-      "u": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3"
-    },
-    {
-      "d": "10.12.2026",
-      "r": "Chez nos voisins",
-      "sc": "alpes",
-      "t": "Suisse, Allemagne et Italie s'engagent à coordonner leurs lignes électriques à travers les Alpes",
-      "c": "À Bruxelles, en marge de réunions ministérielles européennes des 9 et 10 décembre, le directeur de l'OFEN a signé une déclaration d'intention avec l'Allemagne et l'Italie. Les trois pays prévoient des échanges réguliers entre autorités et soutiennent le projet « Transalpine Corridor » des gestionnaires de réseau Swissgrid, TransnetBW et Terna, censé renforcer la sécurité d'approvisionnement et la stabilité du réseau dans l'espace alpin. Aucun montant ni calendrier n'est communiqué.",
-      "v": "Aucun effet sur votre facture ni sur votre installation. Même sans accord sur l'électricité avec l'UE, la Suisse cherche à garder ses liaisons avec ses voisins, importantes pour les importations d'hiver ; produire et stocker chez soi reste votre propre réserve.",
-      "s": "OFEN",
-      "u": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok"
-    },
-    {
-      "d": "09.12.2026",
-      "r": "Énergie et prix",
-      "sc": "alpes",
-      "t": "Prix de gros élevés : le patron d'Axpo y voit un « avant-goût » des pénuries à venir",
-      "c": "En présentant les résultats annuels d'Axpo, son directeur Christoph Brand a décrit un approvisionnement électrique suisse tendu cet hiver et appelé à construire rapidement de nouvelles capacités de production à moyen et long terme. Il lit les prix de gros actuellement élevés comme un signe de rareté. Le groupe indique aussi que la sécheresse a réduit sa production hydraulique de 16 %.",
-      "v": "Pas d'effet sur votre facture 2027 : les tarifs de l'approvisionnement de base sont fixés pour l'année. Des prix de gros durablement hauts pourraient en revanche peser sur les tarifs suivants ; chaque kWh produit et consommé chez vous, surtout l'hiver, vous en protège.",
-      "s": "Cash / AWP",
-      "u": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671"
-    },
-    {
-      "d": "08.12.2026",
-      "r": "Chez nos voisins",
-      "sc": "jura",
-      "t": "France : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires",
-      "c": "Lors d'un Conseil de politique nucléaire, le président français a confirmé huit nouveaux réacteurs, construits par paires à Chinon, Nogent-sur-Seine, Le Blayais et Creys-Mépieu, attendus vers 2050. Ils s'ajoutent aux six déjà prévus à Penly, Gravelines et Bugey, dont la mise en service est visée entre 2038 et 2043. EDF doit prendre sa décision finale d'investissement sur les six premiers d'ici fin 2026.",
-      "v": "Aucun effet sur vos tarifs avant longtemps. La France reste notre principale source d'importations l'hiver : ces chantiers pèsent sur l'approvisionnement des années 2040, pas sur votre facture 2027. Produire et stocker chez soi reste la façon la plus directe de réduire sa dépendance hivernale.",
-      "s": "Touteleurope.eu",
-      "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/"
-    },
-    {
-      "d": "07.12.2026",
-      "r": "Lois et votations",
-      "sc": "berne",
-      "t": "Accord sur l'électricité : le Conseil des États le rejette au final, 21 voix contre 19",
-      "c": "Après être entrés en matière par 23 voix contre 20, les sénateurs ont modifié le texte pour garder la rétribution minimale du solaire jusqu'en 2035, contrairement au projet du Conseil fédéral. En fin de journée, ils ont pourtant refusé l'accord par 21 voix contre 19 et 5 abstentions, ce qui vaut non-entrée en matière. Le dossier passe au Conseil national : s'il refuse aussi, l'accord est enterré ; s'il l'accepte, les États devront se prononcer à nouveau.",
-      "v": "Rien ne change pour l'instant : l'approvisionnement de base à prix régulé et le plancher de 6 ct./kWh de la loi actuelle restent en place en 2027. L'avenir de l'accord, et donc du libre choix du fournisseur, dépend maintenant du Conseil national.",
-      "s": "La Télé / Keystone-ATS ; Swissolar",
-      "u": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite"
-    },
-    {
-      "d": "04.12.2026",
-      "r": "Énergie et prix",
-      "sc": "alpes",
-      "t": "Calme plat sans soleil : le prix de gros suisse s'envole à 742 € le MWh",
-      "c": "Jeudi après-midi, l'éolien allemand est tombé de 22 GW à environ 1 GW faute de vent et de soleil. Le prix de gros a frôlé 1'000 €/MWh en Allemagne et atteint environ 742 €/MWh en Suisse ; la moyenne suisse de vendredi monte à 414 €/MWh. La Suisse a exporté près de 3 GW vers l'Allemagne, alors que ses lacs de barrage n'étaient remplis qu'à 59 % fin novembre, contre 71 % en moyenne.",
-      "v": "Pas d'effet immédiat sur votre facture : les tarifs 2027 sont fixés à l'année et baissent en moyenne à 26,5 ct./kWh. Mais ces pics d'hiver et des lacs bas rappellent l'intérêt de produire, stocker et chauffer efficacement chez soi.",
-      "s": "watson",
-      "u": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet"
-    },
-    {
-      "d": "04.12.2026",
-      "r": "Lois et votations",
-      "sc": "berne",
-      "t": "Stockage d'énergie : le Conseil fédéral publie un état des lieux",
-      "c": "En réponse au postulat Roduit, le Conseil fédéral a adopté un rapport qui recense les technologies de stockage utilisées en Suisse, évalue leur potentiel technique et économique et décrit le cadre légal actuel, batteries comprises.",
-      "v": "Le rapport ne change aucune règle ni aide pour l'instant. Il servira de base aux prochains débats sur le rôle des batteries domestiques dans le réseau : les conditions actuelles restent valables pour votre projet.",
-      "s": "OFEN",
-      "u": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I"
-    },
-    {
-      "d": "04.12.2026",
-      "r": "Énergie et prix",
-      "sc": "berne",
-      "t": "Grands fournisseurs d'électricité : Berne étudie des garde-fous contre les faillites",
-      "c": "Le Conseil fédéral a pris acte du rapport final d'un groupe d'experts sur les entreprises électriques dont la chute menacerait l'approvisionnement. Les experts proposent des liquidités minimales pour les grands acteurs actifs sur le marché spot, des solutions de secours pour leurs achats et ventes, et une adaptation ciblée du droit de la faillite. Le DETEC doit examiner ces pistes d'ici fin 2027, alors que le filet de prêts d'urgence créé en 2022 s'éteint fin 2026.",
-      "v": "Rien ne change sur votre facture. Le but est d'éviter qu'une crise comme celle de 2022 ne mette en danger la livraison d'électricité ; chez vous, la production solaire et une batterie restent votre propre réserve.",
-      "s": "Conseil fédéral",
-      "u": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx"
-    },
-    {
-      "d": "03.12.2026",
-      "r": "Lois et votations",
-      "sc": "berne",
-      "t": "Plancher solaire : une pétition de 37'378 signatures remise avant le débat aux États",
-      "c": "La communauté d'intérêts Solar Friends, soutenue par Swissolar, a remis sa pétition au sénateur Damian Müller. Elle demande de maintenir la rétribution minimale du solaire injecté, que le Conseil fédéral veut supprimer dans le cadre de l'accord sur l'électricité avec l'UE. Le Conseil des États en débat le 7 décembre.",
-      "v": "Le prix plancher de 6 ct./kWh reste en vigueur en 2027 pour les installations de moins de 150 kW. Son avenir à plus long terme se joue au Parlement : pour rentabiliser une installation, misez d'abord sur l'autoconsommation (batterie, PAC, borne).",
-      "s": "Blick",
-      "u": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7"
-    },
-    {
-      "d": "02.12.2026",
-      "r": "Votre région",
-      "sc": "ville",
-      "t": "Genève : les tarifs 2027 du chauffage à distance SIG mis en attente",
-      "c": "Le Conseil d'État genevois diffère l'approbation des tarifs 2027 des réseaux thermiques structurants de SIG, le temps que la Cour des comptes audite la transparence de leur calcul. Les tarifs 2026 restent appliqués jusqu'à nouvel avis.",
-      "v": "Si vous êtes raccordé au chauffage à distance à Genève, votre prix 2026 continue pour l'instant. Si vous hésitez entre réseau thermique et pompe à chaleur, comparez avec des tarifs définitifs.",
-      "s": "État de Genève",
-      "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
-    },
-    {
-      "d": "27.11.2026",
-      "r": "Chez nos voisins",
-      "sc": "jura",
-      "t": "Allemagne : la baisse de la taxe sur l'électricité votée pour 2027",
-      "c": "Le Bundestag a adopté le 27 novembre l'extension de la baisse de la taxe sur l'électricité à tous les ménages et entreprises. Elle passe de 2,05 à 0,1 centime d'euro par kWh, le minimum européen, pour toute l'année 2027. Berlin souhaite la prolonger ensuite.",
-      "v": "La mesure allège la facture des clients allemands, pas le prix de gros qui influence les tarifs suisses : pas d'effet direct attendu sur votre tarif 2027.",
-      "s": "Gouvernement fédéral allemand",
-      "u": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
-    }
-  ],
-  "AGENDA": [
-    [
-      "31.12.2026",
-      "Confédération",
-      "Fin du mécanisme de prêts d'urgence aux grands fournisseurs d'électricité"
-    ],
-    [
-      "01.01.2027",
-      "Nouvelle règle",
-      "Rémunération au prix du marché à l'heure ; frais de création des RCP et CEL intégrés aux coûts de réseau"
-    ],
-    [
-      "01.01.2027",
-      "Vaud",
-      "Entrée en vigueur de la nouvelle loi vaudoise sur l'énergie (solaire en toiture pour constructions neuves et rénovations)"
-    ],
-    [
-      "29.01.2027",
-      "Consultation",
-      "Fin de la consultation sur les règles de calcul des tarifs de l'approvisionnement de base"
-    ],
-    [
-      "11.02.2027",
-      "Consultation",
-      "Fin de la consultation sur les aides fédérales au bâtiment"
-    ],
-    [
-      "28.02.2027",
-      "Votation fédérale",
-      "Date réservée"
-    ],
-    [
-      "01.04.2027",
-      "Aides",
-      "Rétribution unique à 400 CHF/kW"
-    ],
-    [
-      "Printemps 2027",
-      "Parlement",
-      "Le Conseil national examine l'accord sur l'électricité avec l'UE (volet de développement)"
-    ],
-    [
-      "Mi-2027",
-      "Parlement",
-      "Crédit de 2.18 milliards pour quatre centrales de réserve"
-    ],
-    [
-      "01.07.2027",
-      "Nouvelle règle",
-      "Entrée en vigueur prévue des nouvelles règles sur les tarifs de l'approvisionnement de base"
-    ],
-    [
-      "01.01.2028",
-      "Aides",
-      "Nouveau programme fédéral d'encouragement du bâtiment (prévu)"
-    ],
-    [
-      "2028",
-      "Votation fédérale",
-      "Vote populaire attendu sur le paquet d'accords Suisse-UE"
-    ]
-  ],
-  "MK": [
-    {
-      "k": "RE",
-      "c": "#ef6a1f",
-      "n": "Revente Romande Energie",
-      "v": 8.54,
-      "p": 3.89,
-      "u": "ct./kWh",
-      "h": [
-        [
-          "T1 2026",
-          10.26
-        ],
-        [
-          "T2 2026",
-          3.89
-        ],
-        [
-          "T3 2026",
-          8.54
-        ]
-      ],
-      "s": "re",
-      "a": "Prix payé pour le solaire injecté, revu chaque trimestre. Sous 6 ct., le minimum légal s'applique."
-    },
-    {
-      "k": "SIL",
-      "c": "#2f6db5",
-      "n": "Revente SiL Lausanne",
-      "v": 11,
-      "p": 11,
-      "u": "ct./kWh",
-      "h": [
-        [
-          "2026",
-          11
-        ],
-        [
-          "2027",
-          11
-        ]
-      ],
-      "s": "sil",
-      "a": "Prix fixe pour les installations de moins de 100 kW avec autoconsommation."
-    },
-    {
-      "k": "SIG",
-      "c": "#c0392b",
-      "n": "Revente SIG Genève",
-      "v": 10.96,
-      "p": 10.96,
-      "u": "ct./kWh",
-      "h": [
-        [
-          "2025",
-          10.96
-        ],
-        [
-          "2026",
-          10.96
-        ],
-        [
-          "2027",
-          10.96
-        ]
-      ],
-      "s": "sig27",
-      "a": "Rétribution fixe pour les installations de moins de 100 kWc, inchangée en 2027."
-    },
-    {
-      "k": "MIN",
-      "c": "#17191c",
-      "n": "Plancher légal < 30 kW",
-      "v": 6,
-      "p": 6,
-      "u": "ct./kWh",
-      "h": [
-        [
-          "2026",
-          6
-        ],
-        [
-          "2027",
-          6
-        ]
-      ],
-      "s": "min",
-      "a": "Minimum garanti par la Confédération pour les installations de moins de 30 kW."
-    },
-    {
-      "k": "CH",
-      "c": "#d52b1e",
-      "n": "Prix moyen de l'électricité",
-      "v": 26.5,
-      "p": 27.7,
-      "u": "ct./kWh",
-      "h": [
-        [
-          "2026",
-          27.7
-        ],
-        [
-          "2027",
-          26.5
-        ]
-      ],
-      "s": "px",
-      "a": "Tarif moyen d'un ménage suisse. C'est ce que vaut un kWh consommé chez soi."
-    },
-    {
-      "k": "RU",
-      "c": "#1f9d55",
-      "n": "Rétribution unique < 30 kW",
-      "v": 400,
-      "p": 360,
-      "u": "CHF/kW",
-      "h": [
-        [
-          "jusqu'au 31.3.27",
-          360
-        ],
-        [
-          "dès le 1.4.27",
-          400
-        ]
-      ],
-      "s": "ru",
-      "a": "Aide fédérale versée une fois, selon la puissance installée."
-    },
-    {
-      "k": "MOR",
-      "c": "#7a5af8",
-      "n": "Facture type à Morges",
-      "v": 704,
-      "p": 747,
-      "u": "CHF/an",
-      "h": [
-        [
-          "2026",
-          747
-        ],
-        [
-          "2027",
-          704
-        ]
-      ],
-      "s": "rep",
-      "a": "Ménage de 2'000 kWh par an, desservi par Romande Energie."
-    },
-    {
-      "k": "DE",
-      "c": "#3c3c3c",
-      "n": "Allemagne : nouveaux contrats",
-      "v": 34.87,
-      "p": 37.37,
-      "u": "c€/kWh",
-      "h": [
-        [
-          "2025",
-          37.37
-        ],
-        [
-          "janv. 2026",
-          34.87
-        ]
-      ],
-      "s": "de",
-      "a": "Prix moyen pour les nouveaux clients allemands, en baisse de 6,7 % en janvier 2026."
-    }
-  ],
-  "FACTS": [
-    [
-      "112 contre 81",
-      "Vote du Conseil national approuvant le volet institutionnel du paquet Suisse-UE, le 16 décembre 2026 ; l'accord sur l'électricité attend le printemps 2027."
-    ],
-    [
-      "7 ct.",
-      "Tarif fixe en centimes d'euro par kWh pour les nouvelles toitures allemandes de moins de 20 kW en 2027, réforme passée au Bundesrat le 18 décembre 2026."
-    ],
-    [
-      "80 ans",
-      "Durée d'exploitation des centrales nucléaires visée par une motion acceptée par le Conseil des États lors de la session d'hiver 2026 (29 voix contre 12)."
-    ],
-    [
-      "21 contre 19",
-      "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
-    ],
-    [
-      "32 contre 10",
-      "Vote du Conseil des États rejetant, en session d'hiver 2026, l'interdiction fédérale des nouveaux chauffages fossiles dès 2030."
-    ]
-  ],
-  "QZ": [
-    [
-      "Un kWh de ton solaire, consommé chez toi, vaut environ…",
-      [
-        "4 ct.",
-        "11 ct.",
-        "26 ct."
-      ],
-      2,
-      "C'est le prix moyen de l'électricité en 2027 : ce que tu n'achètes pas."
-    ],
-    [
-      "Si Romande Energie paie moins de 6 ct., que se passe-t-il ?",
-      [
-        "Rien",
-        "La différence t'est versée",
-        "Tu paies la différence"
-      ],
-      1,
-      "Le minimum légal est compensé à la fin de chaque trimestre."
-    ],
-    [
-      "Que prévoit le Conseil fédéral pour le plancher de rétribution solaire avec l'accord sur l'électricité ?",
-      [
-        "Le doubler",
-        "Le supprimer après une transition",
-        "L'étendre à toutes les installations"
-      ],
-      1,
-      "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le 7 décembre 2026, le Conseil des États a voulu le garder jusqu'en 2035, puis a rejeté l'accord ; le Conseil national doit se prononcer au printemps 2027."
-    ]
-  ],
-  "SRC": {
-    "re": "https://www.romande-energie.ch/solaire/prix-de-reprise",
-    "sil": "https://www.lausanne.ch/dam/jcr:aa8d6b43-0b2f-4dab-b15e-acbb02c9b0f3/fiche-tarifaire-reprise-2027.pdf",
-    "sip": "https://www.paudex.ch/files/1777529918-t_pdx_reprise-2026-12287.pdf",
-    "sig": "https://www.letemps.ch/economie/energie/pour-rentabiliser-son-installation-solaire-il-faudra-de-plus-en-plus-miser-sur-sa-propre-consommation",
-    "min": "https://www.newsd.admin.ch/newsd/message/attachments/91804.pdf",
-    "ru": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
-    "cf": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR",
-    "px": "https://www.admin.ch/fr/newnsb/1miE201yRzoA",
-    "re27": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/romande-energie-shifts-solar-power-buyback-pricing-15-minute",
-    "aew": "https://www.immobilier.ch/fr/actualite/tarifs-dynamiques-un-projet-pilote-livre-ses-premiers-enseignements-28733",
-    "vsm": "https://www.vaux-sur-morges.ch/assets/actualites/5881bf9e1ec9c8fcaef701c58a0b4fc8.pdf",
-    "ofen27": "https://pubdb.bfe.admin.ch/fr/publication/download/12628",
-    "vd": "https://www.vd.ch/environnement/energie/subventions-programme-batiments",
-    "ge": "https://pubdb.bfe.admin.ch/fr/publication/download/12355",
-    "de": "https://www.bundesregierung.de/breg-fr/actualites/baisse-des-prix-de-l-%C3%A9nergie-2359002",
-    "rep": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf",
-    "sil33": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784",
-    "ge27": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027",
-    "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb",
-    "cre": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/",
-    "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu",
-    "bat28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA",
-    "sess": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/",
-    "sig27": "https://ww2.sig-ge.ch/sites/default/files/2026-08/20260826_SIG_tarifs_elec.pdf",
-    "rcp27": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
-    "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026",
-    "petsol": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7",
-    "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz",
-    "eeg27": "https://www.cleanthinking.de/bundestag-beschliesst-eeg-netzpaket",
-    "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514",
-    "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I",
-    "dunkel": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet",
-    "ce26": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite",
-    "plan35": "https://www.swissolar.ch/de/news/detail/staenderat-staerkt-den-ausbau-der-solarenergie-minimalverguetung-bleibt-auch-mit-eu-stromabkommen-erhalten-90433",
-    "ce26srf": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-staenderat-will-nach-detailberatung-doch-kein-stromabkommen-mit-eu",
-    "vdlene": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-precise-les-modalites-dapplication-de-la-nouvelle-loi-sur-lenergie",
-    "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/",
-    "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx",
-    "cn26": "https://www.moneycab.com/schweiz/nationalrat-will-ausschliesslich-volksmehr-fuer-eu-vertragspaket/",
-    "alpes3": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok",
-    "axpo": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671",
-    "cn27": "https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt",
-    "vese": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/",
-    "mon": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3",
-    "eeg27b": "https://pv-anlagen24.com/magazin/eeg-2027-bundesrat-einspeiseverguetung-kleine-solaranlagen",
-    "ws26": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
+   ],
+   "per": "2026"
+  },
+  {
+   "k": "sil",
+   "c": "VD",
+   "g": "SiL Lausanne",
+   "m": "Prix fixe < 100 kW avec autoconsommation, garanties d'origine incluses",
+   "v": 11,
+   "per": "2026 et 2027"
+  },
+  {
+   "k": "sip",
+   "c": "VD",
+   "g": "SI Paudex",
+   "m": "Prix fixe",
+   "v": 10.96,
+   "per": "2026"
+  },
+  {
+   "k": "sig",
+   "c": "GE",
+   "g": "SIG",
+   "m": "Prix fixe, petites et moyennes installations (< 100 kWc)",
+   "v": 10.96,
+   "per": "2026 et 2027"
+  },
+  {
+   "k": "min",
+   "c": "CH",
+   "g": "Minimum légal",
+   "m": "Plancher pour les installations < 30 kW, la différence est versée chaque trimestre",
+   "v": 6,
+   "per": "dès le 1.1.2026"
   }
+ ],
+ "NEWS": [
+  {
+   "d": "14.12.2026",
+   "tag": "Marché",
+   "t": "Monitoring OFEN : renouvelables hors hydraulique à 16,5 % de la production en 2025",
+   "s": "OFEN",
+   "k": "mon",
+   "why": "Le solaire des toits reste au cœur des objectifs 2035 et des aides fédérales."
+  },
+  {
+   "d": "09.10.2026",
+   "tag": "Loi",
+   "t": "Vaud : nouvelle loi sur l'énergie en vigueur le 1er janvier 2027",
+   "s": "État de Vaud",
+   "k": "vdlene",
+   "why": "Toiture neuve ou rénovée : photovoltaïque requis ; chauffages fossiles en fin de vie à remplacer d'ici 2047."
+  },
+  {
+   "d": "07.12.2026",
+   "tag": "Loi",
+   "t": "Accord sur l'électricité : rejeté au final par le Conseil des États (21 contre 19)",
+   "s": "La Télé / Keystone-ATS",
+   "k": "ce26",
+   "why": "Aucun effet immédiat ; le Conseil national doit maintenant se prononcer."
+  },
+  {
+   "d": "16.12.2026",
+   "tag": "Loi",
+   "t": "Paquet UE : oui du Conseil national (112 contre 81) au volet institutionnel",
+   "s": "Moneycab / Keystone-ATS",
+   "k": "cn26",
+   "why": "Aucun effet immédiat ; l'accord sur l'électricité passe au National au printemps 2027."
+  },
+  {
+   "d": "02.12.2026",
+   "tag": "Tarifs",
+   "t": "Genève : tarifs 2027 du chauffage à distance SIG en attente d'un audit",
+   "s": "État de Genève",
+   "k": "gerts",
+   "why": "Les tarifs 2026 restent valables pour l'instant ; comparez réseau thermique et PAC avec des prix définitifs."
+  },
+  {
+   "d": "25.11.2026",
+   "tag": "Loi",
+   "t": "RCP et CEL : frais de création plus facturés à part dès 2027",
+   "s": "Conseil fédéral",
+   "k": "rcp27",
+   "why": "Lancer un regroupement solaire entre voisins coûte moins cher."
+  },
+  {
+   "d": "02.11.2026",
+   "tag": "Tarifs",
+   "t": "Groupe E passe au rachat au quart d'heure en 2027",
+   "s": "Frapp",
+   "k": "ge27",
+   "why": "Le surplus de midi vaudra moins. Consommer ou stocker devient plus rentable."
+  },
+  {
+   "d": "27.08.2026",
+   "tag": "Tarifs",
+   "t": "Romande Energie passe au rachat au quart d'heure en 2027",
+   "s": "Romande Energie",
+   "k": "re27",
+   "why": "Le surplus vendu à midi vaudra moins. Consommer ou stocker devient plus rentable."
+  },
+  {
+   "d": "08.09.2026",
+   "tag": "Tarifs",
+   "t": "Électricité 2027 : tarif moyen suisse à 26.5 ct./kWh",
+   "s": "Confédération",
+   "k": "px",
+   "why": "Un kWh consommé chez soi vaut environ 26 ct., contre 4 à 11 ct. à la revente."
+  },
+  {
+   "d": "13.07.2026",
+   "tag": "Marché",
+   "t": "Tarifs dynamiques : AEW les généralise dès le 1er janvier 2027",
+   "s": "immobilier.ch",
+   "k": "aew",
+   "why": "Batterie, PAC et borne bien réglées valent encore plus avec des prix qui bougent."
+  },
+  {
+   "d": "27.05.2026",
+   "tag": "Loi",
+   "t": "Rétribution minimale maintenue pour les installations < 150 kW",
+   "s": "Conseil fédéral",
+   "k": "cf",
+   "why": "Pour une maison (< 30 kW), le plancher de 6 ct./kWh reste garanti."
+  },
+  {
+   "d": "25.11.2026",
+   "tag": "Subventions",
+   "t": "Rétribution unique confirmée : 400 CHF/kW dès le 1er avril 2027 pour < 30 kW",
+   "s": "Conseil fédéral",
+   "k": "ru",
+   "why": "Hausse de 40 CHF/kW : environ CHF 400 de plus pour 10 kWc."
+  },
+  {
+   "d": "2026",
+   "tag": "Loi",
+   "t": "Rémunération aux prix du marché à l'heure dès le 1er janvier 2027",
+   "s": "OFEN",
+   "k": "ofen27",
+   "why": "Le moment où l'on injecte compte de plus en plus."
+  },
+  {
+   "d": "27.11.2025",
+   "tag": "Subventions",
+   "t": "Vaux-sur-Morges : CHF 300.- par kWh de batterie",
+   "s": "Commune de Vaux-sur-Morges",
+   "k": "vsm",
+   "why": "Une batterie de 7 kWh peut recevoir jusqu'à CHF 2'100."
+  },
+  {
+   "d": "09.12.2026",
+   "tag": "Marché",
+   "t": "Prix de gros élevés : Axpo appelle à de nouvelles capacités de production",
+   "s": "Cash / AWP",
+   "k": "axpo",
+   "why": "Rien ne change en 2027 ; les tarifs suivants pourraient s'en ressentir."
+  }
+ ],
+ "SUBV": [
+  [
+   "Confédération (Pronovo)",
+   "Rétribution unique, installations < 30 kW",
+   "360 CHF/kW, puis 400 CHF/kW dès le 1.4.2027 (confirmé le 25.11.2026)",
+   "ru"
+  ],
+  [
+   "Canton de Vaud",
+   "Programme Bâtiments M-01 : isolation avec bonus si nouvelle installation solaire",
+   "Selon barème 2026",
+   "vd"
+  ],
+  [
+   "Vaux-sur-Morges",
+   "Batterie pour installation photovoltaïque",
+   "CHF 300.-/kWh",
+   "vsm"
+  ]
+ ],
+ "JN": [
+  {
+   "d": "18.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : le Bundesrat laisse passer la réforme solaire, tarif fixe de 7 centimes d'euro en 2027",
+   "c": "Lors de sa dernière séance de l'année, la chambre des Länder a renoncé à saisir la commission de conciliation : la réforme EEG et le paquet sur le raccordement au réseau adoptés par le Bundestag peuvent entrer en vigueur. Les nouvelles toitures de moins de 20 kW reçoivent un tarif fixe de 7 centimes d'euro par kWh en 2027 et 2028, puis 6,5 en 2029 et 6 en 2030 ; dès 2031, elles toucheront la valeur de marché. Entre 20 et 100 kW, l'injection est limitée à 50 % de la puissance. La Commission européenne doit encore autoriser ces aides.",
+   "v": "Aucun effet direct sur votre tarif. L'Allemagne garde un prix fixe pour les petits toits jusqu'en 2030, alors qu'en Suisse la reprise suit le prix du marché dès 2027 : chez nous, le filet de sécurité reste le plancher de 6 ct./kWh sous 30 kW.",
+   "s": "pv-anlagen24",
+   "u": "https://pv-anlagen24.com/magazin/eeg-2027-bundesrat-einspeiseverguetung-kleine-solaranlagen"
+  },
+  {
+   "d": "18.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Centrales nucléaires : le Conseil des États veut permettre jusqu'à 80 ans d'exploitation",
+   "c": "Pendant la session d'hiver, le Conseil des États a accepté par 29 voix contre 12 une motion visant à porter la durée d'exploitation des centrales nucléaires suisses jusqu'à 80 ans, au lieu de 60 ans pris en compte jusqu'ici. Un rapport du Conseil fédéral de mai 2026 jugeait cette prolongation techniquement faisable, pour environ 1 milliard de francs par réacteur et par tranche de 20 ans. Le Conseil fédéral doit préparer les adaptations de la loi. La chambre a aussi accepté 131,3 millions pour préparer les centrales de réserve.",
+   "v": "Rien ne change pour l'instant sur votre facture. Le débat porte sur la production d'hiver à long terme ; votre installation solaire et votre batterie restent rentabilisées surtout par l'autoconsommation.",
+   "s": "energeia plus (OFEN)",
+   "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
+  },
+  {
+   "d": "18.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Chauffage : le Conseil des États refuse d'interdire les nouveaux chauffages fossiles dès 2030",
+   "c": "Durant la session d'hiver, la chambre des cantons a rejeté par 32 voix contre 10 une motion de Maya Graf (Verts/BL) qui voulait bannir la mise en service de nouveaux chauffages au mazout ou au gaz à partir de 2030. Elle a aussi écarté une motion de la commission de l'énergie du National sur la géothermie couplée à des pompes à chaleur pour les réseaux de chauffage à distance.",
+   "v": "Pas de nouvelle règle fédérale pour votre chauffage : ce sont les cantons qui fixent les exigences. Dans le canton de Vaud, la nouvelle loi sur l'énergie s'applique dès le 1er janvier 2027 au remplacement des chauffages fossiles.",
+   "s": "energeia plus (OFEN)",
+   "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
+  },
+  {
+   "d": "16.12.2026",
+   "r": "Énergie et prix",
+   "sc": "berne",
+   "t": "Reprise solaire 2027 : la moitié des grands gestionnaires passent au prix du marché",
+   "c": "L'association VESE a passé en revue les tarifs de reprise 2027 des 30 plus grands gestionnaires de réseau suisses. Environ la moitié paieront dès le 1er janvier le prix du marché au moment de l'injection, un tiers garde un tarif fixe annoncé d'avance et quelques-uns suivent encore le prix trimestriel de l'OFEN. La rétribution moyenne des garanties d'origine recule d'environ 29 % sur un an. Selon VESE, les prix élevés liés à la crise dans le Golfe ont soutenu les revenus en 2026, mais le niveau de 2027 reste très incertain.",
+   "v": "Votre revenu de revente dépend désormais davantage de votre gestionnaire et de la météo des marchés. Renseignez-vous sur la méthode appliquée chez vous : plus vous consommez votre propre courant, moins ces variations vous touchent. Le plancher de 6 ct./kWh sous 30 kW reste garanti.",
+   "s": "VESE",
+   "u": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/"
+  },
+  {
+   "d": "16.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Paquet UE : le Conseil national dit oui au volet institutionnel, l'accord sur l'électricité attendra le printemps",
+   "c": "Au terme de cinq jours de débat, le Conseil national a approuvé l'arrêté sur la stabilisation des relations avec l'UE par 112 voix contre 81 et 5 abstentions. Par 104 voix contre 93, il veut que le vote populaire se décide à la seule majorité du peuple, sans celle des cantons. L'accord sur l'électricité, rejeté par le Conseil des États le 7 décembre, fait partie du volet de développement que le National examinera au printemps 2027. Une votation populaire est attendue en 2028.",
+   "v": "Rien ne change pour votre facture ni pour votre installation en 2027 : approvisionnement de base régulé et plancher de 6 ct./kWh sous 30 kW restent en place. Le libre choix du fournisseur pour les ménages dépend du vote du National au printemps, puis du peuple.",
+   "s": "Moneycab / Keystone-ATS",
+   "u": "https://www.moneycab.com/schweiz/nationalrat-will-ausschliesslich-volksmehr-fuer-eu-vertragspaket/"
+  },
+  {
+   "d": "14.12.2026",
+   "r": "Énergie et prix",
+   "sc": "berne",
+   "t": "Monitoring de l'OFEN : la transition énergétique avance moins vite que prévu",
+   "c": "Le huitième rapport de monitoring de l'OFEN fait le point à fin 2025. Les renouvelables hors hydraulique, dont le solaire, ont produit 10'291 GWh, soit 16,5 % de l'électricité suisse, en hausse de 1'990 GWh sur un an. Pour atteindre l'objectif de 35'000 GWh en 2035, il faudrait environ 2'471 GWh de plus chaque année. La production hydraulique recule au lieu de progresser, et la baisse de consommation par habitant reste trop lente.",
+   "v": "Aucune règle ne change. Le rapport confirme que la Confédération compte fortement sur le solaire des toits pour combler le retard : les aides actuelles (rétribution unique, plancher de reprise) restent l'outil principal pour y parvenir.",
+   "s": "OFEN",
+   "u": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3"
+  },
+  {
+   "d": "10.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "alpes",
+   "t": "Suisse, Allemagne et Italie s'engagent à coordonner leurs lignes électriques à travers les Alpes",
+   "c": "À Bruxelles, en marge de réunions ministérielles européennes des 9 et 10 décembre, le directeur de l'OFEN a signé une déclaration d'intention avec l'Allemagne et l'Italie. Les trois pays prévoient des échanges réguliers entre autorités et soutiennent le projet « Transalpine Corridor » des gestionnaires de réseau Swissgrid, TransnetBW et Terna, censé renforcer la sécurité d'approvisionnement et la stabilité du réseau dans l'espace alpin. Aucun montant ni calendrier n'est communiqué.",
+   "v": "Aucun effet sur votre facture ni sur votre installation. Même sans accord sur l'électricité avec l'UE, la Suisse cherche à garder ses liaisons avec ses voisins, importantes pour les importations d'hiver ; produire et stocker chez soi reste votre propre réserve.",
+   "s": "OFEN",
+   "u": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok"
+  },
+  {
+   "d": "09.12.2026",
+   "r": "Énergie et prix",
+   "sc": "alpes",
+   "t": "Prix de gros élevés : le patron d'Axpo y voit un « avant-goût » des pénuries à venir",
+   "c": "En présentant les résultats annuels d'Axpo, son directeur Christoph Brand a décrit un approvisionnement électrique suisse tendu cet hiver et appelé à construire rapidement de nouvelles capacités de production à moyen et long terme. Il lit les prix de gros actuellement élevés comme un signe de rareté. Le groupe indique aussi que la sécheresse a réduit sa production hydraulique de 16 %.",
+   "v": "Pas d'effet sur votre facture 2027 : les tarifs de l'approvisionnement de base sont fixés pour l'année. Des prix de gros durablement hauts pourraient en revanche peser sur les tarifs suivants ; chaque kWh produit et consommé chez vous, surtout l'hiver, vous en protège.",
+   "s": "Cash / AWP",
+   "u": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671"
+  },
+  {
+   "d": "08.12.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "France : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires",
+   "c": "Lors d'un Conseil de politique nucléaire, le président français a confirmé huit nouveaux réacteurs, construits par paires à Chinon, Nogent-sur-Seine, Le Blayais et Creys-Mépieu, attendus vers 2050. Ils s'ajoutent aux six déjà prévus à Penly, Gravelines et Bugey, dont la mise en service est visée entre 2038 et 2043. EDF doit prendre sa décision finale d'investissement sur les six premiers d'ici fin 2026.",
+   "v": "Aucun effet sur vos tarifs avant longtemps. La France reste notre principale source d'importations l'hiver : ces chantiers pèsent sur l'approvisionnement des années 2040, pas sur votre facture 2027. Produire et stocker chez soi reste la façon la plus directe de réduire sa dépendance hivernale.",
+   "s": "Touteleurope.eu",
+   "u": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/"
+  },
+  {
+   "d": "07.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Accord sur l'électricité : le Conseil des États le rejette au final, 21 voix contre 19",
+   "c": "Après être entrés en matière par 23 voix contre 20, les sénateurs ont modifié le texte pour garder la rétribution minimale du solaire jusqu'en 2035, contrairement au projet du Conseil fédéral. En fin de journée, ils ont pourtant refusé l'accord par 21 voix contre 19 et 5 abstentions, ce qui vaut non-entrée en matière. Le dossier passe au Conseil national : s'il refuse aussi, l'accord est enterré ; s'il l'accepte, les États devront se prononcer à nouveau.",
+   "v": "Rien ne change pour l'instant : l'approvisionnement de base à prix régulé et le plancher de 6 ct./kWh de la loi actuelle restent en place en 2027. L'avenir de l'accord, et donc du libre choix du fournisseur, dépend maintenant du Conseil national.",
+   "s": "La Télé / Keystone-ATS ; Swissolar",
+   "u": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite"
+  },
+  {
+   "d": "04.12.2026",
+   "r": "Énergie et prix",
+   "sc": "alpes",
+   "t": "Calme plat sans soleil : le prix de gros suisse s'envole à 742 € le MWh",
+   "c": "Jeudi après-midi, l'éolien allemand est tombé de 22 GW à environ 1 GW faute de vent et de soleil. Le prix de gros a frôlé 1'000 €/MWh en Allemagne et atteint environ 742 €/MWh en Suisse ; la moyenne suisse de vendredi monte à 414 €/MWh. La Suisse a exporté près de 3 GW vers l'Allemagne, alors que ses lacs de barrage n'étaient remplis qu'à 59 % fin novembre, contre 71 % en moyenne.",
+   "v": "Pas d'effet immédiat sur votre facture : les tarifs 2027 sont fixés à l'année et baissent en moyenne à 26,5 ct./kWh. Mais ces pics d'hiver et des lacs bas rappellent l'intérêt de produire, stocker et chauffer efficacement chez soi.",
+   "s": "watson",
+   "u": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet"
+  },
+  {
+   "d": "04.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Stockage d'énergie : le Conseil fédéral publie un état des lieux",
+   "c": "En réponse au postulat Roduit, le Conseil fédéral a adopté un rapport qui recense les technologies de stockage utilisées en Suisse, évalue leur potentiel technique et économique et décrit le cadre légal actuel, batteries comprises.",
+   "v": "Le rapport ne change aucune règle ni aide pour l'instant. Il servira de base aux prochains débats sur le rôle des batteries domestiques dans le réseau : les conditions actuelles restent valables pour votre projet.",
+   "s": "OFEN",
+   "u": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I"
+  },
+  {
+   "d": "04.12.2026",
+   "r": "Énergie et prix",
+   "sc": "berne",
+   "t": "Grands fournisseurs d'électricité : Berne étudie des garde-fous contre les faillites",
+   "c": "Le Conseil fédéral a pris acte du rapport final d'un groupe d'experts sur les entreprises électriques dont la chute menacerait l'approvisionnement. Les experts proposent des liquidités minimales pour les grands acteurs actifs sur le marché spot, des solutions de secours pour leurs achats et ventes, et une adaptation ciblée du droit de la faillite. Le DETEC doit examiner ces pistes d'ici fin 2027, alors que le filet de prêts d'urgence créé en 2022 s'éteint fin 2026.",
+   "v": "Rien ne change sur votre facture. Le but est d'éviter qu'une crise comme celle de 2022 ne mette en danger la livraison d'électricité ; chez vous, la production solaire et une batterie restent votre propre réserve.",
+   "s": "Conseil fédéral",
+   "u": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx"
+  },
+  {
+   "d": "03.12.2026",
+   "r": "Lois et votations",
+   "sc": "berne",
+   "t": "Plancher solaire : une pétition de 37'378 signatures remise avant le débat aux États",
+   "c": "La communauté d'intérêts Solar Friends, soutenue par Swissolar, a remis sa pétition au sénateur Damian Müller. Elle demande de maintenir la rétribution minimale du solaire injecté, que le Conseil fédéral veut supprimer dans le cadre de l'accord sur l'électricité avec l'UE. Le Conseil des États en débat le 7 décembre.",
+   "v": "Le prix plancher de 6 ct./kWh reste en vigueur en 2027 pour les installations de moins de 150 kW. Son avenir à plus long terme se joue au Parlement : pour rentabiliser une installation, misez d'abord sur l'autoconsommation (batterie, PAC, borne).",
+   "s": "Blick",
+   "u": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7"
+  },
+  {
+   "d": "02.12.2026",
+   "r": "Votre région",
+   "sc": "ville",
+   "t": "Genève : les tarifs 2027 du chauffage à distance SIG mis en attente",
+   "c": "Le Conseil d'État genevois diffère l'approbation des tarifs 2027 des réseaux thermiques structurants de SIG, le temps que la Cour des comptes audite la transparence de leur calcul. Les tarifs 2026 restent appliqués jusqu'à nouvel avis.",
+   "v": "Si vous êtes raccordé au chauffage à distance à Genève, votre prix 2026 continue pour l'instant. Si vous hésitez entre réseau thermique et pompe à chaleur, comparez avec des tarifs définitifs.",
+   "s": "État de Genève",
+   "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
+  },
+  {
+   "d": "27.11.2026",
+   "r": "Chez nos voisins",
+   "sc": "jura",
+   "t": "Allemagne : la baisse de la taxe sur l'électricité votée pour 2027",
+   "c": "Le Bundestag a adopté le 27 novembre l'extension de la baisse de la taxe sur l'électricité à tous les ménages et entreprises. Elle passe de 2,05 à 0,1 centime d'euro par kWh, le minimum européen, pour toute l'année 2027. Berlin souhaite la prolonger ensuite.",
+   "v": "La mesure allège la facture des clients allemands, pas le prix de gros qui influence les tarifs suisses : pas d'effet direct attendu sur votre tarif 2027.",
+   "s": "Gouvernement fédéral allemand",
+   "u": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
+  }
+ ],
+ "AGENDA": [
+  [
+   "31.12.2026",
+   "Confédération",
+   "Fin du mécanisme de prêts d'urgence aux grands fournisseurs d'électricité"
+  ],
+  [
+   "01.01.2027",
+   "Nouvelle règle",
+   "Rémunération au prix du marché à l'heure ; frais de création des RCP et CEL intégrés aux coûts de réseau"
+  ],
+  [
+   "01.01.2027",
+   "Vaud",
+   "Entrée en vigueur de la nouvelle loi vaudoise sur l'énergie (solaire en toiture pour constructions neuves et rénovations)"
+  ],
+  [
+   "29.01.2027",
+   "Consultation",
+   "Fin de la consultation sur les règles de calcul des tarifs de l'approvisionnement de base"
+  ],
+  [
+   "11.02.2027",
+   "Consultation",
+   "Fin de la consultation sur les aides fédérales au bâtiment"
+  ],
+  [
+   "28.02.2027",
+   "Votation fédérale",
+   "Date réservée"
+  ],
+  [
+   "01.04.2027",
+   "Aides",
+   "Rétribution unique à 400 CHF/kW"
+  ],
+  [
+   "Printemps 2027",
+   "Parlement",
+   "Le Conseil national examine l'accord sur l'électricité avec l'UE (volet de développement)"
+  ],
+  [
+   "Mi-2027",
+   "Parlement",
+   "Crédit de 2.18 milliards pour quatre centrales de réserve"
+  ],
+  [
+   "01.07.2027",
+   "Nouvelle règle",
+   "Entrée en vigueur prévue des nouvelles règles sur les tarifs de l'approvisionnement de base"
+  ],
+  [
+   "01.01.2028",
+   "Aides",
+   "Nouveau programme fédéral d'encouragement du bâtiment (prévu)"
+  ],
+  [
+   "2028",
+   "Votation fédérale",
+   "Vote populaire attendu sur le paquet d'accords Suisse-UE"
+  ]
+ ],
+ "MK": [
+  {
+   "k": "RE",
+   "c": "#ef6a1f",
+   "n": "Revente Romande Energie",
+   "v": 8.54,
+   "p": 3.89,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "T1 2026",
+     10.26
+    ],
+    [
+     "T2 2026",
+     3.89
+    ],
+    [
+     "T3 2026",
+     8.54
+    ]
+   ],
+   "s": "re",
+   "a": "Prix payé pour le solaire injecté, revu chaque trimestre. Sous 6 ct., le minimum légal s'applique."
+  },
+  {
+   "k": "SIL",
+   "c": "#2f6db5",
+   "n": "Revente SiL Lausanne",
+   "v": 11,
+   "p": 11,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2026",
+     11
+    ],
+    [
+     "2027",
+     11
+    ]
+   ],
+   "s": "sil",
+   "a": "Prix fixe pour les installations de moins de 100 kW avec autoconsommation."
+  },
+  {
+   "k": "SIG",
+   "c": "#c0392b",
+   "n": "Revente SIG Genève",
+   "v": 10.96,
+   "p": 10.96,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2025",
+     10.96
+    ],
+    [
+     "2026",
+     10.96
+    ],
+    [
+     "2027",
+     10.96
+    ]
+   ],
+   "s": "sig27",
+   "a": "Rétribution fixe pour les installations de moins de 100 kWc, inchangée en 2027."
+  },
+  {
+   "k": "MIN",
+   "c": "#17191c",
+   "n": "Plancher légal < 30 kW",
+   "v": 6,
+   "p": 6,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2026",
+     6
+    ],
+    [
+     "2027",
+     6
+    ]
+   ],
+   "s": "min",
+   "a": "Minimum garanti par la Confédération pour les installations de moins de 30 kW."
+  },
+  {
+   "k": "CH",
+   "c": "#d52b1e",
+   "n": "Prix moyen de l'électricité",
+   "v": 26.5,
+   "p": 27.7,
+   "u": "ct./kWh",
+   "h": [
+    [
+     "2026",
+     27.7
+    ],
+    [
+     "2027",
+     26.5
+    ]
+   ],
+   "s": "px",
+   "a": "Tarif moyen d'un ménage suisse. C'est ce que vaut un kWh consommé chez soi."
+  },
+  {
+   "k": "RU",
+   "c": "#1f9d55",
+   "n": "Rétribution unique < 30 kW",
+   "v": 400,
+   "p": 360,
+   "u": "CHF/kW",
+   "h": [
+    [
+     "jusqu'au 31.3.27",
+     360
+    ],
+    [
+     "dès le 1.4.27",
+     400
+    ]
+   ],
+   "s": "ru",
+   "a": "Aide fédérale versée une fois, selon la puissance installée."
+  },
+  {
+   "k": "MOR",
+   "c": "#7a5af8",
+   "n": "Facture type à Morges",
+   "v": 704,
+   "p": 747,
+   "u": "CHF/an",
+   "h": [
+    [
+     "2026",
+     747
+    ],
+    [
+     "2027",
+     704
+    ]
+   ],
+   "s": "rep",
+   "a": "Ménage de 2'000 kWh par an, desservi par Romande Energie."
+  },
+  {
+   "k": "DE",
+   "c": "#3c3c3c",
+   "n": "Allemagne : nouveaux contrats",
+   "v": 34.87,
+   "p": 37.37,
+   "u": "c€/kWh",
+   "h": [
+    [
+     "2025",
+     37.37
+    ],
+    [
+     "janv. 2026",
+     34.87
+    ]
+   ],
+   "s": "de",
+   "a": "Prix moyen pour les nouveaux clients allemands, en baisse de 6,7 % en janvier 2026."
+  }
+ ],
+ "FACTS": [
+  [
+   "112 contre 81",
+   "Vote du Conseil national approuvant le volet institutionnel du paquet Suisse-UE, le 16 décembre 2026 ; l'accord sur l'électricité attend le printemps 2027."
+  ],
+  [
+   "7 ct.",
+   "Tarif fixe en centimes d'euro par kWh pour les nouvelles toitures allemandes de moins de 20 kW en 2027, réforme passée au Bundesrat le 18 décembre 2026."
+  ],
+  [
+   "80 ans",
+   "Durée d'exploitation des centrales nucléaires visée par une motion acceptée par le Conseil des États lors de la session d'hiver 2026 (29 voix contre 12)."
+  ],
+  [
+   "21 contre 19",
+   "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
+  ],
+  [
+   "32 contre 10",
+   "Vote du Conseil des États rejetant, en session d'hiver 2026, l'interdiction fédérale des nouveaux chauffages fossiles dès 2030."
+  ]
+ ],
+ "QZ": [
+  [
+   "Un kWh de ton solaire, consommé chez toi, vaut environ…",
+   [
+    "4 ct.",
+    "11 ct.",
+    "26 ct."
+   ],
+   2,
+   "C'est le prix moyen de l'électricité en 2027 : ce que tu n'achètes pas."
+  ],
+  [
+   "Si Romande Energie paie moins de 6 ct., que se passe-t-il ?",
+   [
+    "Rien",
+    "La différence t'est versée",
+    "Tu paies la différence"
+   ],
+   1,
+   "Le minimum légal est compensé à la fin de chaque trimestre."
+  ],
+  [
+   "Que prévoit le Conseil fédéral pour le plancher de rétribution solaire avec l'accord sur l'électricité ?",
+   [
+    "Le doubler",
+    "Le supprimer après une transition",
+    "L'étendre à toutes les installations"
+   ],
+   1,
+   "Il disparaîtrait trois ans après l'entrée en vigueur de l'accord. Le 7 décembre 2026, le Conseil des États a voulu le garder jusqu'en 2035, puis a rejeté l'accord ; le Conseil national doit se prononcer au printemps 2027."
+  ]
+ ],
+ "SRC": {
+  "re": "https://www.romande-energie.ch/solaire/prix-de-reprise",
+  "sil": "https://www.lausanne.ch/dam/jcr:aa8d6b43-0b2f-4dab-b15e-acbb02c9b0f3/fiche-tarifaire-reprise-2027.pdf",
+  "sip": "https://www.paudex.ch/files/1777529918-t_pdx_reprise-2026-12287.pdf",
+  "sig": "https://www.letemps.ch/economie/energie/pour-rentabiliser-son-installation-solaire-il-faudra-de-plus-en-plus-miser-sur-sa-propre-consommation",
+  "min": "https://www.newsd.admin.ch/newsd/message/attachments/91804.pdf",
+  "ru": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
+  "cf": "https://www.admin.ch/fr/newnsb/dG%5FO0Uyp3C3luCjhuCUpR",
+  "px": "https://www.admin.ch/fr/newnsb/1miE201yRzoA",
+  "re27": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/romande-energie-shifts-solar-power-buyback-pricing-15-minute",
+  "aew": "https://www.immobilier.ch/fr/actualite/tarifs-dynamiques-un-projet-pilote-livre-ses-premiers-enseignements-28733",
+  "vsm": "https://www.vaux-sur-morges.ch/assets/actualites/5881bf9e1ec9c8fcaef701c58a0b4fc8.pdf",
+  "ofen27": "https://pubdb.bfe.admin.ch/fr/publication/download/12628",
+  "vd": "https://www.vd.ch/environnement/energie/subventions-programme-batiments",
+  "ge": "https://pubdb.bfe.admin.ch/fr/publication/download/12355",
+  "de": "https://www.bundesregierung.de/breg-fr/actualites/baisse-des-prix-de-l-%C3%A9nergie-2359002",
+  "rep": "https://mailing-ircockpit.eqs.com/crm-mailing/5c27bc99-ea7c-11e8-902f-2c44fd856d8c/634f2aa3-0d25-4a0f-af78-f5fc113b1701/5787b8c2-c0de-413e-8ab6-0a32f2c3847e/260827_Communique.pdf",
+  "sil33": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=17784",
+  "ge27": "https://frapp.ch/fr/articles/stories/energie-solaire-prix-dynamique-des-2027",
+  "init": "https://www.admin.ch/fr/newnsb/PqegFJjCNmfb",
+  "cre": "https://lenergeek.com/2026/11/20/cre-frontiere-suisse-electricite-96-guichets-2026/",
+  "pen": "https://www.admin.ch/fr/newnsb/NQbHu65uOFwu",
+  "bat28": "https://www.admin.ch/fr/newnsb/AH-xcGzxaLqA",
+  "sess": "https://energeiaplus.com/2026/11/30/stromabkommen-und-reservekraftwerke-die-zentralen-energiegeschaefte-der-wintersession-2026/",
+  "sig27": "https://ww2.sig-ge.ch/sites/default/files/2026-08/20260826_SIG_tarifs_elec.pdf",
+  "rcp27": "https://www.admin.ch/de/newnsb/5aKhPwpNDa3M",
+  "gerts": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026",
+  "petsol": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7",
+  "oapel": "https://www.admin.ch/fr/newnsb/A0Lj9Ss878rz",
+  "eeg27": "https://www.cleanthinking.de/bundestag-beschliesst-eeg-netzpaket",
+  "de27": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514",
+  "stock": "https://www.bfe.admin.ch/fr/newnsb/94LKfb8u-q3I",
+  "dunkel": "https://www.watson.ch/wirtschaft/schweiz/647849630-strompreis-explodiert-was-die-dunkelflaute-fuer-die-schweiz-bedeutet",
+  "ce26": "https://latele.ch/articles/ue-les-senateurs-rejettent-l-accord-sur-l-electricite",
+  "plan35": "https://www.swissolar.ch/de/news/detail/staenderat-staerkt-den-ausbau-der-solarenergie-minimalverguetung-bleibt-auch-mit-eu-stromabkommen-erhalten-90433",
+  "ce26srf": "https://www.srf.ch/news/schweiz/teil-des-pakets-schweiz-eu-staenderat-will-nach-detailberatung-doch-kein-stromabkommen-mit-eu",
+  "vdlene": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/le-conseil-detat-precise-les-modalites-dapplication-de-la-nouvelle-loi-sur-lenergie",
+  "epr2": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/",
+  "tbtf": "https://www.admin.ch/fr/newnsb/Y2rInI0MFUcx",
+  "cn26": "https://www.moneycab.com/schweiz/nationalrat-will-ausschliesslich-volksmehr-fuer-eu-vertragspaket/",
+  "alpes3": "https://www.bfe.admin.ch/de/newnsb/QwgoU0Rdy9ok",
+  "axpo": "https://www.cash.ch/news/axpo-kampft-mit-wetterextremen-und-hohen-abschreibern-991671",
+  "cn27": "https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt",
+  "vese": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/",
+  "mon": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3",
+  "eeg27b": "https://pv-anlagen24.com/magazin/eeg-2027-bundesrat-einspeiseverguetung-kleine-solaranlagen",
+  "ws26": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
+ }
 }
