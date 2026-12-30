@@ -1,5 +1,5 @@
 {
- "updated": "29.12.2026 06:46",
+ "updated": "30.12.2026 06:46",
  "version": 1,
  "TARIFS": [
   {
@@ -201,6 +201,16 @@
  ],
  "JN": [
   {
+   "d": "28.12.2026",
+   "r": "Énergie et prix",
+   "sc": "alpes",
+   "t": "Nouvel An : la Suisse importerait jusqu'à 29 % de son électricité le 1er janvier",
+   "c": "Une analyse d'Economiesuisse basée sur les données de l'OFEN, sur les dix derniers hivers, montre que les importations nettes grimpent dès la mi-novembre et restent élevées jusqu'à fin février. Entre Noël et Nouvel An, elles dépassent souvent 40 GWh par jour. Le 1er janvier serait le pic théorique : environ 51 GWh importés sur 177 GWh consommés. Ce jour-là, le solaire et l'éolien ne couvrent qu'environ 2,6 % de la demande, contre 37 % pour le nucléaire. Sur l'ensemble de l'hiver, les importations nettes couvrent en moyenne 10,5 % de la consommation.",
+   "v": "En plein hiver, votre toit produit peu et l'électricité du réseau est en partie importée, souvent au prix fort. Ce qui pèse sur la facture d'hiver, c'est la consommation : une PAC efficace, une bonne isolation et une batterie qui reporte la production de midi sur le soir réduisent votre dépendance au réseau.",
+   "s": "Blick / ATS",
+   "u": "https://www.blick.ch/fr/suisse/electricite-en-suisse-29percent-importes-le-1er-janvier/dhm4lfl"
+  },
+  {
    "d": "18.12.2026",
    "r": "Chez nos voisins",
    "sc": "jura",
@@ -349,16 +359,6 @@
    "v": "Si vous êtes raccordé au chauffage à distance à Genève, votre prix 2026 continue pour l'instant. Si vous hésitez entre réseau thermique et pompe à chaleur, comparez avec des tarifs définitifs.",
    "s": "État de Genève",
    "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
-  },
-  {
-   "d": "27.11.2026",
-   "r": "Chez nos voisins",
-   "sc": "jura",
-   "t": "Allemagne : la baisse de la taxe sur l'électricité votée pour 2027",
-   "c": "Le Bundestag a adopté le 27 novembre l'extension de la baisse de la taxe sur l'électricité à tous les ménages et entreprises. Elle passe de 2,05 à 0,1 centime d'euro par kWh, le minimum européen, pour toute l'année 2027. Berlin souhaite la prolonger ensuite.",
-   "v": "La mesure allège la facture des clients allemands, pas le prix de gros qui influence les tarifs suisses : pas d'effet direct attendu sur votre tarif 2027.",
-   "s": "Gouvernement fédéral allemand",
-   "u": "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-2461514"
   }
  ],
  "AGENDA": [
@@ -390,7 +390,7 @@
   [
    "28.02.2027",
    "Votation fédérale",
-   "Date réservée"
+   "Vote sur la levée de l'interdiction de construire de nouvelles centrales nucléaires (contre-projet indirect à l'initiative « Stop au blackout »)"
   ],
   [
    "01.04.2027",
@@ -611,8 +611,8 @@
    "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
   ],
   [
-   "32 contre 10",
-   "Vote du Conseil des États rejetant, en session d'hiver 2026, l'interdiction fédérale des nouveaux chauffages fossiles dès 2030."
+   "29 %",
+   "Part théorique de l'électricité importée par la Suisse le 1er janvier, selon une analyse d'Economiesuisse sur dix hivers (données OFEN)."
   ]
  ],
  "QZ": [
