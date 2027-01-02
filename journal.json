@@ -1,5 +1,5 @@
 {
- "updated": "01.01.2027 06:45",
+ "updated": "02.01.2027 06:52",
  "version": 1,
  "TARIFS": [
   {
@@ -241,6 +241,16 @@
    "u": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
   },
   {
+   "d": "17.12.2026",
+   "r": "Énergie et prix",
+   "sc": "ville",
+   "t": "Mobilité électrique : quatre voitures neuves sur dix se branchent en 2026",
+   "c": "Dans son bilan annuel, le TCS indique qu'environ 40 % des voitures neuves immatriculées en Suisse en 2026 sont rechargeables, dont près de 28 % entièrement électriques, contre environ 6 % en 2019. Jusqu'à fin novembre, quelque 58'800 voitures électriques avaient déjà été mises en circulation, plus que sur toute l'année 2025. L'offre compte plus de 200 modèles, dont 33 à moins de 30'000 francs, et le prix d'entrée médian a reculé d'environ 9 % depuis 2023. Les véhicules rechargeables forment toutefois encore 10 % seulement du parc.",
+   "v": "Si votre prochaine voiture est électrique, une borne à domicile couplée à votre installation solaire permet de recharger avec votre propre courant de midi, payé bien moins cher que le réseau. Une borne pilotable aide aussi à éviter les pics de puissance sur votre raccordement.",
+   "s": "TCS",
+   "u": "https://www.tcs.ch/assets/docs/presse/2026/20261217-medienmitteilung-bilanz-e-mobilitaet.pdf"
+  },
+  {
    "d": "16.12.2026",
    "r": "Énergie et prix",
    "sc": "berne",
@@ -349,28 +359,13 @@
    "v": "Le prix plancher de 6 ct./kWh reste en vigueur en 2027 pour les installations de moins de 150 kW. Son avenir à plus long terme se joue au Parlement : pour rentabiliser une installation, misez d'abord sur l'autoconsommation (batterie, PAC, borne).",
    "s": "Blick",
    "u": "https://www.blick.ch/politik/solaranlage-besitzer-wehren-sich-mit-37378-unterschriften/0jklwy7"
-  },
-  {
-   "d": "02.12.2026",
-   "r": "Votre région",
-   "sc": "ville",
-   "t": "Genève : les tarifs 2027 du chauffage à distance SIG mis en attente",
-   "c": "Le Conseil d'État genevois diffère l'approbation des tarifs 2027 des réseaux thermiques structurants de SIG, le temps que la Cour des comptes audite la transparence de leur calcul. Les tarifs 2026 restent appliqués jusqu'à nouvel avis.",
-   "v": "Si vous êtes raccordé au chauffage à distance à Genève, votre prix 2026 continue pour l'instant. Si vous hésitez entre réseau thermique et pompe à chaleur, comparez avec des tarifs définitifs.",
-   "s": "État de Genève",
-   "u": "https://www.ge.ch/document/communique-hebdomadaire-du-conseil-etat-du-2-decembre-2026"
   }
  ],
  "AGENDA": [
   [
-   "01.01.2027",
-   "Nouvelle règle",
-   "Rémunération au prix du marché à l'heure ; frais de création des RCP et CEL intégrés aux coûts de réseau"
-  ],
-  [
-   "01.01.2027",
-   "Vaud",
-   "Entrée en vigueur de la nouvelle loi vaudoise sur l'énergie (solaire en toiture pour constructions neuves et rénovations)"
+   "15.01.2027",
+   "Tarifs",
+   "L'OFEN publie le prix de marché de référence du 4e trimestre 2026"
   ],
   [
    "29.01.2027",
@@ -602,12 +597,12 @@
    "Durée d'exploitation des centrales nucléaires visée par une motion acceptée par le Conseil des États lors de la session d'hiver 2026 (29 voix contre 12)."
   ],
   [
-   "21 contre 19",
-   "Vote final du Conseil des États rejetant l'accord sur l'électricité avec l'UE, le 7 décembre 2026 (5 abstentions)."
-  ],
-  [
    "29 %",
    "Part théorique de l'électricité importée par la Suisse le 1er janvier, selon une analyse d'Economiesuisse sur dix hivers (données OFEN)."
+  ],
+  [
+   "40 %",
+   "Part des voitures neuves rechargeables immatriculées en Suisse en 2026, dont environ 28 % entièrement électriques, selon le bilan du TCS."
   ]
  ],
  "QZ": [
@@ -688,6 +683,8 @@
   "vese": "https://www.vese.ch/solarstromverguetungen-2027-golfkrise-als-retterin/",
   "mon": "https://www.bfe.admin.ch/fr/newnsb/MBHlwJkqIjx3",
   "eeg27b": "https://pv-anlagen24.com/magazin/eeg-2027-bundesrat-einspeiseverguetung-kleine-solaranlagen",
-  "ws26": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/"
+  "ws26": "https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/",
+  "tcs": "https://www.tcs.ch/assets/docs/presse/2026/20261217-medienmitteilung-bilanz-e-mobilitaet.pdf",
+  "refq": "https://www.bfe.admin.ch/en/reference-market-prices"
  }
 }
